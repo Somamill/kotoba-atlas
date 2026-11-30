@@ -12,13 +12,16 @@
 <p align="center">
   <a href="#download">Download</a> |
   <a href="#install">Install</a> |
+  <a href="docs/language-packs.md">Languages and storage</a> |
   <a href="docs/compatibility.md">Compatibility</a> |
   <a href="DATA-LICENSES.md">Source licences</a>
 </p>
 
-Kotoba Atlas combines Japanese vocabulary, phrases, names, and kanji with pitch accent and frequency data. Choose an English dictionary or a German dictionary with English fallback.
+Kotoba Atlas combines Japanese vocabulary, phrases, names, and kanji with pitch accent and frequency data. The browser editions are English and German. The native preview has **10 downloadable definition and translation packs** that share a single offline dictionary core.
 
 ## Download
+
+### Browser ZIPs
 
 | Edition | English | German with English fallback |
 | --- | --- | --- |
@@ -26,6 +29,15 @@ Kotoba Atlas combines Japanese vocabulary, phrases, names, and kanji with pitch 
 | [**Preview · 1.1.0 beta 2**](https://github.com/Somamill/kotoba-atlas/releases/tag/atlas-v1.1.0-beta.2) | [Download ZIP](https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_English_v1_1_0_beta_2.zip) | [Download ZIP](https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_German_v1_1_0_beta_2.zip) |
 
 The preview corrects formatting and cross-reference text found in older downloads, including ノリのいい. Use the stable edition if your workflow depends on it. [Stable checksums](https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.0.3/SHA256SUMS) | [Preview notes and verification](docs/releases/atlas-v1.1.0-beta.2.md)
+
+### Native language packs
+
+**Arabic, Chinese, English, French, German, Indonesian, Japanese, Portuguese, Russian, and Spanish.**
+Use a compatible schema-2 reader. Install only the languages you want. Chinese,
+Arabic, and Portuguese supply translation equivalents, with English fallback
+where applicable.
+
+[Pick a language and check its size](docs/language-packs.md) · [Native preview release](https://github.com/Somamill/kotoba-atlas/releases/tag/atlas-v1.1.0-beta.2)
 
 ## Install
 

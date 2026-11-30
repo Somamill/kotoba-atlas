@@ -1,22 +1,18 @@
-<p align="center"><img src="docs/media/hero.svg" alt="Kotoba Atlas. More Japanese. One dictionary. German with English fallback or English. Part of dot." width="100%"></p>
+# Kotoba Atlas
 
-<p align="center">
-<a href="#download"><strong>Choose a download</strong></a> &nbsp; / &nbsp;
-<a href="#full-feature-set">Features</a> &nbsp; / &nbsp;
-<a href="#install">Install</a> &nbsp; / &nbsp;
-<a href="docs/compatibility.md">Compatibility</a> &nbsp; / &nbsp;
-<a href="docs/releases/1.0.3/">Test evidence</a>
-</p>
+[![Releases](https://img.shields.io/badge/Releases-Downloads-26374D?style=flat-square&logo=github&logoColor=white)](https://github.com/Somamill/kotoba-atlas/releases) [![Docs](https://img.shields.io/badge/Docs-Compatibility-26374D?style=flat-square&logo=readthedocs&logoColor=white)](docs/compatibility.md) [![Reddit](https://img.shields.io/badge/Reddit-dot.%20apps-AD3000?style=flat-square&logo=reddit&logoColor=white)](https://www.reddit.com/user/dot-app/)
 
-**Your Japanese lookup library, in one file.** Everyday vocabulary, source-covered slang, phrases, names, grammar, folklore and kanji—plus pitch and frequency references. Choose your definition language and bring the same complete ZIP to your compatible reading tools.
+[Downloads](#download) | [Install](#install) | [Compatibility](docs/compatibility.md) | [Beta verification](docs/releases/atlas-v1.1.0-beta.2.md) | [Feedback](#credits)
 
-> **Corrected multilingual preview:** [Atlas 1.1.0 beta 2](https://github.com/Somamill/kotoba-atlas/releases/tag/atlas-v1.1.0-beta.2) introduces structured senses, canonical identities, ten definition families and one shared native core. [Coverage and verification](docs/releases/atlas-v1.1.0-beta.2.md). App-default migration is still in progress.
->
-> Historical 1.0.3 and 1.0.4 beta files remain unchanged and can display formatting or cross-reference text as definitions, including ノリのいい ([#5](https://github.com/Somamill/kotoba-atlas/issues/5)). They are not the corrected schema-2 artifacts.
+<p align="center"><img src="docs/media/hero.svg" alt="Kotoba Atlas, part of dot." width="100%"></p>
+
+Kotoba Atlas combines Japanese words, phrases, names, grammar, and kanji with source-specific definitions, readings, pitch, and frequency references. Browser readers use one ZIP for the chosen definition language.
+
+[Atlas 1.1.0 beta 2](https://github.com/Somamill/kotoba-atlas/releases/tag/atlas-v1.1.0-beta.2) adds structured senses and a shared native core with ten definition-language families. Older archives retain a known formatting issue in entries such as ノリのいい. [Issue #5](https://github.com/Somamill/kotoba-atlas/issues/5)
 
 <a id="download"></a>
 
-### New beta: choose the format your tool uses
+## Download the latest beta
 
 | Use | Download | What to expect |
 |---|---|---|
@@ -45,11 +41,11 @@ Installation: [English](docs/install.en.md) · [Deutsch](docs/install.de.md) · 
 
 ## Look inside
 
-<img src="docs/media/entry-preview.png" alt="Real German-edition entries: 物ノ怪 with German definitions; 木漏れ日 with meaning, pitch and frequency notes; 鎌かけて phrase explanation; 羅睺 with English fallback." width="100%">
+<img src="docs/media/entry-preview.png" alt="German beta-2 entries for 物ノ怪, 木漏れ日 and 鎌かける, plus an English fallback for 羅睺." width="100%">
 
-*Rendered from actual 1.0.3 release entries. This is an editorial content preview, not a screenshot of Migaku or Yomitan. Definition wording and source attribution are retained; labels are formatted for the preview.*
+*Four entries from the German 1.1.0 beta 2 archive. Readings appear above the headwords. Frequency, pitch, and English fallback are labeled in the specimen.*
 
-## Full feature set
+## Features in stable 1.0.3
 
 | Feature | What you get in the complete ZIP |
 |---|---|
@@ -102,7 +98,7 @@ Both complete archives pass schemas, exact content-parity checks and the upstrea
 3. Enable the imported edition. Try **物ノ怪**, **羅睺** and **鎌かけて** with manual lookup, then test scanning in your normal reading tool.
 4. Confirm the replacement works before removing an older dictionary. Allow working disk space for expanded data, temporary copies and the host database.
 
-Keep your working dictionary until the replacement finishes. If an old import is stalled, cancel it before retrying. Use normal host controls for duplicate titles and replacement; do not delete your browser profile or learning database. [Upgrade guidance](docs/compatibility.md#upgrading)
+Keep your working dictionary until the replacement finishes. If an old import is stalled, cancel it before retrying. Use normal host controls for duplicate titles and replacement; do not delete your browser profile or learning database. [Upgrade guidance](docs/compatibility.md#upgrade-and-troubleshooting)
 
 ## Historical 1.0.4 beta: lookup verification and dict.
 
@@ -111,6 +107,8 @@ Keep your working dictionary until the replacement finishes. If an old import is
 The beta adds the optional Lookup Lab toolkit and checked native SQLite exports for **[dict.](https://github.com/Somamill/dict)**, the native offline Apple app. The complete import ZIPs retain every non-index member from 1.0.3. Importing a ZIP does not install the helper into Migaku/Yomitan. [Beta package guide](docs/releases/1.0.4-beta.1/)
 
 ## Build and verify
+
+For the schema-2 beta, run the [producer pipeline](docs/consumer-contract.md#reproduce-locally). The commands below are for the historical browser build.
 
 Python 3.11+ and **7-Zip 26.06** build both complete language editions. The output is a standard Deflate ZIP readable by supporting dictionary apps. Temporary sorting databases are cleaned automatically; high compression can take several minutes. Builds fail if the Base64 transfer budget would be exceeded. Inputs are pinned by hash. The changing Jiten resource is kept as an attributed, immutable source snapshot; users do not install it separately.
 
@@ -128,10 +126,10 @@ The release includes SHA-256 checksums and reports for both editions. [Source li
 
 The old personal build remains local and can include commercial or unclear-licence material; it is not a public edition. Earlier `dict.` prototype tags remain in release history. **Kotoba Atlas starts at version 1.0.0.**
 
-## Part of dot.
+## Credits
 
-A quieter way to read, listen, and learn.
+Made by Max. Part of dot. Questions, ideas, and bug reports are welcome at [max@miller-max.com](mailto:max@miller-max.com) or in [GitHub issues](https://github.com/Somamill/kotoba-atlas/issues).
 
-[read. — Books, articles, and highlights](https://github.com/Somamill/read) · [listen. — Find your next audiobook](https://github.com/Somamill/listen) · [Immersed — Japanese worth watching](https://github.com/Somamill/immersed)
+[Reddit](https://www.reddit.com/user/dot-app/) | [Support Max on Ko-fi](https://ko-fi.com/somamill) | [Shared dot. brand kit](https://github.com/Somamill/dot-brand-kit)
 
-Identity follows the [shared dot. brand kit](https://github.com/Somamill/dot-brand-kit). Project code is MIT-licensed; dictionary data and brand assets retain their own licences.
+The project code is MIT-licensed. Dictionary data and brand assets have their own licences. [Source licences](DATA-LICENSES.md)

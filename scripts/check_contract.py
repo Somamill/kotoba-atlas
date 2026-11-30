@@ -69,7 +69,10 @@ def check_indexes(root, temporary):
     index = AtlasIndex(core, packs)
     try:
         for query, identity in [('ノリのいい','jmdict:ja:2238120'),('物ノ怪','jmdict:ja:1502400'),
-                ('鎌かけてる','jmdict:ja:1852260'),('沼ってる','jmdict:ja:2854926'),('羅睺','jmdict:ja:2854053'),
+                ('鎌かけて','jmdict:ja:1852260'),('鎌かけてる','jmdict:ja:1852260'),('鎌かけてた','jmdict:ja:1852260'),
+                                ('鎌かけちゃった','jmdict:ja:1852260'),('沼ってる','jmdict:ja:2854926'),
+                                ('沼ってた','jmdict:ja:2854926'),('沼っちゃった','jmdict:ja:2854926'),
+                                ('羅睺','jmdict:ja:2854053'),
                 ('隠密局','atlas:ja:fiction:black-torch:kougi-onmitsu-kyoku')]:
             results = index.search(query, 'de')
             matches = [entry for entry in results if entry['entryId'] == identity]

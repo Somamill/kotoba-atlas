@@ -29,3 +29,12 @@ Rebuilt complete beta ZIPs from stable 1.0.3, verified all non-index members ide
 Issue #5 reproduced in the native Mac app. Semantic extraction excludes linked-word glosses from current definitions and preserves source structure. Publisher evidence supports work-scoped 公儀隠密局 / 隠密局; pronunciation and official localized names remain unset. Schema 2 uses one lexical core, ten language packs and an optional source-record archive. Pinned JMdict/JMnedict/OMW inputs include actual Japanese definitions; Arabic/Portuguese equivalents are labelled accurately. The local gate passes 49 tests with required Sudachi/ijson and zero skips. Identical release-format fixtures pass Swift and immersed reader tests. Native staged activation/rollback/corrupt-package and canonical history tests pass. The complete indexed corpus and all 12 native packages pass integrity/structure/regression checks. Core provenance moved to an optional archive, reducing the compressed core from about 936 MB to 435 MB. The English browser ZIP passes transfer budget and the pinned full Yomitan parser; representative real IndexedDB fixtures preserve reading lookup. German browser checks, production/default integration and Store-consumer migration remain pending. Native core tests pass 26 tests; full-corpus sampling exposed and fixed an ICU long-vowel normalization mismatch. Performance under concurrent build load is recorded separately from quiet-device/UI measurements. Historical release bytes are unchanged; README records their known structured-definition issue. Actions remain disabled.
 
 Beta 2 adds source-scoped form restrictions in the shared core and removes unused pack reverse indexes without changing lexical records. Final 12-package and both full browser imports pass; 50 producer tests, zero skips. Native OCR reliability and app release remain separate blockers. Actions remain disabled.
+
+## Beta 2 recheck and repository presentation
+
+The README uses the current dot. badge, navigation and Credits standard. The
+entry specimen in `docs/media/` shows selected German beta ZIP rows, including
+English fallback, ruby readings, pitch and frequency. It uses the shared paper
+palette and a responsive entry grid. The beta report records current artifact,
+importer and deinflection checks. New class-checked colloquial endings belong to
+the schema-2 reference lookup and do not change published dictionary bytes.

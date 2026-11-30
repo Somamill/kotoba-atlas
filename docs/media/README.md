@@ -6,11 +6,9 @@ These are presentation assets, not additional dictionary downloads. The released
 - **coverage.svg:** proportional bars from the 1.0.3 release reports. Independent record families share a zero baseline and scale; lookup pairs include names, spellings and reference entries.
 - **transfer.svg:** German Base64 payloads, 81,588,384 → 67,007,636 bytes (17.9% reduction). The marked Chrome limit is 67,108,864 bytes; the build also reserves 65,536 envelope bytes.
 - **one-file.svg / .gif:** animated packaging diagram. All labels are visible without animation; The README offers the SVG for reduced-motion preferences; its CSS disables movement. The GIF is a 28-frame, seven-second loop.
-- **entry-preview.html / .png:** a browser-rendered editorial specimen of actual German 1.0.3 entries. This is not a Migaku or Yomitan application screenshot. Source-label separators are formatted for readability; definition wording and attribution are retained.
+- **entry-preview.html / .png:** representative entries extracted from the German 1.1.0 beta 2 browser archive. Headwords, readings and glosses come from its term banks. The HTML labels the fallback and separates pitch and frequency from the meaning.
 
-Entry source: German ZIP SHA-256
-`1de80db4849fd81deced4bab50ebcf4a103e89a76c9039ce41e5c48d28486eaf`.
-Examples show WaDoku/JMdict, Jitendex, Jiten global and the reviewed Atlas supplement.
+The specimen uses the shared dot. paper and ink palette, ruby readings and a single column at narrow widths. Impeccable reports the warm background, which is the approved dot. surface. Hallmark’s landing-page section-count and heading-scale advice does not apply to a four-entry reference specimen.
 Dictionary excerpts retain their [source licences and attribution](../../DATA-LICENSES.md).
 Brand assets follow the [dot. kit](../../branding/dot/SOURCE.json).
 

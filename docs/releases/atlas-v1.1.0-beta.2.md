@@ -49,3 +49,17 @@ See [consumer contract](../consumer-contract.md), [source lock](../../data/sourc
 - Pinned upstream parser tests cover both full browser ZIPs; 14 deinflection cases and a representative 80-row actual database-adapter fixture are included. Full final archives carry 1,297,412 term rows, 1,006,753 metadata rows, 10,384 kanji and 74 tags. Rows are not distinct words.
 
 Stable 1.0.3 and beta 1 remain unchanged. Beta 2 is a prerelease. Current live browser-extension import, native camera calibration, app localization and Store readiness remain separate gates. No GitHub Actions were run.
+
+## 21 November 2026 recheck
+
+| Check | Result |
+|---|---|
+| Producer suite | 50 tests passed with the pinned Sudachi tokenizer and zero skips. |
+| Native release | All 12 packages passed compressed and expanded SHA-256, SQLite integrity, and dictionary regression checks. |
+| Browser releases | Both full ZIPs passed the pinned Yomitan parser and public legacy Migaku SQLite importer. Each contained 1,297,412 term rows. |
+| Browser fixture | The Yomitan database-adapter fixture passed using fake IndexedDB, including 14 deinflection cases. |
+| Repository presentation | Verified desktop and narrow-screen renders of the German beta specimen. The README follows the dot. badge, navigation and credits standard. |
+
+The repository's schema-2 Python reference lookup now resolves more casual past and completion forms through class-checked deinflection. The regression set covers 鎌かけて, 鎌かけてる, 鎌かけてた, 鎌かけちゃった, 沼ってる, 沼ってた and 沼っちゃった. It verifies 物ノ怪 in German and 羅睺 with the English fallback.
+
+The published beta packages passed their original checksums. These repository changes do not revise the published archives or update the lookup engines built into installed apps. Current Migaku Early Access and Yomitan extension installs still need direct testing.

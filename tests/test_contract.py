@@ -66,8 +66,10 @@ class ContractTests(unittest.TestCase):
             build_fixtures(root)
             index = AtlasIndex(root/'atlas-core.sqlite', {language: root/('atlas-'+language+'.sqlite') for language in ['en', 'de']})
             try:
-                cases = [('物ノ怪', 'jmdict:ja:1502400'), ('鎌かけてる', 'jmdict:ja:1852260'),
-                         ('沼ってる', 'jmdict:ja:2854926'), ('羅睺', 'jmdict:ja:2854053')]
+                cases = [('物ノ怪', 'jmdict:ja:1502400'), ('鎌かけて', 'jmdict:ja:1852260'), ('鎌かけてる', 'jmdict:ja:1852260'),
+                         ('鎌かけてた', 'jmdict:ja:1852260'), ('鎌かけちゃった', 'jmdict:ja:1852260'),
+                         ('沼ってる', 'jmdict:ja:2854926'), ('沼ってた', 'jmdict:ja:2854926'),
+                         ('沼っちゃった', 'jmdict:ja:2854926'), ('羅睺', 'jmdict:ja:2854053')]
                 for query, identity in cases:
                     results = index.search(query, 'de')
                     self.assertEqual([r['entryId'] for r in results].count(identity), 1, query)

@@ -2,13 +2,19 @@
 
 Policy v2 — researched 18 November 2026. Applies to registered dot. Store products. Independent projects maintain their own presentation policy. App Store optimization (ASO) means relevant discovery plus an honest, convincing product page; rankings or downloads are never guaranteed. Recheck Apple's linked requirements and the target app's live App Store Connect controls before each release: platform eligibility and upload specifications change.
 
+Apply the [Apple and Android product standard](CROSS_PLATFORM_STANDARD.md) to release readiness for design, localization, accessibility, identity and data recovery.
+
 ## 1. Release brief before assets or metadata
 
 Identify the App Store ID, bundle ID, platform, storefront/localization, selected build and source commit. Read the app's local marketing brief, Store-scope document, current listing and review messages. A repository version, archived metadata file or successful upload is not proof of what is live. Keep Store and community capabilities separate.
 
 Write one audience, one primary problem, one main outcome and a short feature-to-evidence matrix. Every advertised feature must have an implemented flow and verification in the selected Store build/platform. Cover the meaningful shipped features across the screenshot story, description and optional preview; do not cram every setting into one image. Map secondary features to copy or explain why omitted. Pending PRs and planned features are not marketing evidence.
 
+Follow the [app version and Git naming rules](AGENT_DEVELOPMENT.md#app-version-and-git-naming) before assigning the marketing version, upload build number or release tag.
+
 Keep app versions and release timing independent. Align suite typography, spacing, semantic colors, tone and release terminology through the adopted dot. kit; retain read.'s reading identity, sovo.'s listening identity and Immersed.'s learning identity. Do not rename bundle IDs, URL schemes or data locations. Never delay a necessary safety/bug fix solely to synchronize campaigns.
+
+Before an iOS submission or resubmission, run the [App Store Compliance preflight](TOOL_CATALOG.md#store-compliance-preflight) on the release checkout when available. Confirm applicable findings against Apple's current requirements, the selected build, and App Store Connect. Keep native review evidence and owner authorization in the release process.
 
 ## 2. Three different public asset types
 
@@ -34,6 +40,8 @@ Use original, licensed or demonstrably redistributable sample media. Avoid perso
 
 Retain the raw captures, editable composition sources, export instructions and an asset manifest in the app's established marketing/release layout. Record build/source, device/OS, locale, feature, capture method, sample-content rights and export dimensions/hash. Keep private review media and credentials out of public Git. Use existing large-asset storage conventions rather than committing duplicate rendered videos.
 
+**Rounded corners are required on public App Store release artwork.** Round the corners of visible app captures, device frames and inset image panels within the composition. Apply this to every screenshot card, including reused cards, and to other eligible still artwork and preview poster designs where Apple permits framing. Export a full rectangular image with an opaque background at the required dimensions. Keep controls and essential text clear of the corner mask. Inspect all platforms and localizations at full size and at thumbnail size before submission. Preserve raw captures and private App Review evidence as recorded.
+
 ## 4. Video and visual tooling
 
 Load Impeccable and Hallmark for screenshot/marketing design and copy review; preserve the established app identity. For video production load Hyperframes and its required render workflow. Native capture comes first; use the owner's approved background capture tools. If a necessary tool is unavailable, report it instead of inventing a capture or silently switching to a personal screen session. Keep these tools outside app runtime dependencies.
@@ -50,7 +58,26 @@ Choose search intent from the target users' actual problem and verified features
 
 Keep keyword terms relevant and comma-separated; avoid duplicates already covered by name/subtitle/category, filler and unauthorized competitor/trademark terms. Promotional text is for timely value, not keyword stuffing; Apple says it does not affect search ranking. Write a clear opening description, scannable feature benefits, requirements and honest limitations. Do not promise free supplied books/videos, universal sync, AI, DRM access or offline behavior without verification. Keep monetization, privacy, support and What's New consistent with the actual release.
 
-Select supported locales based on the product's real audience and ability to support them; en-US, de-DE and ja-JP are candidates, not an automatic promise of translated app UI. Native-language review must check search phrasing, cultural fit, line breaks and screenshot readability. Clearly disclose interface-language limits. Do not mechanically translate a comma list or claim one locale's search results prove another's demand.
+Select supported locales based on the product's real audience and ability to support them; en-US, de-DE and ja-JP are candidates, not an automatic promise of translated app UI. Check localized search phrasing, cultural fit, line breaks and screenshot readability. AI translations and internal agent checks are accepted. External language review is optional. Clearly disclose interface-language limits. Do not mechanically translate a comma list or claim one locale's search results prove another's demand.
+
+### What’s New for every app update
+
+Every dot. App Store update must have version-specific **What’s New** notes for each submitted platform and locale where Apple provides the field. Start with the changes actually included in the selected build. Save the final copy with the repository’s release metadata and carry the same copy into App Store Connect.
+
+- Start each nonblank line with a literal `• `. Use plain text, one bullet per line, and no introductory or closing paragraphs, standalone headings, or Markdown formatting.
+- Use one short sentence per bullet. Aim for one to five bullets and put the most useful change first. A patch can have one bullet when that is all that changed.
+- Name the feature, action, or fix and what the user will notice. Replace generic filler with a specific, verified change. Keep internal commit details out unless they explain a user-visible result.
+- Match each platform’s actual changes. Localize the wording naturally for each submitted locale while preserving the bullet format, and respect Apple’s current field limit.
+- Before submission, compare the saved text with the selected build and the repo copy. Check the App Store Connect display or read the field back through the API and confirm the bullets and line breaks survived. Correct missing notes and paragraph blocks before proceeding.
+
+Example format for a hypothetical update:
+
+```text
+• Jump to a saved highlight from search.
+• Fixed a crash when opening some EPUB files.
+```
+
+[Things 3](https://apps.apple.com/us/app/things-3/id904237743) uses short bullets that name the affected part of the app. [Obsidian](https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442) calls out platform-specific changes clearly. [BookPlayer](https://apps.apple.com/us/app/bookplayer/id1138219998) names concrete bugs, such as a Watch launch crash. Use these examples for specificity and prioritization. Keep the dot. notes in the flat bullet format above.
 
 ## 6. App Store Connect capability plan
 
@@ -75,6 +102,7 @@ For each App Store setup, version, or release task, inspect the actual App Store
 | --- | --- |
 | Build and artwork | Select the intended build. Check the compiled app icon and any required listing artwork, including platform variants. Correct the asset catalog and rebuild if the icon itself is wrong. Populate the required screenshot sets and applicable previews. |
 | Product page | Complete the name, subtitle, category, description, keywords, support URL, and applicable marketing, copyright and version fields. Check localized metadata and media for each intended storefront. |
+| What’s New | For each update, verify localized, build-specific notes in the [bullet format](#whats-new-for-every-app-update) and check that the saved field matches the repository’s release metadata. |
 | Age and accessibility | Answer the age-rating questionnaire from actual content and capabilities, including web access, user content and communication where present. Complete applicable accessibility declarations from features the app actually supports. |
 | Privacy and compliance | Check that the privacy policy and labels match the build, including third-party SDKs and enabled services. Complete applicable content rights, encryption/export, license, trader and region-specific declarations using documented facts and authorized decisions. |
 | Review and distribution | Complete reviewer contact, notes, demo access, sample files, requested evidence, and applicable availability, pricing and release settings. Use the owner’s approved commercial and distribution choices. |
@@ -96,7 +124,7 @@ Audience / core outcome / feature-to-evidence coverage and limitations:
 Locales / name / subtitle / keywords / category / description / promo / What's New:
 Screenshot story (order, benefit, real capture, build/device/OS, locale, rights):
 Previews and creative assets (separate types, editable source, eligibility):
-Export dimensions/format/hash / rendered review / upload IDs and processing:
+Export dimensions/format/hash / rounded corners checked in all still artwork / rendered review / upload IDs and processing:
 App Store Connect fields and assets complete / declarations and URLs checked:
 Private physical-device review demo and reviewer steps, if requested:
 PPO / CPP / analytics / reviews / events / featuring: choice and reason:

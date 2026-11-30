@@ -1,3 +1,11 @@
+# kotoba-atlas
+
+Versioned Japanese dictionary data for offline lookup, with English and German editions, readings, kanji, pitch accent and frequency.
+
+[Dictionary downloads](https://github.com/Somamill/kotoba-atlas/releases) · [Setup and licenses](README.md)
+
+**Documentation:** English · [日本語](OVERVIEW.ja.md) · [Deutsch](OVERVIEW.de.md)
+
 <p align="center"><img src="docs/media/atlas-icon.svg" width="112" height="112" alt="Kotoba Atlas icon"></p>
 
 <h1 align="center">Kotoba Atlas</h1>

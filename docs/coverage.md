@@ -1,5 +1,7 @@
 # Coverage
 
+[Native language packs, downloads and storage](language-packs.md) lists all published schema-2 packs. The historical counts below describe the English and German browser ZIPs.
+
 See [the edition feature matrix](compatibility.md), [community research](research.md), and [release reports](releases/1.0.0).
 
 The English and German archives each contain every public feature layer in one file. Counts represent term/reading pairs and include names, orthographic variants and reference entries. Names are retained but ranked below ordinary vocabulary. Source inflection rules are preserved when explanations merge.

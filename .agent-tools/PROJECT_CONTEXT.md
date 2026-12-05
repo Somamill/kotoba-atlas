@@ -32,5 +32,9 @@ Issue #5 reproduced in the native Mac app. Semantic extraction excludes linked-w
 
 Beta 2 adds source-scoped form restrictions in the shared core and removes unused pack reverse indexes without changing lexical records. Final 12-package and both full browser imports pass; 50 producer tests, zero skips. Native OCR reliability and app release remain separate blockers. Actions remain disabled.
 
+
 ## Producer reliability pass
 Final cores collect SQLite statistics after bulk construction of the existing indexes. Package bindings and payload schemas remain at version 2. The local release stages a candidate and seals its hashes before exposing the final directory. See [producer reliability evidence](../docs/validation/producer-reliability.md) and the [consumer contract](../docs/consumer-contract.md). Current consumer checks use regenerated fixture bytes. Physical-device timing, deployed narai generation checks and live extension import remain separate.
+
+## Published language catalogue
+The README and `docs/language-packs.md` expose all ten published schema-2 language packs, with separate browser ZIP and consumer support. `scripts/report_language_packs.py` reads published coverage and can verify released gzip files as a stream without writing dictionaries to disk.

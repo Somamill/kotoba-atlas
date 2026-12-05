@@ -6,6 +6,8 @@ Apply the [Apple and Android product standard](CROSS_PLATFORM_STANDARD.md) to re
 
 ## 1. Release brief before assets or metadata
 
+Before preparing the release presentation, use [Product flow, character, and earned retention](PRODUCT_FLOW.md) and the app's product brief to check the first task, useful return, evidence freshness, and the match between Store claims and the real first session.
+
 Identify the App Store ID, bundle ID, platform, storefront/localization, selected build and source commit. Read the app's local marketing brief, Store-scope document, current listing and review messages. A repository version, archived metadata file or successful upload is not proof of what is live. Keep Store and community capabilities separate.
 
 Write one audience, one primary problem, one main outcome and a short feature-to-evidence matrix. Every advertised feature must have an implemented flow and verification in the selected Store build/platform. Cover the meaningful shipped features across the screenshot story, description and optional preview; do not cram every setting into one image. Map secondary features to copy or explain why omitted. Pending PRs and planned features are not marketing evidence.

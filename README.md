@@ -85,6 +85,14 @@ python3 -m unittest discover -s tests
 
 The build verifies pinned inputs and checks the transfer budget. [Release reports](docs/releases/1.0.3) | [Source audit](docs/folder-audit.md) | [Historical releases](https://github.com/Somamill/kotoba-atlas/releases)
 
+## Development roadmap
+
+Atlas supplies versioned dictionary data to readers and study apps. Its producer tests already exercise structured senses and English fallback.
+
+- **Definition accuracy.** Reproduce German 半分 and English ノリのいい against a named downloadable pack. Compare with the upstream sense and the generated record, then exercise a consumer lookup. The existing regression covers part of the English report, so check the published artifact before closing either issue. [German report](https://github.com/Somamill/kotoba-atlas/issues/16) · [English report](https://github.com/Somamill/kotoba-atlas/issues/5) · [Producer tests](tests/test_structured.py)
+- **Name coverage.** Check 隠密局 and 公儀隠密局 against the licensed sources. Document the expected result, reading and fallback when a source lacks an entry. [Names report](https://github.com/Somamill/kotoba-atlas/issues/6)
+- **Pack cost and compatibility.** Compare compressed size, installed size and cold exact-form lookup against the previous pack using the same corpus and device. Exercise one compatible consumer before promoting a new artifact. [Producer validation](docs/validation/producer-reliability.md)
+
 ## Part of dot.
 
 Kotoba Atlas powers Japanese lookup in **dict.** and is part of the [dot. app family](https://github.com/Somamill/dot-brand-kit/blob/main/CATALOGUE.md). Project code is MIT-licensed. Dictionary data and artwork retain their respective licences.

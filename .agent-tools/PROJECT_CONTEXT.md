@@ -44,3 +44,5 @@ The German browser dictionary builder separates WaDoku's noun and adverb labels 
 The schema-2 reference lookup in `scripts/contract_lookup.py` handles standalone conjugations of する and 来る with the verb class recorded in the source data. See the constrained-inflection tests in `tests/test_contract.py`.
 
 The local subtitle lookup helper stores one winning decision per token and reconstructs the match path after scoring. The lookup interface and released dictionary schema stay compatible.
+
+When the local subtitle helper returns archive definitions, it reads each referenced bank once and discards unselected records between banks.

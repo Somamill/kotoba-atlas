@@ -44,7 +44,7 @@ The helper retrieves existing entries; it does not generate meanings.
    Accept a result only when the existing headword has the required source verb rule.
    This is a bounded supplement, not a replacement for Yomitan's full deinflection engine.
 6. Return the matched span, headword, method, original source definitions when requested,
-   and alternative headword/readings. Names are distinguished from lexical entries.
+   and alternative headword/readings. With `--archive`, the helper groups selected entries by term bank and reads each bank once. It keeps the requested definitions in cue order and releases the other records before decoding the next bank. Names are distinguished from lexical entries.
 
 Exact fragments receive a penalty when they do not fit the analyzer's verb/adjective evidence.
 This avoids treating an inflected verb stem as an unrelated noun just because it is an exact string.

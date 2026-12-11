@@ -24,6 +24,20 @@ class BuildTests(unittest.TestCase):
                    ('欠', '', 0, 'missing', None, '', 0))
         with self.assertRaisesRegex(ValueError, 'Unresolved structured redirects'):
             build.resolve_redirects(db)
+    def test_wadoku_keeps_noun_and_adverb_glosses_under_distinct_labels(self):
+        source = 'als N.3 /Hälfte/Halbteil /Hälfte/Halbteiladverbial0 /halb/hälftig /halb/hälftig/'
+        self.assertEqual(build.wadoku_glosses(source), [
+            'als N. (3)', 'Hälfte', 'Halbteil', 'adverbial (0)', 'halb', 'hälftig',
+        ])
+
+    def test_wadoku_preserves_unrecognized_and_nonrepeated_text(self):
+        source = 'als N.1 /Teil/Anteiladverbial0 /teilweise/'
+        self.assertEqual(build.wadoku_glosses(source), [
+            'als N.1', 'Teil', 'Anteiladverbial0', 'teilweise',
+        ])
+        self.assertEqual(build.wadoku_glosses('/Vitamin B12/Coenzym Q10/'),
+                         ['Vitamin B12', 'Coenzym Q10'])
+
     def test_duplicate_gloss_keeps_all_verb_rules(self):
         db = sqlite3.connect(':memory:')
         db.execute('CREATE TABLE definitions(term TEXT, reading TEXT, source INTEGER, gloss TEXT, rules TEXT, score INTEGER, UNIQUE(term,reading,source,gloss))')

@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'scripts'))
 from adapters import fiction, jmdict, jmnedict, omw
 from contract import Builder, export, normalized, sha
 from structured import present
-from contract_lookup import AtlasIndex, language_candidates
+from contract_lookup import AtlasIndex, accepts, inflected_forms, language_candidates
 from consumer_fixtures import build as build_fixtures
 from browser_contract import export as export_browser
 
@@ -149,6 +149,18 @@ class ContractTests(unittest.TestCase):
             self.assertIn('these days', meanings('今日', 'こんにち'))
             self.assertNotIn('Boolean operator', meanings('＆', 'アンド'))
             self.assertIn('Boolean operator', meanings('ＡＮＤ', 'アンド'))
+
+    def test_standalone_irregular_verbs_keep_their_source_class(self):
+        cases = [('した', 'する', 'vs'), ('しました', 'する', 'vs'), ('していた', 'する', 'vs'),
+                 ('来た', '来る', 'vk'), ('来ない', '来る', 'vk'), ('来ました', '来る', 'vk')]
+        for query, lemma, expected_class in cases:
+            with self.subTest(query=query):
+                matching = [rule for term, rule in inflected_forms(query) if term == lemma]
+                self.assertIn(expected_class, matching)
+                self.assertFalse(any(accepts('n', rule) for rule in matching))
+        self.assertIn(('勉強する', 'vs'), inflected_forms('勉強しました'))
+        for suffix in ['ました', 'ない', 'た']:
+            self.assertNotIn(('る', 'v1'), inflected_forms(suffix))
 
     def test_script_candidates_do_not_force_ambiguous_language(self):
         self.assertEqual({x['language'] for x in language_candidates('日本')}, {'ja', 'zh'})

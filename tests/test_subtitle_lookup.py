@@ -8,7 +8,7 @@ import unittest
 import zipfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from lookup import AtlasLookup, build_index, kana
+from lookup import AtlasLookup, attach_definitions, build_index, kana
 from subtitle_audit import captions, clean_caption, decode
 from download_subtitles import safe_url, select_files, save_manifest
 
@@ -24,6 +24,20 @@ class SubtitleTests(unittest.TestCase):
 
     def test_speaker_labels_are_not_dialogue_but_internal_parentheses_remain(self):
         self.assertEqual(clean_caption('（太郎）そういうこと（多分）'), 'そういうこと（多分）')
+
+    def test_archive_details_preserve_interleaved_and_repeated_matches(self):
+        from unittest.mock import Mock
+
+        banks = {'a': [[None] * 5 + [['first']], [None] * 5 + [['second']]],
+                 'b': [[None] * 5 + [['another bank']]]}
+        source = Mock()
+        source.read.side_effect = lambda bank: json.dumps(banks[bank])
+        matches = [{'entry': {'bank': bank, 'position': position}}
+                   for bank, position in [('a', 1), ('b', 0), ('a', 0), ('a', 1)]]
+        attach_definitions(source, matches)
+        self.assertEqual([match['definitions'] for match in matches],
+                         [['second'], ['another bank'], ['first'], ['second']])
+        self.assertEqual(source.read.call_count, 2)
 
     def test_cp932_and_utf16_decode_without_lossy_replacement(self):
         for encoding in ['cp932', 'utf-16']:

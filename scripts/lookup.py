@@ -189,6 +189,18 @@ class AtlasLookup:
         self.db.close()
 
 
+def attach_definitions(source, matches):
+    """Read each referenced term bank once, keeping only the selected definitions."""
+    by_bank = {}
+    for match in matches:
+        by_bank.setdefault(match['entry']['bank'], []).append(match)
+    for bank, bank_matches in by_bank.items():
+        rows = json.loads(source.read(bank))
+        for match in bank_matches:
+            match['definitions'] = rows[match['entry']['position']][5]
+        del rows  # Release unselected records before decoding the next bank.
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--index', type=Path, required=True)
@@ -220,12 +232,7 @@ def main():
                 if digest(args.archive) != lookup.metadata['archive_sha256']:
                     raise ValueError('Archive does not match this index; rebuild the index.')
                 with zipfile.ZipFile(args.archive) as source:
-                    banks = {}
-                    for match in result['matches']:
-                        entry = match['entry']
-                        if entry['bank'] not in banks:
-                            banks[entry['bank']] = json.loads(source.read(entry['bank']))
-                        match['definitions'] = banks[entry['bank']][entry['position']][5]
+                    attach_definitions(source, result['matches'])
             print(json.dumps(result, ensure_ascii=False, indent=2))
         finally:
             lookup.close()

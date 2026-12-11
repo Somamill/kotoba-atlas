@@ -20,3 +20,5 @@ Creative Commons licence texts: https://creativecommons.org/licenses/by-sa/4.0/l
 ## Atlas usage notes (1.0.1)
 
 `data/usage-notes.json` supplies short English/German usage adaptations and original Japanese example sentences. Its lexical references are Wiktionary contributors, linked individually in that file and each exported entry. Lexical adaptations, German translations and examples are distributed under CC BY-SA 4.0. Changes include paraphrasing, translation, register notes and examples written for Kotoba Atlas. The narrower and broader senses of 蛙化現象 are distinguished using the English and Japanese Wiktionary entries. Source histories and contributor lists are available from those linked pages. These notes supplement the existing sources and do not replace their notices.
+
+For WaDoku EDICT entries such as 半分, the German edition displays noun and adverb labels on their own lines and retains the number printed with each label. Where the export repeats both lists of glosses verbatim, the builder keeps one copy per group in source order.

@@ -38,3 +38,5 @@ Final cores collect SQLite statistics after bulk construction of the existing in
 
 ## Published language catalogue
 The README and `docs/language-packs.md` expose all ten published schema-2 language packs, with separate browser ZIP and consumer support. `scripts/report_language_packs.py` reads published coverage and can verify released gzip files as a stream without writing dictionaries to disk.
+
+The German browser dictionary builder separates WaDoku's noun and adverb labels when both gloss groups repeat verbatim in the EDICT export. See DATA-LICENSES.md for the source and conversion.

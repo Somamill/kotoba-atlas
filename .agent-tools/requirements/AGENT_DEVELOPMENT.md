@@ -18,6 +18,8 @@ When asked to complete, check, or fix requirements for a registered dot. product
 
 Use the [dot. control standard](https://github.com/Somamill/dot-brand-kit/blob/main/docs/CONTROLS.md#shared-action-meanings) for import, search, dismissal and selection. Use an arrow into a tray for file import, a magnifier for search and an xmark for standalone dismissal. Prefer native navigation and selection when available. Mark custom selection visually and announce it to assistive technology. Reuse existing localized control labels, app accents and feature workflows.
 
+For each registered app, follow the [swipe interaction standard](https://github.com/Somamill/dot-brand-kit/blob/main/docs/CONTROLS.md#swipes-and-direct-manipulation). Check each native navigation, sheet, actionable row and content surface when changing it. Include a non-gesture equivalent, protect editing and scrolling, and test completed and canceled gestures on the relevant platform.
+
 ## App version and Git naming
 
 - Give each app and independently shipped edition its own `MAJOR.MINOR.PATCH` series. Increase MAJOR for intentionally incompatible changes to a supported public contract, such as dropping a supported platform or removing compatibility with existing user data. Increase MINOR for backwards-compatible features and PATCH for backwards-compatible fixes. Reset lower numbers when a higher number increases. Use `1.0.0` for the first stable release. For an existing pre-stable `0.x` series, ship intentional breaking changes in a new minor version and document them.
@@ -56,6 +58,8 @@ Wire the user data store to iCloud and configure the target’s entitlements and
 For App Store work, complete all required and applicable App Store Connect fields and assets using the [release checklist](APP_STORE_PLAYBOOK.md#complete-app-store-connect). Fix routine omissions independently using verified build and product facts and the task's existing authorization. Ask the owner only for missing facts or decisions that require their input, and continue other work while blocked. Every App Store update needs localized, build-specific [What’s New bullets](APP_STORE_PLAYBOOK.md#whats-new-for-every-app-update). Check the saved App Store Connect text for the same bullets and line breaks before submission.
 
 For GitHub README and portfolio work, follow [README presentation](https://github.com/Somamill/dot-brand-kit/blob/main/docs/README_PRESENTATION.md). Use a short badge row and text navigation with verified destinations. Use approved socials from the shared Credits registry. Include the shared Ko-fi support link in repository READMEs. For dot. social profiles, reuse the approved icon tiles and artwork linked in that standard. Check profile crops and links on the live page after publishing.
+
+Every top-level Home, Library, or equivalent landing control must support [return to root on re-selection](https://github.com/Somamill/dot-brand-kit/blob/main/docs/ROOT_NAVIGATION.md). Check this while changing app navigation, including keyboard and assistive activation where available.
 
 ## Boundaries
 

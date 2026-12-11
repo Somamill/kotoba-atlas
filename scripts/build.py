@@ -75,6 +75,25 @@ def clean(value):
     return '\n'.join(line.strip() for line in text.splitlines() if line.strip())
 
 
+def wadoku_glosses(gloss):
+    """Recover the two labelled groups in WaDoku's repeated noun/adverb export."""
+    grouped = re.fullmatch(r'als N\.(\d+) +/(.+?)adverbial(\d+) +/(.+)/', gloss)
+    if grouped:
+        noun_marker, noun_text, adverb_marker, adverb_text = grouped.groups()
+        result = []
+        for label, section in [(f'als N. ({noun_marker})', noun_text),
+                               (f'adverbial ({adverb_marker})', adverb_text)]:
+            words = [word.strip() for word in section.split('/')]
+            half = len(words) // 2
+            if not all(words) or words[:half] != words[half:]:
+                break
+            result.extend([label, *words[:half]])
+        else:
+            return result
+
+    return [word.strip() for word in gloss.split('/') if word.strip()]
+
+
 def wadoku_rows(path):
     with tarfile.open(path) as tar:
         member = next(m for m in tar.getmembers() if m.name.endswith('/wadokudict'))
@@ -86,7 +105,7 @@ def wadoku_rows(path):
             if not match:
                 raise ValueError(f'Unparsed WaDoku entry: {text[:120]}')
             term, reading, gloss = match.groups()
-            definitions = [g.strip() for g in gloss.split('/') if g.strip()]
+            definitions = wadoku_glosses(gloss)
             yield [term, reading, '', '', 0, definitions, -1, '']
 
 

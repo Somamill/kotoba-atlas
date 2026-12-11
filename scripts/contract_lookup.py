@@ -14,7 +14,8 @@ def inflected_forms(query):
     forms = [(query, None)]
     for rule in INFLECTIONS['rules']:
         suffix = rule['suffix']
-        if query.endswith(suffix) and len(query) > len(suffix):
+        # A suru or kuru conjugation can be the entire word, without a compound stem.
+        if query.endswith(suffix) and (query != suffix or rule['class'] in {'vs', 'vk'}):
             forms.append((query[:-len(suffix)]+rule['replacement'], rule['class']))
     if query in INFLECTIONS['irregular']:
         forms.append((INFLECTIONS['irregular'][query], 'v5'))

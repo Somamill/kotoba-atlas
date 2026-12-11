@@ -30,6 +30,8 @@ Run `python scripts/pipeline.py --output dist/<new-candidate> --revision <revisi
 
 ## Consumer examples and verified boundary
 
+In the reference lookup, searching しました can return する and searching 来た can return 来る. These reversals require the corresponding source verb class. Regular endings such as ました still require a preceding stem.
+
 `python scripts/consumer_fixtures.py <directory>` builds small release-format indexes from attributed real JMdict records and curated fiction/usage annotations. `dict.` loads them through its Swift `DictionaryStore(core:packs:language:coreSHA256:)`; its tests cover the same canonical identities, primary-only presentation, English fallback, reverse lookup, constrained inflections, generation mismatch, staged activation, rollback and corrupt-package rejection. `immersed` loads identical bytes through `server/atlas-contract.cjs` and projects selected senses into its existing entry interface. The community migration branch also implements a staged background installer, checks the package bytes and core binding, and retains the previous generation for rollback ([narai PR #24](https://github.com/Somamill/narai/pull/24)). Public narai main still documents a separate bundled 1.0.0 Store dictionary. The private Store build and any deployed catalogue switch require independent verification. The producer candidate leaves the existing release catalogues intact.
 
 See the [producer reliability report](validation/producer-reliability.md) for regenerated consumer fixtures, full-corpus checks and remaining device verification.

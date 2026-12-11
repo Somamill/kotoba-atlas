@@ -108,10 +108,11 @@ class AtlasLookup:
             raise ValueError('Analyze at most 2,000 characters per cue.')
         tokens = self.tokens(text)
         # A bounded token lattice keeps original offsets and cannot cross punctuation.
-        best = [(0, []) for _ in range(len(tokens) + 1)]
+        scores = [0] * (len(tokens) + 1)
+        choices = [None] * len(tokens)
         for start in range(len(tokens) - 1, -1, -1):
             first = tokens[start]
-            best[start] = best[start + 1]
+            scores[start] = scores[start + 1]
             if first['pos'][0] in {'補助記号', '記号', '空白'}:
                 continue
             for end in range(start + 1, min(len(tokens), start + 8) + 1):
@@ -162,16 +163,26 @@ class AtlasLookup:
                     content = sum(t['pos'][0] in CONTENT_POS for t in tokens[start:end])
                     value = (100 * content + len(surface) * 3 + 4 * (end-start-1)
                              if entry['kind'] == 'lexical' else 1) - penalty - reading_penalty - mismatch(entry)
-                    score = value + best[end][0] - 1
-                    if score > best[start][0]:
+                    score = value + scores[end] - 1
+                    if score > scores[start]:
                         item = {'surface': surface, 'start': first['start'], 'end': last['end'],
                                 'token_start': start, 'token_end': end,
                                 'method': method + ('+reading' if entry['term'] != term else ''),
                                 'entry': entry, 'alternatives': [
                                     {'term': r['term'], 'reading': r['reading'], 'kind': r['kind']}
                                     for r in matches if r != entry][:4]}
-                        best[start] = (score, [item] + best[end][1])
-        return {'tokens': tokens, 'matches': best[0][1]}
+                        scores[start] = score
+                        choices[start] = item
+        matches = []
+        index = 0
+        while index < len(tokens):
+            item = choices[index]
+            if item is None:
+                index += 1
+            else:
+                matches.append(item)
+                index = item['token_end']
+        return {'tokens': tokens, 'matches': matches}
 
     def close(self):
         self.entries.cache_clear()

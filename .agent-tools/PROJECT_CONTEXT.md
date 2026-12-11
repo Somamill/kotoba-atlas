@@ -38,3 +38,5 @@ Final cores collect SQLite statistics after bulk construction of the existing in
 
 ## Published language catalogue
 The README and `docs/language-packs.md` expose all ten published schema-2 language packs, with separate browser ZIP and consumer support. `scripts/report_language_packs.py` reads published coverage and can verify released gzip files as a stream without writing dictionaries to disk.
+
+The local subtitle lookup helper stores one winning decision per token and reconstructs the match path after scoring. The lookup interface and released dictionary schema stay compatible.

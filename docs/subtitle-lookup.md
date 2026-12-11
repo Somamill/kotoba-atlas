@@ -124,3 +124,5 @@ python3.13 -m venv .cache/analysis-venv
 Use the English ZIP and a separate index to reproduce the English report.
 The index is rebuilt atomically; failed builds preserve an existing index.
 The released ZIP and installed browser dictionaries are never modified.
+
+The local analyzer scores candidate spans from the end of the cue and reconstructs the selected matches once. Its path storage grows linearly with the token count, including for cues near the 2,000-character limit.

@@ -1,5 +1,7 @@
 # kotoba-atlas
 
+[Get dict. for iPhone, iPad and Mac](https://apps.apple.com/app/id6836307774) · [Download dictionary data](#download)
+
 Versioned Japanese dictionary data for offline lookup, with English and German editions, readings, kanji, pitch accent and frequency.
 
 [Dictionary downloads](https://github.com/Somamill/kotoba-atlas/releases) · [Setup and licenses](README.md)

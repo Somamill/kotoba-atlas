@@ -38,7 +38,7 @@ See the [producer reliability report](validation/producer-reliability.md) for re
 
 ## Coverage boundaries
 
-All ten definition-language families have explicit package and reverse-index capabilities. Headword adapters currently cover Japanese and English; reverse queries search all included definition-language glosses and equivalents. Arabic and Portuguese WordNet records provide labelled translation equivalents, not full explanatory native definitions. Japanese includes actual Japanese WordNet definitions. JMdict supplies German/Russian and other available language senses; source coverage varies by entry. No UI translation or English fallback is counted as native-definition coverage.
+All ten definition-language families have explicit package and reverse-index capabilities. Headword adapters currently cover Japanese and English; reverse queries search explicitly selected, installed definition-language glosses and equivalents. Entry-level English fallback changes presentation of an already matched entry, not the language scope of reverse retrieval. Arabic and Portuguese WordNet records provide labelled translation equivalents, not full explanatory native definitions. Japanese includes actual Japanese WordNet definitions. JMdict supplies German/Russian and other available language senses; source coverage varies by entry. No UI translation or English fallback is counted as native-definition coverage.
 
 Curated slang annotations attach to explicitly reviewed JMdict identities where verified (`data/usage-identities.json`). ワンチャン as “one chance/maybe” stays distinct from the dog homograph. Upstream records are not merged merely because gloss text looks alike. Unchanged sense IDs survive example enrichment; changed semantic content receives a new sense identity.
 
@@ -89,3 +89,36 @@ usually-kana (`uk`) forms. The reading column remains searchable. A pinned real
 Yomitan IndexedDB fixture checks written-name reading and kana-only-name lookup;
 full-edition parser checks cover every bank. These do not certify the current
 Migaku browser extension.
+
+## Cross-consumer lookup invariants
+
+[`tests/fixtures/lookup-parity.json`](../tests/fixtures/lookup-parity.json)
+contains reusable behavioral expectations on the same release-format
+consumer fixture, including normalized kana, source reading/spelling
+restrictions, selected-language reverse scope, entry-level fallback, and
+whole-expression rank. The reference reader and browser export projection
+tests consume this file. Consumers should run the supported cases when
+adopting lookup changes; compare relative invariants, not entire result
+order across different corpus sizes or host tokenizers.
+
+The reference native reader accepts optional ordered
+`additional_languages` in addition to the primary language. It searches
+only installed selected indexes, tries complete ordered expressions
+before loose all-word matches, and accepts at most 32 reverse tokens
+without silently truncating a longer query. The first selected language
+with applicable senses supplies the displayed meaning; English fills gaps
+only when none of the selected languages has one. The 240-candidate
+projection may skip a later reverse pass only when strictly better
+candidates already fill that window.
+
+Platform capability boundaries are intentional: browser exports supply
+portable term/reading rows and form-specific senses; selected-language FTS
+and phrase-ranking behavior depend on the host and are not asserted for
+the ZIP format. A lightweight browser starter may offer Japanese headword/reading lookup
+with only a bounded language subset; that direct-only scope does not imply
+full reverse search support. Native consumers with one selected language should run the single-language
+cases; consumers with ordered multi-selection should also run the
+additional-language cases. A phrase-only implementation does not satisfy
+the ordered-plus-loose reverse retrieval invariant. Each native consumer
+must verify its own supported capabilities; no native build/device result
+follows from the reference fixture test.

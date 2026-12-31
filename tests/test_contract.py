@@ -150,6 +150,59 @@ class ContractTests(unittest.TestCase):
             self.assertNotIn('Boolean operator', meanings('＆', 'アンド'))
             self.assertIn('Boolean operator', meanings('ＡＮＤ', 'アンド'))
 
+    def test_shared_lookup_parity_fixture(self):
+        contract = json.loads((Path(__file__).parent/'fixtures/lookup-parity.json').read_text())
+        self.assertEqual(contract['schemaVersion'], 1)
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            build_fixtures(root)
+            index = AtlasIndex(root/'atlas-core.sqlite',
+                               {language: root/('atlas-'+language+'.sqlite') for language in ('en', 'de')})
+            try:
+                for case in contract['cases']:
+                    with self.subTest(case=case['id'], consumer='reference'):
+                        entries = index.search(case['query'], case['primaryLanguage'],
+                                               additional_languages=case.get('additionalLanguages', ()))
+                        ids = [entry['entryId'] for entry in entries]
+                        self.assertEqual(len(ids), len(set(ids)))
+                        if case.get('empty'):
+                            self.assertEqual(entries, [])
+                        for identity in case.get('absent', []):
+                            self.assertNotIn(identity, ids)
+                        ordered = case.get('ordered', [])
+                        positions = [ids.index(identity) for identity in ordered]
+                        self.assertEqual(positions, sorted(positions))
+                        for expectation in case.get('expect', []):
+                            self.assertIn(expectation['entryId'], ids)
+                            entry = entries[ids.index(expectation['entryId'])]
+                            if 'reading' in expectation:
+                                self.assertEqual(entry['matchedForm']['reading'], expectation['reading'])
+                            for field in ('definitionLanguage', 'fallback'):
+                                if field in expectation:
+                                    self.assertEqual(entry[field], expectation[field])
+                            glosses = ' '.join(gloss for sense in entry['senses'] for gloss in sense['glosses'])
+                            if 'includeGloss' in expectation:
+                                self.assertIn(expectation['includeGloss'], glosses)
+                            if 'excludeGloss' in expectation:
+                                self.assertNotIn(expectation['excludeGloss'], glosses)
+            finally:
+                index.close()
+            with zipfile.ZipFile(root/'Kotoba_Atlas_English_v0_0_0_beta_1.zip') as archive:
+                rows = [row for name in archive.namelist() if name.startswith('term_bank_')
+                        for row in json.loads(archive.read(name))]
+            for case in contract['cases']:
+                expected = case.get('browser')
+                if expected is None:
+                    continue
+                with self.subTest(case=case['id'], consumer='browser-export'):
+                    matches = [row for row in rows if row[0] == expected['term'] and row[1] == expected['reading']]
+                    self.assertTrue(matches)
+                    glosses = ' '.join(gloss for row in matches for gloss in row[5])
+                    if 'includes' in expected:
+                        self.assertIn(expected['includes'], glosses)
+                    if 'excludes' in expected:
+                        self.assertNotIn(expected['excludes'], glosses)
+
     def test_standalone_irregular_verbs_keep_their_source_class(self):
         cases = [('した', 'する', 'vs'), ('しました', 'する', 'vs'), ('していた', 'する', 'vs'),
                  ('来た', '来る', 'vk'), ('来ない', '来る', 'vk'), ('来ました', '来る', 'vk')]

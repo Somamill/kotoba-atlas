@@ -77,3 +77,24 @@ The real narai installer used local gzip streams and activated the core, English
 The rebuilt Swift consumer ran 600 distinct Japanese headword lookups on those installed files. Both arms returned a result for every query. Warm median was 1.05 → 0.71 ms and p95 was 16.28 → 10.60 ms. Process peak RSS was 58,605,568 → 63,619,072 bytes. The benchmark used one serial run per variant on macOS. Repeat with alternating order to estimate variance. This result measures the headword workload and leaves UI responsiveness and physical-device timing open.
 
 No physical-iPhone performance conclusion follows from these checks. Remaining release checks include physical-iPhone full-generation install, interrupted-download recovery and offline lookup under storage pressure, deployment of the narai catalogue and the private Store integration, and current browser-extension import. GitHub reported Actions disabled. No candidate package or catalogue was published.
+
+## Browser ZIP validator memory and decompression pass
+
+The browser validation command now CRC-checks each schema member as it
+loads and validates that member, instead of running a separate `testzip()`
+inflation pass first. Other members (licences, notices, images) are still
+read through EOF in 1 MiB chunks. The final archive SHA-256 uses streaming
+file hashing, not a whole-archive allocation. The index may be read once
+for edition selection and again for schema validation. The report format,
+edition checks, schema pins and lexical regressions are unchanged.
+
+A 67,406,330-byte synthetic ZIP with 30,011 rows across 61 term banks and a
+64 MiB opaque fixture asset was validated on Linux against the five pinned
+Yomitan schemas. Three alternating runs per version yielded identical
+validation-report bytes (including SHA-256): median peak RSS dropped from
+112,472 KiB to 49,920 KiB (56% lower); median wall time was 1.535 s versus
+1.432 s, with variable individual timings. The regression tests also verify
+that corrupt schema-bank and unparsed-member CRCs fail, the opaque asset is
+read in bounded chunks, and each schema bank is opened once. No actual
+released archives or dictionary data were changed, and this is a producer
+fixture result rather than a consumer installation-speed claim.

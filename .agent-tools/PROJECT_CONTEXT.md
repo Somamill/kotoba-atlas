@@ -46,3 +46,7 @@ The schema-2 reference lookup in `scripts/contract_lookup.py` handles standalone
 The local subtitle lookup helper stores one winning decision per token and reconstructs the match path after scoring. The lookup interface and released dictionary schema stay compatible.
 
 When the local subtitle helper returns archive definitions, it reads each referenced bank once and discards unselected records between banks.
+
+## Contemporary Japanese lexical audit — pending implementation (31 December 2026)
+
+[Issue #24](https://github.com/Somamill/kotoba-atlas/issues/24) is the authoritative open checklist for 21 corrective cases from the [pinned measured audit / draft PR #23](https://github.com/Somamill/kotoba-atlas/blob/5627713f8522f1e08abc864359f0b7a7d3048d6c/docs/validation/contemporary-japanese-audit-2026-12-31.md). It records 55 query forms checked against published stable and beta English/German browser ZIPs and beta native EN/DE/JA packs. 28 lexical, 25 absent exact forms, 2 name-only. Prioritize wrong German ばり/バリ intensifier mapping and lost modern German 界隈/滅 senses, then remaining items based on issue evidence. Future agents should reproduce and validate corrected source and built artifacts, link test results, and check items off individually. No dictionary payload changes, Actions, or release are implied.

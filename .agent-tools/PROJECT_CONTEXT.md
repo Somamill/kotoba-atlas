@@ -62,3 +62,5 @@ When the local subtitle helper returns archive definitions, it reads each refere
 ## Everyday German-Japanese phrase expansion
 
 [Social phrase audit and regression](../docs/validation/social-phrases-2027-01-01.md) adds 28 contextual German senses on existing JMdict IDs, 82 complete construction/variant reference checks, and one separately pinned role-reversal correction for 気を悪くする. Full released DE pack exact gloss audit is reproducible (166,106 senses, 109 new phrase strings); actual source-fed 54-entry subset improved from 3 to 82 correct first results. Preserve prior pride/year-end corrections and distinction between query aliases and definitions. Full corpus and installed native UI validation remain mandatory before publishing.
+
+- Offline full pinned JMdict phrase gate: `scripts/check_full_jmdict_phrases.py` builds baseline/candidate and verifies provenance, 94 German queries and five exact-reading homophone groups; actual 219,127-entry evidence in `docs/validation/full-jmdict-phrases-2027-01-01.md`. A full multi-source release and device checks remain required.

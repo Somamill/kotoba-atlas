@@ -41,7 +41,7 @@ The README and `docs/language-packs.md` expose all ten published schema-2 langua
 
 The German browser dictionary builder separates WaDoku's noun and adverb labels when both gloss groups repeat verbatim in the EDICT export. See DATA-LICENSES.md for the source and conversion.
 
-The schema-2 reference lookup in `scripts/contract_lookup.py` handles standalone conjugations of する and 来る with the verb class recorded in the source data. See the constrained-inflection tests in `tests/test_contract.py`.
+The schema-2 reference lookup in `scripts/contract_lookup.py` handles standalone conjugations of する and 来る with the verb class recorded in the source data. Reverse retrieval uses explicitly selected, installed languages (English display fallback is separate), complete phrases before loose all-word matches, and an untruncated 32-token bound. Shared lookup invariants in `tests/fixtures/lookup-parity.json` are executed by the Python reference reader and browser export projection. See `docs/consumer-contract.md` for intentional host/edition boundaries; Native consumer capability and device execution remain separate.
 
 The local subtitle lookup helper stores one winning decision per token and reconstructs the match path after scoring. The lookup interface and released dictionary schema stay compatible.
 
@@ -50,3 +50,5 @@ When the local subtitle helper returns archive definitions, it reads each refere
 ## Contemporary Japanese lexical audit — pending implementation (31 December 2026)
 
 [Issue #24](https://github.com/Somamill/kotoba-atlas/issues/24) is the authoritative open checklist for 21 corrective cases from the [pinned measured audit / draft PR #23](https://github.com/Somamill/kotoba-atlas/blob/5627713f8522f1e08abc864359f0b7a7d3048d6c/docs/validation/contemporary-japanese-audit-2026-12-31.md). It records 55 query forms checked against published stable and beta English/German browser ZIPs and beta native EN/DE/JA packs. 28 lexical, 25 absent exact forms, 2 name-only. Prioritize wrong German ばり/バリ intensifier mapping and lost modern German 界隈/滅 senses, then remaining items based on issue evidence. Future agents should reproduce and validate corrected source and built artifacts, link test results, and check items off individually. No dictionary payload changes, Actions, or release are implied.
+
+The reference reader's whole-expression bound counts NFKC-normalized word groups with combining marks attached, rather than the internal SQLite token fragments. The synthetic Arabic producer/export/reader regression failed before the fix (unrelated fragment hit and a seven-word query rejected), then passed with both ordered and loose whole-word candidates. The complete producer suite passed 59 tests with pinned Python dependencies and verified local 7-Zip 26.07; no full-corpus rebuild, native app run or release. No lexical item from issue #24 is closed by this query-only work.

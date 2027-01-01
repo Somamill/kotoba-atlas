@@ -1,7 +1,6 @@
 """Reference query/projection implementation for native Atlas schema-2 consumers."""
 import json
 from pathlib import Path
-import re
 import sqlite3
 import unicodedata
 from adapters import LANGUAGES
@@ -25,6 +24,25 @@ def accepts(rules, required):
     return required is None or any(tag == required or
         (required in {'v1', 'v5', 'vs', 'adj-i'} and tag.startswith(required)) for tag in rules.split())
 
+
+
+def reverse_words(query):
+    """Keep combining marks attached to their base word after width normalization.
+
+    FTS may tokenize them internally; quoting each complete word prevents the
+    loose pass from treating a word's fragments as independent search terms.
+    """
+    words = []
+    current = []
+    for character in unicodedata.normalize('NFKC', query):
+        if character.isalnum() or (current and unicodedata.category(character).startswith('M')):
+            current.append(character)
+        elif current:
+            words.append(''.join(current))
+            current = []
+    if current:
+        words.append(''.join(current))
+    return words
 
 
 def language_candidates(query):
@@ -66,10 +84,12 @@ class AtlasIndex:
     def headwords(self, entry_id):
         return [json.loads(row[0]) for row in self.db.execute("SELECT payload FROM forms WHERE entry_id=? ORDER BY CASE kind WHEN 'headword' THEN 0 WHEN 'reading' THEN 1 ELSE 2 END,json_extract(payload,'$.common') DESC,COALESCE((SELECT json_extract(r.payload,'$.common') FROM forms r WHERE r.entry_id=forms.entry_id AND r.text=forms.reading AND r.kind='reading' LIMIT 1),0) DESC,text,reading", (entry_id,))]
 
-    def search(self, query, primary_language, limit=40, forms=None):
+    def search(self, query, primary_language, limit=40, forms=None, *, additional_languages=()):
         query = query.strip()
         if not query or len(query) > 2000 or primary_language not in LANGUAGES:
             return []
+        selected_languages = [language for language in dict.fromkeys([primary_language, *additional_languages])
+                              if language in self.packs]
         candidates = {}
         matched_forms = {}
         queries = inflected_forms(query) + [(form, None) for form in (forms or [])]
@@ -90,30 +110,44 @@ class AtlasIndex:
             for (spelling,) in spellings:
                 for (entry_id,) in self.db.execute('SELECT entry_id FROM forms WHERE normalized=? LIMIT 40', (normalized(spelling),)):
                     candidates.setdefault(entry_id, 8)
-        words = re.findall(r'[^\W_]+', query, re.UNICODE)[:6]
-        if words:
-            fts = ' AND '.join('"'+word.replace('"', '""')+'"' for word in words)
-            hint = 'form_hint' if self.form_hints else "'{}'"
-            queries = [('SELECT entry_id,sense_id,language,'+hint+' FROM reverse_keys WHERE id IN '
-                        '(SELECT rowid FROM reverse_search WHERE reverse_search MATCH ? ORDER BY rank LIMIT 240)', (fts,))]
-            if not self.core_reverse:
-                queries = [('SELECT entry_id,sense_id,?,NULL FROM '+alias+'.reverse_search WHERE reverse_search MATCH ? LIMIT 80', (language, fts))
-                           for language, alias in self.packs.items()]
-            for sql, bindings in queries:
-                for entry_id, sense_id, language, raw_hint in self.db.execute(sql, bindings):
-                    if entry_id in candidates:
-                        continue
-                    candidates[entry_id] = 20
-                    restrictions = json.loads(raw_hint) if raw_hint else {}
-                    if not self.form_hints and language in self.packs:
-                        row = self.db.execute('SELECT payload FROM '+self.packs[language]+'.senses WHERE id=?', (sense_id,)).fetchone()
-                        if row:
-                            restrictions = json.loads(row[0]).get('restrictions') or {}
-                    if restrictions:
-                        forms = self.headwords(entry_id)
-                        choice = next((form for form in forms if applies_to_form({'restrictions': restrictions}, form, forms)), None)
-                        if choice:
-                            matched_forms[entry_id] = (choice['text'], choice.get('reading') or '')
+        # Reverse search is scoped to explicitly selected, installed languages.
+        # English fallback to display an already matched entry is not permission
+        # to search the English index when English is not selected.
+        words = reverse_words(query)
+        if words and len(words) <= 32 and selected_languages:
+            tokens = [word.replace('"', '""') for word in words]
+            all_words = ' AND '.join('"'+word+'"' for word in tokens)
+            expressions = [('"'+ ' '.join(tokens)+'"', 18), (all_words, 20)] if len(tokens) > 1 else [(all_words, 20)]
+            hint = 'r.form_hint' if self.form_hints else "'{}'"
+            slots = ','.join('?' for _ in selected_languages)
+            for fts, penalty in expressions:
+                # The bounded projection cannot be displaced by lower-priority hits.
+                if len(candidates) >= 240 and sum(value < penalty for value in candidates.values()) >= 240:
+                    break
+                if self.core_reverse:
+                    queries = [('SELECT r.entry_id,r.sense_id,r.language,'+hint+
+                                ' FROM reverse_search JOIN reverse_keys r ON r.id=reverse_search.rowid'+
+                                ' WHERE reverse_search MATCH ? AND r.language IN ('+slots+')'+
+                                ' ORDER BY reverse_search.rank,r.id LIMIT 240', (fts, *selected_languages))]
+                else:
+                    queries = [('SELECT entry_id,sense_id,?,NULL FROM '+self.packs[language]+
+                                '.reverse_search WHERE reverse_search MATCH ? LIMIT 80', (language, fts))
+                               for language in selected_languages]
+                for sql, bindings in queries:
+                    for entry_id, sense_id, language, raw_hint in self.db.execute(sql, bindings):
+                        if entry_id in candidates:
+                            continue
+                        candidates[entry_id] = penalty
+                        restrictions = json.loads(raw_hint) if raw_hint else {}
+                        if not self.form_hints and language in self.packs:
+                            row = self.db.execute('SELECT payload FROM '+self.packs[language]+'.senses WHERE id=?', (sense_id,)).fetchone()
+                            if row:
+                                restrictions = json.loads(row[0]).get('restrictions') or {}
+                        if restrictions:
+                            headwords = self.headwords(entry_id)
+                            choice = next((form for form in headwords if applies_to_form({'restrictions': restrictions}, form, headwords)), None)
+                            if choice:
+                                matched_forms[entry_id] = (choice['text'], choice.get('reading') or '')
         result = []
         for entry_id, penalty in sorted(candidates.items(), key=lambda item: (item[1], item[0]))[:240]:
             identity = self.db.execute('SELECT source_language,kind FROM entries WHERE id=?', (entry_id,)).fetchone()
@@ -124,11 +158,19 @@ class AtlasIndex:
                 continue
             scope = scope_forms(form, headwords, reading is not None)
             senses = []
-            for language in dict.fromkeys([primary_language, 'en']):
+            for language in dict.fromkeys([*selected_languages, 'en']):
                 if language in self.packs:
                     senses.extend(json.loads(row[0]) for row in self.db.execute(
                         'SELECT payload FROM '+self.packs[language]+'.senses WHERE entry_id=? ORDER BY id', (entry_id,)))
-            entry = present({'id': entry_id, 'sourceLanguage': identity[0], 'headwords': headwords, 'senses': sorted([sense for sense in senses if any(applies_to_form(sense, candidate, headwords) for candidate in scope)], key=lambda sense: (sense['kind'] == 'editorial-usage', not applies_to_form(sense, form, headwords), sense.get('order', 9999), sense['id']))}, primary_language)
+            applicable = sorted([sense for sense in senses if any(applies_to_form(sense, candidate, headwords) for candidate in scope)],
+                                key=lambda sense: (sense['kind'] == 'editorial-usage', not applies_to_form(sense, form, headwords), sense.get('order', 9999), sense['id']))
+            # Prefer the first selected language with an applicable sense.
+            # English is fallback only if none of the selected languages work.
+            display_language = next((language for language in selected_languages
+                                     if any(sense['language'] == language and sense['glosses'] for sense in applicable)),
+                                    primary_language)
+            entry = present({'id': entry_id, 'sourceLanguage': identity[0], 'headwords': headwords,
+                             'senses': applicable}, display_language)
             if not entry['senses']:
                 continue
             entry['matchedForm'] = form

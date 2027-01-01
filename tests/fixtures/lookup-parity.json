@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "fixture": "consumer_fixtures.py (Atlas schema 2, 0.0.0-fixture.1)",
+  "notes": "Relative behavioral invariants, not a promise of identical complete result ranking. Browser assertions apply only to exported direct term/reading rows. Multi-language selected search applies to consumers supporting it.",
+  "cases": [
+    {
+      "id": "halfwidth-reading",
+      "query": "ﾆﾎﾝｺﾞ",
+      "primaryLanguage": "en",
+      "expect": [
+        {
+          "entryId": "jmdict:ja:1464530",
+          "reading": "にほんご",
+          "definitionLanguage": "en",
+          "fallback": false
+        }
+      ],
+      "browser": {
+        "term": "日本語",
+        "reading": "にほんご",
+        "includes": "Japanese (language)"
+      }
+    },
+    {
+      "id": "reading-specific-morning",
+      "query": "きょう",
+      "primaryLanguage": "en",
+      "expect": [
+        {
+          "entryId": "jmdict:ja:1579110",
+          "reading": "きょう",
+          "excludeGloss": "these days"
+        }
+      ],
+      "browser": {
+        "term": "今日",
+        "reading": "きょう",
+        "excludes": "these days"
+      }
+    },
+    {
+      "id": "reading-specific-present",
+      "query": "こんにち",
+      "primaryLanguage": "en",
+      "expect": [
+        {
+          "entryId": "jmdict:ja:1579110",
+          "reading": "こんにち",
+          "includeGloss": "these days"
+        }
+      ],
+      "browser": {
+        "term": "今日",
+        "reading": "こんにち",
+        "includes": "these days"
+      }
+    },
+    {
+      "id": "reverse-preserves-reading",
+      "query": "these days",
+      "primaryLanguage": "en",
+      "expect": [
+        {
+          "entryId": "jmdict:ja:1579110",
+          "reading": "こんにち",
+          "includeGloss": "these days"
+        }
+      ]
+    },
+    {
+      "id": "unselected-English-not-searched",
+      "query": "nowadays",
+      "primaryLanguage": "de",
+      "absent": [
+        "jmdict:ja:1579110"
+      ]
+    },
+    {
+      "id": "add-English-search",
+      "query": "nowadays",
+      "primaryLanguage": "de",
+      "additionalLanguages": [
+        "en"
+      ],
+      "expect": [
+        {
+          "entryId": "jmdict:ja:1579110",
+          "reading": "こんにち"
+        }
+      ]
+    },
+    {
+      "id": "unselected-German-not-searched",
+      "query": "Dämon",
+      "primaryLanguage": "en",
+      "absent": [
+        "jmdict:ja:1502400"
+      ]
+    },
+    {
+      "id": "German-selected",
+      "query": "Dämon",
+      "primaryLanguage": "de",
+      "expect": [
+        {
+          "entryId": "jmdict:ja:1502400",
+          "definitionLanguage": "de",
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "id": "add-German-search",
+      "query": "Dämon",
+      "primaryLanguage": "en",
+      "additionalLanguages": [
+        "de"
+      ],
+      "expect": [
+        {
+          "entryId": "jmdict:ja:1502400",
+          "definitionLanguage": "en",
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "id": "direct-lookup-fallback",
+      "query": "ノリのいい",
+      "primaryLanguage": "de",
+      "expect": [
+        {
+          "entryId": "jmdict:ja:2238120",
+          "definitionLanguage": "en",
+          "fallback": true
+        }
+      ],
+      "browser": {
+        "term": "ノリのいい",
+        "reading": "ノリのいい",
+        "includes": "easy to get into"
+      }
+    },
+    {
+      "id": "selected-English-is-not-fallback",
+      "query": "mood",
+      "primaryLanguage": "de",
+      "additionalLanguages": [
+        "en"
+      ],
+      "expect": [
+        {
+          "entryId": "jmdict:ja:2238120",
+          "definitionLanguage": "en",
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "id": "ordered-phrase-before-loose",
+      "query": "eine Person",
+      "primaryLanguage": "de",
+      "ordered": [
+        "jmdict:ja:2858544",
+        "jmdict:ja:2840124"
+      ]
+    },
+    {
+      "id": "ordered-phrase-width-space-case",
+      "query": "ＥＩＮＥ   ＰＥＲＳＯＮ！",
+      "primaryLanguage": "de",
+      "ordered": [
+        "jmdict:ja:2858544",
+        "jmdict:ja:2840124"
+      ]
+    },
+    {
+      "id": "complete-long-phrase",
+      "query": "to trick someone into confirming or revealing the truth",
+      "primaryLanguage": "en",
+      "expect": [
+        {
+          "entryId": "jmdict:ja:1852260"
+        }
+      ]
+    },
+    {
+      "id": "no-truncated-false-match",
+      "query": "to trick someone into confirming or nonexistent",
+      "primaryLanguage": "en",
+      "absent": [
+        "jmdict:ja:1852260"
+      ]
+    },
+    {
+      "id": "over-budget-does-not-truncate",
+      "query": "to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to",
+      "primaryLanguage": "en",
+      "empty": true
+    },
+    {
+      "id": "source-spelling-restriction",
+      "query": "AND",
+      "primaryLanguage": "en",
+      "expect": [
+        {
+          "entryId": "jmdict:ja:1020470",
+          "includeGloss": "Boolean operator"
+        }
+      ],
+      "browser": {
+        "term": "ＡＮＤ",
+        "reading": "アンド",
+        "includes": "Boolean operator"
+      }
+    },
+    {
+      "id": "ordinary-conjunction-no-boolean",
+      "query": "and",
+      "primaryLanguage": "en",
+      "expect": [
+        {
+          "entryId": "jmdict:ja:1020470",
+          "excludeGloss": "Boolean operator"
+        }
+      ],
+      "browser": {
+        "term": "＆",
+        "reading": "アンド",
+        "excludes": "Boolean operator"
+      }
+    }
+  ]
+}

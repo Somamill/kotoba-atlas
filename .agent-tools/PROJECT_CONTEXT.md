@@ -54,3 +54,7 @@ When the local subtitle helper returns archive definitions, it reads each refere
 ## Expression gap follow-up — 1 January 2027
 
 [Expression and register audit](../docs/validation/expression-gap-audit-2027-01-01.md) checks 30 attested expressions and 78 normalized form/reading probes against the actual published beta.2 EN/DE browser ZIPs and matched Japanese primary-sense IDs. Reproduce with `scripts/audit_expression_coverage.py`, pinned fixture/evidence and four independent tests. Browser coverage is not proof of native lookup/segmentation or absence; native core, full EN/DE/JA sense review and actual consumer behavior remain future gates. Prior #24 checklist and #26 phrase plan remain open. No new dictionary release or data edits.
+
+## Reviewed German phrase candidate
+
+[Reviewed phrase and sense corrections](../docs/validation/reviewed-phrase-corrections-2027-01-01.md) attaches independently authored, source-attributed senses to nine existing canonical IDs and handles explicit query aliases separately from lexical glosses. The actual pinned-source small build and browser/native reference query gate pass, with atomic provenance-drift rejection. Full source/size and device release gates remain open; no published packages/version changes.

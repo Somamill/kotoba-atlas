@@ -9,6 +9,7 @@ import sqlite3
 import sys
 import zipfile
 from adapters import LANGUAGES, fiction, jmdict, jmnedict, omw
+from reviewed_usage import apply_reviewed_usage
 from structured import unique, normalized
 from structured import digest
 from structured import extract
@@ -271,7 +272,7 @@ def export(build_path, output, revision):
         cursor = destination.execute('INSERT INTO reverse_keys(entry_id,sense_id,language,form_hint) VALUES(?,?,?,?)',
                                      (entry_id, sense_id, language, encoded(hint)))
         destination.execute('INSERT INTO reverse_search(rowid,gloss) VALUES(?,?)',
-                            (cursor.lastrowid, '\n'.join(unique(sense['glosses']+sense.get('equivalents', [])))))
+                            (cursor.lastrowid, '\n'.join(unique(sense['glosses']+sense.get('equivalents', [])+sense.get('searchAliases', [])))))
     destination.execute("UPDATE about SET value='atlas-core' WHERE key='format'")
     destination.execute("INSERT INTO about VALUES('capabilities',?)", (encoded(['shared-core', 'entry-language-fallback', 'form-restrictions']),))
     destination.execute('ANALYZE')
@@ -412,6 +413,7 @@ def main():
             builder.add(record)
         add_aliases(builder, 'data/aliases.json')
         add_usage(builder, 'data/usage-notes.json')
+        apply_reviewed_usage(builder, 'data/reviewed-usage.json')
         builder.finish()
     finally:
         builder.close()

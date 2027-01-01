@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "license": "CC-BY-SA-4.0",
+  "description": "Original Kotoba Atlas editorial meaning notes, examples and reviewed reverse-query aliases for existing verified JMdict identities; source links are attestations, not imported text.",
+  "entries": [
+    {
+      "entryId": "jmdict:ja:2827805",
+      "term": "誇りに思う",
+      "reading": "ほこりにおもう",
+      "references": [
+        "https://www.goethe.de/resources/files/pdf130/didaktisierungsvorschlag_tanztraeume.pdf#page=29",
+        "https://www.goethe.de/pro/relaunch/prf/es/Goethe-Zertifikat_B1_Wortliste.pdf#page=84",
+        "https://www.jfa.jp/samuraiblue_2026/news/00036494/"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "stolz sein auf jemanden",
+            "auf jemanden stolz sein",
+            "stolz auf jemanden sein",
+            "stolz auf etwas sein"
+          ],
+          "tags": [
+            "exp",
+            "v5u",
+            "vt"
+          ],
+          "register": "Mit を für den Gegenstand oder die Person, auf die man stolz ist. Ausdruck von Wertschätzung, nicht Angeberei.",
+          "example": {
+            "text": "君のことを誇りに思う。",
+            "translation": "Ich bin stolz auf dich.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "ich bin stolz auf dich",
+            "stolz auf dich",
+            "auf dich stolz sein"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:2126050",
+      "term": "良いお年を",
+      "reading": "よいおとしを",
+      "references": [
+        "https://asiawa.jpf.go.jp/partners/voice/blog/2016-12-18/",
+        "https://www.goethe.de/prj/dlp/dlapi/v1/index.cfm?endpoint=%2Ftlm%2Fdownload&file_ID=14329&tlm_ID=619#page=2"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "Guten Rutsch",
+            "Guter Rutsch",
+            "Einen guten Rutsch ins neue Jahr"
+          ],
+          "tags": [
+            "exp",
+            "abbr"
+          ],
+          "register": "Üblicher Abschiedsgruß vor dem Jahreswechsel; nicht die Neujahrsbegrüßung nach dem Jahreswechsel.",
+          "example": {
+            "text": "年末に会うのは今日が最後だね。良いお年を！",
+            "translation": "Heute sehen wir uns zum letzten Mal in diesem Jahr. Guten Rutsch!",
+            "translationLanguage": "de"
+          },
+          "searchAliases": []
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:2759500",
+      "term": "良いお年をお迎えください",
+      "reading": "よいおとしをおむかえください",
+      "references": [
+        "https://asiawa.jpf.go.jp/partners/voice/blog/2016-12-18/",
+        "https://www.goethe.de/prj/dlp/dlapi/v1/index.cfm?endpoint=%2Ftlm%2Fdownload&file_ID=14329&tlm_ID=619#page=2",
+        "https://marugoto.jpf.go.jp/assets/docs/download/elementary2_c/MarugotoElementary2CompetencesSakubunworksheetsLesson1-10.pdf#page=9"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "Ich wünsche Ihnen einen guten Rutsch ins neue Jahr",
+            "Einen guten Rutsch"
+          ],
+          "tags": [
+            "exp"
+          ],
+          "register": "Höfliche Langform des Grußes vor dem Jahreswechsel.",
+          "example": {
+            "text": "今年もありがとうございました。良いお年をお迎えください。",
+            "translation": "Vielen Dank für dieses Jahr. Ich wünsche Ihnen einen guten Rutsch.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": []
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1532270",
+      "term": "明けましておめでとうございます",
+      "reading": "あけましておめでとうございます",
+      "references": [
+        "https://asiawa.jpf.go.jp/partners/voice/blog/2026_01_18/",
+        "https://www.goethe.de/prj/dlp/dlapi/v1/index.cfm?endpoint=%2Ftlm%2Fdownload&file_ID=14329&tlm_ID=619#page=2"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "Frohes neues Jahr",
+            "Gutes neues Jahr"
+          ],
+          "tags": [
+            "exp",
+            "pol"
+          ],
+          "register": "Höfliche Begrüßung nach dem Jahreswechsel; im Gegensatz zu 良いお年を vorher.",
+          "example": {
+            "text": "明けましておめでとうございます。今年もよろしくお願いします。",
+            "translation": "Frohes neues Jahr! Ich freue mich auf die weitere Zusammenarbeit.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": []
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:2417840",
+      "term": "終わりよければすべてよし",
+      "reading": "おわりよければすべてよし",
+      "references": [
+        "https://www.pref.osaka.lg.jp/documents/30190/faci34.pdf#page=1"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "Ende gut, alles gut"
+          ],
+          "tags": [
+            "exp",
+            "proverb"
+          ],
+          "register": "Sprichwort für Situationen, in denen ein erfreuliches Ergebnis frühere Schwierigkeiten in den Hintergrund treten lässt. Nicht nur ein Werktitel.",
+          "example": {
+            "text": "途中で苦労したけれど、うまく終わったから、終わりよければすべてよしだね。",
+            "translation": "Unterwegs war es schwierig, aber es ist gut ausgegangen: Ende gut, alles gut.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": []
+        }
+      ],
+      "suppress": {
+        "senseId": "jmdict:ja:2417840:sense:2f9ac088fdc8a5d7c35185a8bf675b720e213240ca3a041c7f54507748ab3996:de",
+        "sourceRecord": "jmdict-simplified:2417840:3889267d0457f342f372ad9c2a4e833d46d8a4fed908750e78ae4d471bf9015a"
+      }
+    },
+    {
+      "entryId": "jmdict:ja:1195770",
+      "term": "課金",
+      "reading": "かきん",
+      "references": [
+        "https://www.bunka.go.jp/tokei_hakusho_shuppan/tokeichosa/kokugo_yoronchosa/pdf/94433201_01.pdf"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "für digitale Inhalte bezahlen",
+            "Geld für virtuelle Gegenstände oder Zusatzfunktionen ausgeben"
+          ],
+          "tags": [
+            "n",
+            "vs",
+            "col"
+          ],
+          "register": "Aus Nutzersicht; die älteren Bedeutungen der Gebührenerhebung bleiben separat erhalten.",
+          "example": {
+            "text": "無料で始めたけれど、追加機能に課金した。",
+            "translation": "Ich habe kostenlos angefangen, dann aber für Zusatzfunktionen bezahlt.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": []
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:2016890",
+      "term": "紐解く",
+      "reading": "ひもとく",
+      "references": [
+        "https://www.bunka.go.jp/tokei_hakusho_shuppan/tokeichosa/kokugo_yoronchosa/pdf/94441001_01.pdf"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "etwas aufschlüsseln",
+            "einem Zusammenhang auf den Grund gehen",
+            "ein Rätsel enträtseln"
+          ],
+          "tags": [
+            "v5k",
+            "vt"
+          ],
+          "register": "Bildlich: durch genaues Untersuchen verstehen; die älteren Bedeutungen bleiben erhalten.",
+          "example": {
+            "text": "資料をもとに、この制度ができた背景を紐解く。",
+            "translation": "Anhand der Unterlagen gehen wir den Hintergründen dieser Regelung auf den Grund.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": []
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1272390",
+      "term": "交通整理",
+      "reading": "こうつうせいり",
+      "references": [
+        "https://www.bunka.go.jp/tokei_hakusho_shuppan/tokeichosa/kokugo_yoronchosa/pdf/94441001_01.pdf"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "komplexe Punkte ordnen",
+            "Unklarheiten in einer Diskussion beseitigen"
+          ],
+          "tags": [
+            "n"
+          ],
+          "register": "Übertragen, besonders im Arbeitskontext. Nicht nur Straßenverkehr.",
+          "example": {
+            "text": "まず議論の交通整理をしてから、結論を出そう。",
+            "translation": "Lasst uns zuerst die offenen Punkte sortieren und dann eine Entscheidung treffen.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": []
+        },
+        {
+          "language": "en",
+          "glosses": [
+            "sort out overlapping issues",
+            "organize a tangled discussion"
+          ],
+          "tags": [
+            "n"
+          ],
+          "register": "Figurative workplace use, independent of directing road traffic.",
+          "example": {
+            "text": "まず議論の交通整理をしてから、結論を出そう。",
+            "translation": "Let's sort out the open issues before reaching a conclusion.",
+            "translationLanguage": "en"
+          },
+          "searchAliases": []
+        },
+        {
+          "language": "ja",
+          "glosses": [
+            "議論や仕事で入り交じった論点を、取り組みやすい形に整えること"
+          ],
+          "tags": [
+            "n"
+          ],
+          "register": "比喩的な用法。道路の交通を整理する意味とは別。",
+          "example": {
+            "text": "まず議論の交通整理をしてから、結論を出そう。"
+          },
+          "searchAliases": []
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1377980",
+      "term": "正味",
+      "reading": "しょうみ",
+      "references": [
+        "https://kotobaken.jp/wp-content/uploads/2025/10/digest_v15_03.pdf#page=1",
+        "https://www.hj-s.co.jp/ja/news/2026-egg-top10-1"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "ehrlich gesagt",
+            "offen gesagt",
+            "in Wirklichkeit"
+          ],
+          "tags": [
+            "adv",
+            "col"
+          ],
+          "register": "Umgangssprachlicher Gesprächseinstieg aus dem Kansai-Raum, auch als しょーみ. Vom Nettobetrag als Substantiv zu unterscheiden.",
+          "example": {
+            "text": "正味、もう少し時間がほしい。",
+            "translation": "Ehrlich gesagt hätte ich gern noch etwas Zeit.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": []
+        },
+        {
+          "language": "en",
+          "glosses": [
+            "honestly",
+            "to tell the truth"
+          ],
+          "tags": [
+            "adv",
+            "col"
+          ],
+          "register": "Colloquial discourse marker associated with Kansai speech; distinct from net amount.",
+          "example": {
+            "text": "正味、もう少し時間がほしい。",
+            "translation": "Honestly, I would like a bit more time.",
+            "translationLanguage": "en"
+          },
+          "searchAliases": []
+        },
+        {
+          "language": "ja",
+          "glosses": [
+            "自分の本音や実際の事情を率直に述べるときの前置き"
+          ],
+          "tags": [
+            "adv",
+            "col"
+          ],
+          "register": "関西由来のくだけた表現。しょーみとも表記される。",
+          "example": {
+            "text": "正味、もう少し時間がほしい。"
+          },
+          "searchAliases": []
+        }
+      ]
+    }
+  ]
+}

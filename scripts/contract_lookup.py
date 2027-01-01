@@ -136,7 +136,9 @@ class AtlasIndex:
             entry['queryLanguages'] = language_candidates(query)
             entry['matchPenalty'] = min(penalty, 15) if any(normalized(gloss) == normalized(query) for sense in entry['senses'] for gloss in sense['glosses']+sense.get('equivalents', [])+sense.get('searchAliases', [])) else penalty
             result.append(entry)
-        result.sort(key=lambda item: (item['sourceLanguage'] != 'ja', item['matchPenalty']//10, item['kind'] == 'name', item['fallback'], item['matchPenalty'], item['entryId']))
+        result.sort(key=lambda item: (item['sourceLanguage'] != 'ja', item['matchPenalty']//10, item['kind'] == 'name', item['fallback'], item['matchPenalty'],
+                                      not (item['matchPenalty'] < 4 and item['matchedForm'].get('common') is True),
+                                      item['entryId']))
         return result[:limit]
 
     def close(self):

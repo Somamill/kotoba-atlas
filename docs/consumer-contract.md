@@ -89,3 +89,5 @@ usually-kana (`uk`) forms. The reading column remains searchable. A pinned real
 Yomitan IndexedDB fixture checks written-name reading and kana-only-name lookup;
 full-edition parser checks cover every bank. These do not certify the current
 Migaku browser extension.
+
+The [complete pinned JMdict German phrase and homophone regression](validation/full-jmdict-phrases-2027-01-01.md) checks actual generated packages across 219,127 entries. Comparable direct reading/spelling matches use source marked commonness only as a late tie-break, preserving exact forms and primary-language ordering; valid source synonyms remain visible. This is not absolute frequency or full multi-source release verification.

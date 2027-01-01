@@ -77,3 +77,40 @@ The real narai installer used local gzip streams and activated the core, English
 The rebuilt Swift consumer ran 600 distinct Japanese headword lookups on those installed files. Both arms returned a result for every query. Warm median was 1.05 → 0.71 ms and p95 was 16.28 → 10.60 ms. Process peak RSS was 58,605,568 → 63,619,072 bytes. The benchmark used one serial run per variant on macOS. Repeat with alternating order to estimate variance. This result measures the headword workload and leaves UI responsiveness and physical-device timing open.
 
 No physical-iPhone performance conclusion follows from these checks. Remaining release checks include physical-iPhone full-generation install, interrupted-download recovery and offline lookup under storage pressure, deployment of the narai catalogue and the private Store integration, and current browser-extension import. GitHub reported Actions disabled. No candidate package or catalogue was published.
+
+
+## Canonical source association gate — 1 January 2027 JST
+
+On baseline main `9f70a8aec1f99fede59de2a7761126b8c879712d`, a source-adapter fixture
+from the existing attributed JMdict records was deliberately corrupted: the
+English sense on `jmdict:ja:1852260` (鎌をかける) referred to the raw record for
+`jmdict:ja:1502400` (物の怪). The actual Builder, export and AtlasIndex
+accepted it; the optional provenance package's association and upstream ID
+showed that the source belonged only to the other entry. This is a producer
+validation-gap reproduction, **not a finding of that error in published data**.
+
+The independent candidate rejects that mismatch before emitting a package.
+It also rejects a raw record with no source metadata, dangling association,
+non-array/empty source-record references and conflicting reused record IDs.
+Identical original record reuse remains valid, including real OMW adapter
+fixtures where one synset source record explicitly supports several entry
+identities. No lexical records, package schema, release catalogue or
+consumer-facing data change.
+
+`tests/test_provenance.py` uses actual JMdict/WordNet adapters, Builder,
+exported package bytes, the provenance archive and reference reader. Four
+new regressions failed on the original implementation; the legitimate
+WordNet sharing check already passed. Six targeted candidate tests and the
+complete main-based Python suite (63 tests, zero skipped) passed in isolated
+Linux with Python 3.12.16, SQLite 3.55.0, pinned analysis/dev dependencies and
+SHA-256-verified upstream 7-Zip 26.07.
+
+An additional synthetic 100,000-entry/record/sense database (21,524,480
+bytes) passed the standalone indexed gate in 0.169 seconds, and rejecting a
+late invalid reference took 0.171 seconds in the same run. EXPLAIN QUERY PLAN
+confirmed a full sense/JSON-reference scan with indexed association lookup.
+These are single isolated small-data timings, not a full-corpus performance
+guarantee or release qualification. Full source acquisition/build, public
+pack re-verification and native consumer adoption remain separate gates.
+The 21 lexical-quality items in issue #24 stay open; the guard protects future
+source-backed remediation without adding or changing dictionary definitions.

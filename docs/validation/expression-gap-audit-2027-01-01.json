@@ -1,0 +1,412 @@
+{
+  "revision": "1.1.0-beta.2",
+  "auditDate": "2027-01-01",
+  "artifacts": {
+    "en": "eb027eed0c9a2848e8f8428ad29549c9159e53d7a2f48a5d1f2e3cb0b499ecc2",
+    "de": "1951837b99b29de16af108e4fd143019a67e05576fc28870137cd1324ca640ef",
+    "jaExpanded": "9749fe030da5c00203c990c5e6844e7a4e299fdca94731b97f83f11259c2aac9",
+    "coreExpanded": "0afe8fc089ccb8b6b326345d7e15effaafd79b40574fea515a229b72218a55cf"
+  },
+  "sources": {
+    "B7": {
+      "url": "https://www.bunka.go.jp/tokei_hakusho_shuppan/tokeichosa/kokugo_yoronchosa/pdf/94441001_01.pdf",
+      "note": "Agency for Cultural Affairs: FY2025 survey conducted Jan–Mar 2026, Q18/Q20. Attested usage/interpretation, not a blanket language standard."
+    },
+    "B6": {
+      "url": "https://www.bunka.go.jp/tokei_hakusho_shuppan/tokeichosa/kokugo_yoronchosa/pdf/94433201_01.pdf",
+      "note": "Agency for Cultural Affairs FY2024 survey published 2025, Q14/Q16."
+    },
+    "J1": {
+      "url": "https://asiawa.jpf.go.jp/partners/voice/blog/2016-12-18/",
+      "note": "Japan Foundation, established pre-New-Year greeting in written native use."
+    },
+    "J2": {
+      "url": "https://asiawa.jpf.go.jp/partners/voice/blog/2026_01_18/",
+      "note": "Japan Foundation native Japanese account of actual 2026 seasonal greetings."
+    },
+    "J3": {
+      "url": "https://www.irodori.jpf.go.jp/assets/data/wordlist_Z.pdf#page=41",
+      "note": "Japan Foundation reference; abbreviation and New Year context."
+    },
+    "O1": {
+      "url": "https://www.pref.osaka.lg.jp/documents/30190/faci34.pdf#page=1",
+      "note": "Osaka Prefecture educational proverb cards, still publicly available. Established traditional expressions."
+    },
+    "A1": {
+      "url": "https://www.asmarq.co.jp/data/gen_z_trends_26/",
+      "note": "アスマーク調べ. Asmarq's 2026 first-half survey of ages 15–29; trend attestation only, no copied survey results."
+    },
+    "A2": {
+      "url": "https://news.j-wave.co.jp/2026/08/content-5556.html",
+      "note": "J-WAVE radio editorial discussion of long-distance walking slang, Aug 2026."
+    },
+    "E1": {
+      "url": "https://www.hj-s.co.jp/ja/news/2026-egg-top10-1",
+      "note": "egg's original 2026 gal-language survey; niche and informal register."
+    },
+    "N1": {
+      "url": "https://kotobaken.jp/wp-content/uploads/2025/10/digest_v15_03.pdf#page=1",
+      "note": "NINJAL research newsletter, Joy Taniguchi's primary sociolinguistic study report, Oct 2025; supports colloquial しょうみ."
+    }
+  },
+  "expressions": [
+    {
+      "query": "えいやで決める",
+      "variants": [
+        "えいやで",
+        "えいや",
+        "エイヤ"
+      ],
+      "sources": [
+        "B7"
+      ],
+      "category": "workplace",
+      "reviewMeaning": "Commit to a decision despite unresolved detail."
+    },
+    {
+      "query": "交通整理する",
+      "variants": [
+        "交通整理"
+      ],
+      "sources": [
+        "B7"
+      ],
+      "category": "workplace",
+      "reviewMeaning": "Untangle overlapping issues or viewpoints into a usable order; literal traffic control is separate."
+    },
+    {
+      "query": "正直ベースで",
+      "variants": [
+        "正直ベース"
+      ],
+      "sources": [
+        "B7"
+      ],
+      "category": "workplace",
+      "reviewMeaning": "Speak from one's actual assessment rather than formal positioning."
+    },
+    {
+      "query": "ツーカーの仲",
+      "variants": [
+        "ツーカー",
+        "つうかあ"
+      ],
+      "sources": [
+        "B7"
+      ],
+      "category": "colloquial",
+      "reviewMeaning": "A close relationship in which little explanation is needed."
+    },
+    {
+      "query": "なるはやで",
+      "variants": [
+        "なるはや",
+        "ナルハヤ"
+      ],
+      "sources": [
+        "B7"
+      ],
+      "category": "colloquial",
+      "reviewMeaning": "At the earliest feasible opportunity; informal abbreviation."
+    },
+    {
+      "query": "ひもとく",
+      "variants": [
+        "紐解く",
+        "繙く",
+        "紐とく"
+      ],
+      "sources": [
+        "B7"
+      ],
+      "category": "semantic",
+      "reviewMeaning": "Read or examine earlier material; modern usage also points to uncovering how something works."
+    },
+    {
+      "query": "佳境に入る",
+      "variants": [
+        "佳境"
+      ],
+      "sources": [
+        "B7"
+      ],
+      "category": "idiom",
+      "reviewMeaning": "Reach the especially absorbing part of a story; also commonly used of a culminating phase."
+    },
+    {
+      "query": "流れに棹さす",
+      "variants": [
+        "流れに棹差す",
+        "流れに竿さす",
+        "流れにさおさす",
+        "棹さす"
+      ],
+      "sources": [
+        "B7"
+      ],
+      "category": "idiom",
+      "reviewMeaning": "Traditionally reinforce an existing direction or trend, not obstruct it; warn of common reverse interpretation."
+    },
+    {
+      "query": "気が置けない",
+      "variants": [
+        "気が置けぬ",
+        "気がおけない"
+      ],
+      "sources": [
+        "B7"
+      ],
+      "category": "idiom",
+      "reviewMeaning": "At ease with someone without having to stand on ceremony; common confusion reverses the meaning."
+    },
+    {
+      "query": "噴飯もの",
+      "variants": [
+        "噴飯物",
+        "噴飯"
+      ],
+      "sources": [
+        "B7"
+      ],
+      "category": "idiom",
+      "reviewMeaning": "Something absurd enough to provoke laughter, often derisively; distinguish from mere fury."
+    },
+    {
+      "query": "課金する",
+      "variants": [
+        "課金"
+      ],
+      "sources": [
+        "B6"
+      ],
+      "category": "colloquial",
+      "reviewMeaning": "Pay for a digital service or in-app item, as distinct from a provider levying a charge."
+    },
+    {
+      "query": "ポチる",
+      "variants": [
+        "ぽちる"
+      ],
+      "sources": [
+        "B6"
+      ],
+      "category": "colloquial",
+      "reviewMeaning": "Informally, buy or order online with a quick click."
+    },
+    {
+      "query": "映える",
+      "variants": [
+        "ばえる",
+        "バえる",
+        "はえる"
+      ],
+      "sources": [
+        "B6"
+      ],
+      "category": "semantic",
+      "reviewMeaning": "With reading ばえる, look striking or photogenic; はえる also has established related senses."
+    },
+    {
+      "query": "エモい",
+      "variants": [
+        "えもい"
+      ],
+      "sources": [
+        "B6"
+      ],
+      "category": "colloquial",
+      "reviewMeaning": "Emotionally evocative, moving or nostalgic in an informal register."
+    },
+    {
+      "query": "家電",
+      "variants": [
+        "いえでん",
+        "かでん"
+      ],
+      "sources": [
+        "B6"
+      ],
+      "category": "semantic",
+      "reviewMeaning": "いえでん is a household landline, not the かでん appliance reading."
+    },
+    {
+      "query": "付かぬ事",
+      "variants": [
+        "付かぬこと",
+        "つかぬこと",
+        "つかぬ事"
+      ],
+      "sources": [
+        "B6"
+      ],
+      "category": "idiom",
+      "reviewMeaning": "An unrelated question used as a polite topic change."
+    },
+    {
+      "query": "したり顔",
+      "variants": [
+        "したりがお"
+      ],
+      "sources": [
+        "B6"
+      ],
+      "category": "idiom",
+      "reviewMeaning": "A self-satisfied expression; not necessarily feigned expertise."
+    },
+    {
+      "query": "にやける",
+      "variants": [
+        "ニヤける",
+        "若気る"
+      ],
+      "sources": [
+        "B6"
+      ],
+      "category": "semantic",
+      "reviewMeaning": "Modern common use means to grin or smirk; retain historical sense separately."
+    },
+    {
+      "query": "役不足",
+      "variants": [
+        "やくぶそく"
+      ],
+      "sources": [
+        "B6"
+      ],
+      "category": "idiom",
+      "reviewMeaning": "A role too modest for the person's ability, not being underqualified for it."
+    },
+    {
+      "query": "潮時",
+      "variants": [
+        "しおどき"
+      ],
+      "sources": [
+        "B6"
+      ],
+      "category": "idiom",
+      "reviewMeaning": "An appropriate moment to act, which can in context mean the moment to stop."
+    },
+    {
+      "query": "良いお年を",
+      "variants": [
+        "よいお年を",
+        "良いお年をお迎えください",
+        "よい年をおむかえください"
+      ],
+      "sources": [
+        "J1"
+      ],
+      "category": "greeting",
+      "reviewMeaning": "Wish someone a good transition into the coming year before January 1."
+    },
+    {
+      "query": "明けましておめでとうございます",
+      "variants": [
+        "あけましておめでとう",
+        "明けましておめでとう"
+      ],
+      "sources": [
+        "J2"
+      ],
+      "category": "greeting",
+      "reviewMeaning": "Conventional congratulatory greeting after the new year starts."
+    },
+    {
+      "query": "今年もよろしくお願いします",
+      "variants": [
+        "今年もよろしく",
+        "ことよろ"
+      ],
+      "sources": [
+        "J2"
+      ],
+      "category": "greeting",
+      "reviewMeaning": "Express hope for continued good relations this year."
+    },
+    {
+      "query": "あけおめ",
+      "variants": [
+        "アケオメ"
+      ],
+      "sources": [
+        "J3"
+      ],
+      "category": "slang",
+      "reviewMeaning": "Short casual new-year greeting."
+    },
+    {
+      "query": "雨降って地固まる",
+      "variants": [
+        "雨降って地かたまる"
+      ],
+      "sources": [
+        "O1"
+      ],
+      "category": "proverb",
+      "reviewMeaning": "A quarrel or difficulty can leave a relationship or situation firmer than before."
+    },
+    {
+      "query": "虎穴に入らずんば虎子を得ず",
+      "variants": [
+        "虎穴に入らずんば虎児を得ず"
+      ],
+      "sources": [
+        "O1"
+      ],
+      "category": "proverb",
+      "reviewMeaning": "A worthwhile gain can require accepting risk."
+    },
+    {
+      "query": "終わりよければすべてよし",
+      "variants": [
+        "終わり良ければ全て良し",
+        "終わりよければ全てよし",
+        "終わり良ければすべて良し"
+      ],
+      "sources": [
+        "O1"
+      ],
+      "category": "proverb",
+      "reviewMeaning": "A successful ending can make earlier trouble seem worthwhile."
+    },
+    {
+      "query": "ホビ活",
+      "variants": [
+        "ほびかつ",
+        "ホビー活動"
+      ],
+      "sources": [
+        "A1"
+      ],
+      "category": "slang",
+      "reviewMeaning": "Activities pursuing and sharing personal hobbies; informal abbreviated label."
+    },
+    {
+      "query": "伊能忠敬界隈",
+      "variants": [
+        "伊能忠敬かいわい"
+      ],
+      "sources": [
+        "A1",
+        "A2"
+      ],
+      "category": "slang",
+      "reviewMeaning": "Niche playful label for walking enthusiasts; verify stability before treating as a headword."
+    },
+    {
+      "query": "しょーみ",
+      "variants": [
+        "しょうみ",
+        "正味"
+      ],
+      "sources": [
+        "E1",
+        "N1"
+      ],
+      "category": "slang",
+      "reviewMeaning": "Casual Kansai-derived discourse marker roughly meaning honestly or realistically; retain literal net amount."
+    }
+  ],
+  "variantPolicy": "Variants are exploratory query strings, not uniformly attested or automatically proposed aliases. Some are base forms or homophone readings to distinguish coverage."
+}

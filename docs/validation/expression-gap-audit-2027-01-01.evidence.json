@@ -1,0 +1,1142 @@
+{
+  "browser": {
+    "de": {
+      "banks": 260,
+      "queries": {
+        "あけおめ": {
+          "form": 2,
+          "reading": 4,
+          "sequences": [
+            1982920
+          ]
+        },
+        "あけましておめでとう": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "いえでん": {
+          "form": 1,
+          "reading": 3,
+          "sequences": [
+            2120530
+          ]
+        },
+        "えいや": {
+          "form": 2,
+          "reading": 4,
+          "sequences": [
+            2036430,
+            4041142146084833,
+            4439156196556825
+          ]
+        },
+        "えいやで": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "えいやで決める": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "えもい": {
+          "form": 2,
+          "reading": 2,
+          "sequences": [
+            2768450
+          ]
+        },
+        "かでん": {
+          "form": 0,
+          "reading": 14,
+          "sequences": [
+            1192370,
+            1192380,
+            1195380,
+            1803480,
+            1811290,
+            1975210,
+            1981260,
+            2856660,
+            54869517357351,
+            1088885656068265,
+            1602605464239420,
+            3108820501432698
+          ]
+        },
+        "ことよろ": {
+          "form": 2,
+          "reading": 2,
+          "sequences": [
+            2117420
+          ]
+        },
+        "しおどき": {
+          "form": 0,
+          "reading": 3,
+          "sequences": [
+            1428670
+          ]
+        },
+        "したりがお": {
+          "form": 0,
+          "reading": 2,
+          "sequences": [
+            2056970
+          ]
+        },
+        "したり顔": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2056970
+          ]
+        },
+        "しょうみ": {
+          "form": 0,
+          "reading": 21,
+          "sequences": [
+            1351970,
+            1377980,
+            129586696467549,
+            178925178866070,
+            660244736706797,
+            1160164259271536,
+            1327157998288581,
+            1668379622623035,
+            2084275165075679,
+            2328041158756598,
+            2599819947452222,
+            2708654070811016,
+            2842528728099373,
+            3526393545416259,
+            3600182708821458,
+            3899431161046272,
+            4017639404514374,
+            4104781053754765,
+            4145859678819192,
+            4203068210515394,
+            4285335781504005
+          ]
+        },
+        "しょーみ": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "つうかあ": {
+          "form": 1,
+          "reading": 1,
+          "sequences": [
+            2830503
+          ]
+        },
+        "つかぬこと": {
+          "form": 1,
+          "reading": 3,
+          "sequences": [
+            1495620
+          ]
+        },
+        "つかぬ事": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            1495620
+          ]
+        },
+        "つーかー": {
+          "form": 3,
+          "reading": 3,
+          "sequences": [
+            2830503,
+            5051253,
+            2405458064777351
+          ]
+        },
+        "つーかーの仲": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2252950
+          ]
+        },
+        "なるはや": {
+          "form": 1,
+          "reading": 2,
+          "sequences": [
+            2834105
+          ]
+        },
+        "なるはやで": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "にやける": {
+          "form": 2,
+          "reading": 4,
+          "sequences": [
+            2476040
+          ]
+        },
+        "はえる": {
+          "form": 0,
+          "reading": 5,
+          "sequences": [
+            1378490,
+            1600620,
+            3185301108330964
+          ]
+        },
+        "ばえる": {
+          "form": 1,
+          "reading": 2,
+          "sequences": [
+            2849575
+          ]
+        },
+        "ひもとく": {
+          "form": 0,
+          "reading": 3,
+          "sequences": [
+            2016890
+          ]
+        },
+        "ほびかつ": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "ほびー活動": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "ほび活": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "ぽちる": {
+          "form": 1,
+          "reading": 1,
+          "sequences": [
+            2830586
+          ]
+        },
+        "やくぶそく": {
+          "form": 0,
+          "reading": 2,
+          "sequences": [
+            1735670
+          ]
+        },
+        "よいお年を": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2126050
+          ]
+        },
+        "よい年をおむかえください": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "交通整理": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1272390,
+            3126618614713570
+          ]
+        },
+        "交通整理する": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "今年もよろしく": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "今年もよろしくお願いします": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "付かぬこと": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "付かぬ事": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            1495620
+          ]
+        },
+        "伊能忠敬かいわい": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "伊能忠敬界隈": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "佳境": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1189700,
+            921084570929201
+          ]
+        },
+        "佳境に入る": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "噴飯": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1616800
+          ]
+        },
+        "噴飯もの": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1906740
+          ]
+        },
+        "噴飯物": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1906740
+          ]
+        },
+        "家電": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1192380,
+            2120530
+          ]
+        },
+        "役不足": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            1735670
+          ]
+        },
+        "明けましておめでとう": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "明けましておめでとうございます": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            1532270
+          ]
+        },
+        "映える": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1600620,
+            2849575
+          ]
+        },
+        "棹さす": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2423400
+          ]
+        },
+        "正味": {
+          "form": 4,
+          "reading": 0,
+          "sequences": [
+            1377980,
+            129586696467549,
+            1177167394076752,
+            1395454024234225
+          ]
+        },
+        "正直べーす": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "正直べーすで": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "気がおけない": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "気が置けない": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2089790
+          ]
+        },
+        "気が置けぬ": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "流れにさおさす": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "流れに棹さす": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "流れに棹差す": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "流れに竿さす": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "潮時": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1428670,
+            4128010452495394
+          ]
+        },
+        "紐とく": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "紐解く": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            2016890,
+            2114980730782982
+          ]
+        },
+        "終わりよければすべてよし": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            2417840,
+            3443195293472494
+          ]
+        },
+        "終わりよければ全てよし": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            2417840,
+            3443195293472494
+          ]
+        },
+        "終わり良ければすべて良し": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2417840
+          ]
+        },
+        "終わり良ければ全て良し": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            2417840,
+            3443195293472494
+          ]
+        },
+        "繙く": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            2016890,
+            205326256570409
+          ]
+        },
+        "良いお年を": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2126050
+          ]
+        },
+        "良いお年をお迎えください": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2759500
+          ]
+        },
+        "若気る": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2476040
+          ]
+        },
+        "虎穴に入らずんば虎児を得ず": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2083490
+          ]
+        },
+        "虎穴に入らずんば虎子を得ず": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            2083490
+          ]
+        },
+        "課金": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1195770,
+            3579071204355623
+          ]
+        },
+        "課金する": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "雨降って地かたまる": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "雨降って地固まる": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            1172000
+          ]
+        }
+      },
+      "revision": "1.1.0-beta.2",
+      "sha256": "1951837b99b29de16af108e4fd143019a67e05576fc28870137cd1324ca640ef",
+      "termRows": 1297412
+    },
+    "en": {
+      "banks": 260,
+      "queries": {
+        "あけおめ": {
+          "form": 2,
+          "reading": 4,
+          "sequences": [
+            1982920
+          ]
+        },
+        "あけましておめでとう": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "いえでん": {
+          "form": 1,
+          "reading": 3,
+          "sequences": [
+            2120530
+          ]
+        },
+        "えいや": {
+          "form": 2,
+          "reading": 4,
+          "sequences": [
+            2036430,
+            4041142146084833,
+            4439156196556825
+          ]
+        },
+        "えいやで": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "えいやで決める": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "えもい": {
+          "form": 2,
+          "reading": 2,
+          "sequences": [
+            2768450
+          ]
+        },
+        "かでん": {
+          "form": 0,
+          "reading": 14,
+          "sequences": [
+            1192370,
+            1192380,
+            1195380,
+            1803480,
+            1811290,
+            1975210,
+            1981260,
+            2856660,
+            54869517357351,
+            1088885656068265,
+            1602605464239420,
+            3108820501432698
+          ]
+        },
+        "ことよろ": {
+          "form": 2,
+          "reading": 2,
+          "sequences": [
+            2117420
+          ]
+        },
+        "しおどき": {
+          "form": 0,
+          "reading": 3,
+          "sequences": [
+            1428670
+          ]
+        },
+        "したりがお": {
+          "form": 0,
+          "reading": 2,
+          "sequences": [
+            2056970
+          ]
+        },
+        "したり顔": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2056970
+          ]
+        },
+        "しょうみ": {
+          "form": 0,
+          "reading": 21,
+          "sequences": [
+            1351970,
+            1377980,
+            129586696467549,
+            178925178866070,
+            660244736706797,
+            1160164259271536,
+            1327157998288581,
+            1668379622623035,
+            2084275165075679,
+            2328041158756598,
+            2599819947452222,
+            2708654070811016,
+            2842528728099373,
+            3526393545416259,
+            3600182708821458,
+            3899431161046272,
+            4017639404514374,
+            4104781053754765,
+            4145859678819192,
+            4203068210515394,
+            4285335781504005
+          ]
+        },
+        "しょーみ": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "つうかあ": {
+          "form": 1,
+          "reading": 1,
+          "sequences": [
+            2830503
+          ]
+        },
+        "つかぬこと": {
+          "form": 1,
+          "reading": 3,
+          "sequences": [
+            1495620
+          ]
+        },
+        "つかぬ事": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            1495620
+          ]
+        },
+        "つーかー": {
+          "form": 3,
+          "reading": 3,
+          "sequences": [
+            2830503,
+            5051253,
+            2405458064777351
+          ]
+        },
+        "つーかーの仲": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2252950
+          ]
+        },
+        "なるはや": {
+          "form": 1,
+          "reading": 2,
+          "sequences": [
+            2834105
+          ]
+        },
+        "なるはやで": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "にやける": {
+          "form": 2,
+          "reading": 4,
+          "sequences": [
+            2476040
+          ]
+        },
+        "はえる": {
+          "form": 0,
+          "reading": 5,
+          "sequences": [
+            1378490,
+            1600620,
+            3185301108330964
+          ]
+        },
+        "ばえる": {
+          "form": 1,
+          "reading": 2,
+          "sequences": [
+            2849575
+          ]
+        },
+        "ひもとく": {
+          "form": 0,
+          "reading": 3,
+          "sequences": [
+            2016890
+          ]
+        },
+        "ほびかつ": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "ほびー活動": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "ほび活": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "ぽちる": {
+          "form": 1,
+          "reading": 1,
+          "sequences": [
+            2830586
+          ]
+        },
+        "やくぶそく": {
+          "form": 0,
+          "reading": 2,
+          "sequences": [
+            1735670
+          ]
+        },
+        "よいお年を": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2126050
+          ]
+        },
+        "よい年をおむかえください": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "交通整理": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1272390,
+            3126618614713570
+          ]
+        },
+        "交通整理する": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "今年もよろしく": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "今年もよろしくお願いします": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "付かぬこと": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "付かぬ事": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            1495620
+          ]
+        },
+        "伊能忠敬かいわい": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "伊能忠敬界隈": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "佳境": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1189700,
+            921084570929201
+          ]
+        },
+        "佳境に入る": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "噴飯": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1616800
+          ]
+        },
+        "噴飯もの": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1906740
+          ]
+        },
+        "噴飯物": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1906740
+          ]
+        },
+        "家電": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1192380,
+            2120530
+          ]
+        },
+        "役不足": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            1735670
+          ]
+        },
+        "明けましておめでとう": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "明けましておめでとうございます": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            1532270
+          ]
+        },
+        "映える": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1600620,
+            2849575
+          ]
+        },
+        "棹さす": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2423400
+          ]
+        },
+        "正味": {
+          "form": 4,
+          "reading": 0,
+          "sequences": [
+            1377980,
+            129586696467549,
+            1177167394076752,
+            1395454024234225
+          ]
+        },
+        "正直べーす": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "正直べーすで": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "気がおけない": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "気が置けない": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2089790
+          ]
+        },
+        "気が置けぬ": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "流れにさおさす": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "流れに棹さす": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "流れに棹差す": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "流れに竿さす": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "潮時": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1428670,
+            4128010452495394
+          ]
+        },
+        "紐とく": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "紐解く": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            2016890,
+            2114980730782982
+          ]
+        },
+        "終わりよければすべてよし": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            2417840,
+            3443195293472494
+          ]
+        },
+        "終わりよければ全てよし": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            2417840,
+            3443195293472494
+          ]
+        },
+        "終わり良ければすべて良し": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2417840
+          ]
+        },
+        "終わり良ければ全て良し": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            2417840,
+            3443195293472494
+          ]
+        },
+        "繙く": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            2016890,
+            205326256570409
+          ]
+        },
+        "良いお年を": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2126050
+          ]
+        },
+        "良いお年をお迎えください": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2759500
+          ]
+        },
+        "若気る": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2476040
+          ]
+        },
+        "虎穴に入らずんば虎児を得ず": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            2083490
+          ]
+        },
+        "虎穴に入らずんば虎子を得ず": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            2083490
+          ]
+        },
+        "課金": {
+          "form": 2,
+          "reading": 0,
+          "sequences": [
+            1195770,
+            3579071204355623
+          ]
+        },
+        "課金する": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "雨降って地かたまる": {
+          "form": 0,
+          "reading": 0,
+          "sequences": []
+        },
+        "雨降って地固まる": {
+          "form": 1,
+          "reading": 0,
+          "sequences": [
+            1172000
+          ]
+        }
+      },
+      "revision": "1.1.0-beta.2",
+      "sha256": "eb027eed0c9a2848e8f8428ad29549c9159e53d7a2f48a5d1f2e3cb0b499ecc2",
+      "termRows": 1297412
+    }
+  },
+  "canonicalCount": 30,
+  "nativeJapanese": {
+    "coreSha256": "0afe8fc089ccb8b6b326345d7e15effaafd79b40574fea515a229b72218a55cf",
+    "entries": {
+      "1177167394076752": {
+        "entryId": "omw:ja:40d56de2636e48d02e9d7324f6e97a089630214130d3c8e7d0c0ac6cb74519ab",
+        "senseCount": 1
+      },
+      "205326256570409": {
+        "entryId": "omw:ja:0acbb44602140e97934695e103f1e1c1a5d9065eff2b0b4931deef92e81eaae2",
+        "senseCount": 1
+      },
+      "2114980730782982": {
+        "entryId": "omw:ja:707b7617d307a7e8ee6c901a15e22f47bb3c164ea221d48643875ccda8af7391",
+        "senseCount": 1
+      },
+      "3126618614713570": {
+        "entryId": "omw:ja:c7b614f428fed85e014d88a03622cc76b43eda1eb5764f55d48afb863423e2ba",
+        "senseCount": 1
+      },
+      "3579071204355623": {
+        "entryId": "omw:ja:07ecd8cd64d4ad2a1b1f17810c8b544314d16d00c95bb63578d6e15765bcd098",
+        "senseCount": 1
+      },
+      "4128010452495394": {
+        "entryId": "omw:ja:0470a5373f8887542798648bed2adb6bb3b4a231e274e92183e9566830b3eb51",
+        "senseCount": 2
+      },
+      "921084570929201": {
+        "entryId": "omw:ja:85de0f37915fc0f1452c861f40ca7bd96fef83f6514dccd8f877b806d0b0fc4e",
+        "senseCount": 2
+      }
+    },
+    "matchedBrowserSequences": 7,
+    "revision": "1.1.0-beta.2",
+    "searchedBrowserSequences": 78,
+    "sha256": "9749fe030da5c00203c990c5e6844e7a4e299fdca94731b97f83f11259c2aac9"
+  },
+  "normalizedQueryCount": 78,
+  "revision": "1.1.0-beta.2"
+}

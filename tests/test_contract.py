@@ -203,6 +203,59 @@ class ContractTests(unittest.TestCase):
                     if 'excludes' in expected:
                         self.assertNotIn(expected['excludes'], glosses)
 
+    def test_marked_script_reverse_queries_keep_words_intact(self):
+        # Original synthetic search fixtures only: these are not lexical data.
+        # SQLite's unicode61 separates Arabic vowel marks into token boundaries.
+        # A single vowelled word must not turn into a loose AND of its letters.
+        word = 'مَرْحَبًا'
+        second = 'بِكُمْ'
+        long = ' '.join([word] * 7)
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            builder = Builder(root/'build.sqlite', '0.0.0-test.1')
+            source = {'id': 'test-marked-words', 'license': 'test fixture'}
+            records = [
+                ('ordered', '試験甲', word+' '+second),
+                ('loose', '試験乙', second+' '+word),
+                ('fragments', '試験丙', 'بَ مَ رَ حَ ا'),
+                ('long', '試験丁', long),
+            ]
+            for identity, headword, gloss in records:
+                entry_id = 'fixture:ja:'+identity
+                source_id = source['id']+':'+identity
+                builder.add({'id': entry_id, 'sourceLanguage': 'ja',
+                    'headwords': [{'text': headword, 'reading': '', 'kind': 'headword'}],
+                    'sources': [source], 'sourceRecords': [{'id': source_id, 'source': source['id'],
+                        'record': {'fixture': identity}}],
+                    'senses': [{'id': entry_id+':ar', 'semanticId': entry_id, 'language': 'ar',
+                        'kind': 'translation-equivalent', 'glosses': [gloss], 'tags': [],
+                        'sourceRecords': [source_id]}]})
+            builder.finish(); builder.close()
+            manifest = export(root/'build.sqlite', root/'release', '0.0.0-test.1')
+            artifacts = {}
+            for package in manifest['packages']:
+                if package['role'] == 'source-records':
+                    continue
+                target = root/package['id'].replace(':', '-')
+                target.write_bytes(gzip.decompress((root/'release'/package['file']).read_bytes()))
+                artifacts[package['id']] = target
+            index = AtlasIndex(artifacts['core'], {'ar': artifacts['language:ar']})
+            try:
+                def ids(query):
+                    return [entry['entryId'] for entry in index.search(query, 'ar')]
+                # Ordered phrase precedes the loose match, both retain complete words.
+                self.assertEqual(ids(word+' '+second)[:2],
+                    ['fixture:ja:ordered', 'fixture:ja:loose'])
+                self.assertIn('fixture:ja:ordered', ids(word))
+                with self.subTest('single word must not degrade to fragment conjunction'):
+                    self.assertNotIn('fixture:ja:fragments', ids(word))
+                # Seven actual words do not exceed a 32-word budget.
+                with self.subTest('seven marked words fit the word budget'):
+                    self.assertIn('fixture:ja:long', ids(long))
+                self.assertEqual(ids(' '.join([word] * 33)), [])
+            finally:
+                index.close()
+
     def test_standalone_irregular_verbs_keep_their_source_class(self):
         cases = [('した', 'する', 'vs'), ('しました', 'する', 'vs'), ('していた', 'する', 'vs'),
                  ('来た', '来る', 'vk'), ('来ない', '来る', 'vk'), ('来ました', '来る', 'vk')]

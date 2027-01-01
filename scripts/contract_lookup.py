@@ -1,7 +1,6 @@
 """Reference query/projection implementation for native Atlas schema-2 consumers."""
 import json
 from pathlib import Path
-import re
 import sqlite3
 import unicodedata
 from adapters import LANGUAGES
@@ -25,6 +24,25 @@ def accepts(rules, required):
     return required is None or any(tag == required or
         (required in {'v1', 'v5', 'vs', 'adj-i'} and tag.startswith(required)) for tag in rules.split())
 
+
+
+def reverse_words(query):
+    """Keep combining marks attached to their base word after width normalization.
+
+    FTS may tokenize them internally; quoting each complete word prevents the
+    loose pass from treating a word's fragments as independent search terms.
+    """
+    words = []
+    current = []
+    for character in unicodedata.normalize('NFKC', query):
+        if character.isalnum() or (current and unicodedata.category(character).startswith('M')):
+            current.append(character)
+        elif current:
+            words.append(''.join(current))
+            current = []
+    if current:
+        words.append(''.join(current))
+    return words
 
 
 def language_candidates(query):
@@ -95,7 +113,7 @@ class AtlasIndex:
         # Reverse search is scoped to explicitly selected, installed languages.
         # English fallback to display an already matched entry is not permission
         # to search the English index when English is not selected.
-        words = re.findall(r'[^\W_]+', unicodedata.normalize('NFKC', query), re.UNICODE)
+        words = reverse_words(query)
         if words and len(words) <= 32 and selected_languages:
             tokens = [word.replace('"', '""') for word in words]
             all_words = ' AND '.join('"'+word+'"' for word in tokens)

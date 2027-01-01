@@ -104,8 +104,13 @@ order across different corpus sizes or host tokenizers.
 The reference native reader accepts optional ordered
 `additional_languages` in addition to the primary language. It searches
 only installed selected indexes, tries complete ordered expressions
-before loose all-word matches, and accepts at most 32 reverse tokens
-without silently truncating a longer query. The first selected language
+before loose all-word matches, and accepts at most 32 reverse word groups
+without silently truncating a longer query. NFKC-normalized combining marks
+remain attached to the preceding letter/digit group: the SQLite tokenizer can
+split a vowelled Arabic word internally, but the loose pass quotes that whole
+word rather than matching independent fragments. The word budget counts the
+original groups, not those fragments. This does not introduce a new FTS
+index or guarantee unvowelled queries match vowelled source text. The first selected language
 with applicable senses supplies the displayed meaning; English fills gaps
 only when none of the selected languages has one. The 240-candidate
 projection may skip a later reverse pass only when strictly better

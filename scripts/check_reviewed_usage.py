@@ -116,7 +116,7 @@ def run(archive):
         apply_reviewed_usage(builder, fixture_path)
         builder.finish()
         added = sum(len(x['senses']) for x in fixture['entries'])
-        require(builder.db.execute('SELECT count(*) FROM senses').fetchone()[0] == initial+added-1,
+        require(builder.db.execute('SELECT count(*) FROM senses').fetchone()[0] == initial+added-sum('suppress' in item for item in fixture['entries']),
                 'Unexpected change in source-sense count')
         old_source = fixture['entries'][4]['suppress']['sourceRecord']
         require(builder.db.execute('SELECT 1 FROM source_records WHERE id=?', (old_source,)).fetchone(),
@@ -180,7 +180,7 @@ def run(archive):
                 require(not any('Shakespeare' in g for g in proverb[5]), 'Wrong proverb title retained')
                 require(not any('ich bin stolz auf dich' in g.casefold() for g in pride[5] if not g.startswith('Example:')),
                         'Search aliases leaked into glossary instead of original example')
-        print('PASS:', len(wanted), 'pinned upstream entries;', added, 'new editorial senses, one reviewed bad source sense omitted; provenance retained; both browser exports and native reference search.')
+        print('PASS:', len(wanted), 'pinned upstream entries;', added, 'new editorial senses, reviewed bad source senses omitted:', sum('suppress' in item for item in fixture['entries']), '; provenance retained; both browser exports and native reference search.')
 
 
 if __name__ == '__main__':

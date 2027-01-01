@@ -1,6 +1,6 @@
 """Apply small source-reviewed editorial senses to existing lexical identities.
 
-No upstream raw record is changed. One explicitly reviewed, pinned wrong sense
+No upstream raw record is changed. An explicitly reviewed, pinned wrong sense
 may be omitted from lookup/export while its original source record is retained.
 """
 import json

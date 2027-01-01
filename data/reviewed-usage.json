@@ -337,6 +337,911 @@
           "searchAliases": []
         }
       ]
+    },
+    {
+      "entryId": "jmdict:ja:1558760",
+      "term": "恋しい",
+      "reading": "こいしい",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://www.jica.go.jp/volunteer/outline/publication/pamphlet/crossroad/202107/pickup_07_06/index.html",
+        "https://www.goethe.de/pro/relaunch/prf/es/Goethe-Zertifikat_B1_Wortliste.pdf"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "jemanden vermissen",
+            "sich nach jemandem sehnen"
+          ],
+          "tags": [
+            "adj-i"
+          ],
+          "register": "Gefühl der Sehnsucht (oft nach nahestehenden Menschen oder der Heimat); die vermisste Person steht mit が. Im Gespräch ist 会いたい oft natürlicher für den Wunsch, jemanden wiederzusehen.",
+          "example": {
+            "text": "離れて暮らしている母が恋しい。",
+            "translation": "Ich vermisse meine Mutter, die weit weg wohnt.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "ich vermisse dich",
+            "ich vermisse jemanden"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1207260",
+      "term": "楽しみにする",
+      "reading": "たのしみにする",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://lernplattform.goethe.de/pluginfile.php/1502007/mod_folder/content/0/DT_Training_Online_B1_RM-GR_K01-18_de.pdf#page=26",
+        "https://www.jpf.go.jp/j/project/japanese/teacher/teacher_careerpath.html",
+        "https://www.goethe.de/pro/relaunch/prf/es/Goethe-Zertifikat_B1_Wortliste.pdf"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "sich auf etwas freuen"
+          ],
+          "tags": [
+            "exp",
+            "vs-i"
+          ],
+          "register": "Vorfreude auf ein künftiges Ereignis; üblich auch ～を楽しみにしている. Nicht die Freude über etwas bereits Geschehenes.",
+          "example": {
+            "text": "来月の旅行を楽しみにしている。",
+            "translation": "Ich freue mich auf die Reise nächsten Monat.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "ich freue mich darauf",
+            "ich freue mich auf dich"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1218760",
+      "term": "喜ぶ",
+      "reading": "よろこぶ",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://lernplattform.goethe.de/pluginfile.php/1502007/mod_folder/content/0/DT_Training_Online_B1_RM-GR_K01-18_de.pdf#page=26",
+        "https://lernen.goethe.de/deutschonline/B2/PDF/DT-online_B2.1_K01-06_GR-RM_Rueckschau_de.pdf#page=8",
+        "https://www.goethe.de/pro/relaunch/prf/es/Goethe-Zertifikat_B1_Wortliste.pdf"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "sich über etwas freuen"
+          ],
+          "tags": [
+            "v5b",
+            "vi"
+          ],
+          "register": "Freude über einen Anlass, eine Nachricht oder ein Ergebnis; im eigenen spontanen Gespräch ist うれしい oft natürlicher. Nicht Vorfreude auf einen künftigen Termin.",
+          "example": {
+            "text": "兄は合格の知らせを聞いて喜んだ。",
+            "translation": "Mein Bruder hat sich über die bestandene Prüfung gefreut.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "sich darüber freuen",
+            "sie hat sich darüber gefreut"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1360930",
+      "term": "心配",
+      "reading": "しんぱい",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://lernen.goethe.de/deutschonline/B2/PDF/DT-online_B2.1_K01-06_GR-RM_Rueckschau_de.pdf#page=8",
+        "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_ZZ.pdf#page=27"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "sich Sorgen um jemanden machen",
+            "sich Sorgen um etwas machen"
+          ],
+          "tags": [
+            "n",
+            "vs"
+          ],
+          "register": "Mit ～を心配する; Sorge um das Wohl oder einen möglichen schlechten Ausgang, nicht soziale Höflichkeit. Für den negativen Appell: 心配しないで。",
+          "example": {
+            "text": "連絡がないので、父のことを心配している。",
+            "translation": "Ich mache mir Sorgen um meinen Vater, weil er sich nicht meldet.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "ich mache mir sorgen um dich",
+            "mach dir keine sorgen"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1290050",
+      "term": "根に持つ",
+      "reading": "ねにもつ",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://www2.ninjal.ac.jp/dictionaries/IPALBN/2kanyo.html",
+        "https://www.komazawa-u.ac.jp/~hagi/ko_tame5.html"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "jemandem etwas nachtragen",
+            "jemandem etwas lange übel nehmen"
+          ],
+          "tags": [
+            "exp",
+            "v5t"
+          ],
+          "register": "An einer alten Kränkung festhalten; stärker und länger anhaltend als eine momentane Verstimmung. Negative Bitte: 根に持たないで。",
+          "example": {
+            "text": "彼女は昔の口論をまだ根に持っている。",
+            "translation": "Sie trägt den früheren Streit noch immer nach.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "etwas nachtragen",
+            "sei nicht so nachtragend"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1221820",
+      "term": "気を悪くする",
+      "reading": "きをわるくする",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://ir.lib.hiroshima-u.ac.jp/38918/files/18487#page=5",
+        "https://www.kandagaigo.ac.jp/memorial/history/archive/post/files/pdf/16_01.pdf#page=10"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "etwas übel nehmen",
+            "sich gekränkt fühlen",
+            "Anstoß an etwas nehmen"
+          ],
+          "tags": [
+            "exp",
+            "vs-i"
+          ],
+          "register": "Die Person, die 気を悪くする, fühlt sich selbst beleidigt oder verletzt. Nicht: die Gefühle einer anderen Person verletzen; dafür z.B. 傷つける. 根に持つ beschreibt länger anhaltenden Groll. Bitte nimm es mir nicht übel: 気を悪くしないで。",
+          "example": {
+            "text": "そんな言い方をされて、少し気を悪くした。",
+            "translation": "Bei diesem Ton habe ich mich etwas gekränkt gefühlt.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "jemandem etwas übel nehmen",
+            "nimm es mir nicht übel"
+          ]
+        }
+      ],
+      "suppress": {
+        "senseId": "jmdict:ja:1221820:sense:db33158863c067e252a22efcbccca5142ae86483ef96ba76d7ac3388e0739d36:de",
+        "sourceRecord": "jmdict-simplified:1221820:817a3d724ce1f7476380b337eab8524c4b50d3c514492d6b97b12811c9c548d0"
+      }
+    },
+    {
+      "entryId": "jmdict:ja:1269510",
+      "term": "後悔",
+      "reading": "こうかい",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "etwas bereuen",
+            "eine Entscheidung im Nachhinein bedauern"
+          ],
+          "tags": [
+            "n",
+            "vs"
+          ],
+          "register": "後悔する drückt das Bedauern aus, dass etwas Vergangenes anders hätte sein sollen. Nicht bloß Sorgen über die Zukunft.",
+          "example": {
+            "text": "あの機会を逃したことを後悔している。",
+            "translation": "Ich bereue, dass ich die Gelegenheit verpasst habe.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "ich bereue es",
+            "ich habe es bereut"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1591980",
+      "term": "気を遣う",
+      "reading": "きをつかう",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://marugoto.jpf.go.jp/assets/docs/download/intermediate2/MarugotoIntermediate2VocabularyList_DE.pdf#page=4",
+        "https://www.jstage.jst.go.jp/article/jasmh/4/0/4_49/_pdf#page=5",
+        "https://www.goethe.de/pro/relaunch/prf/es/Goethe-Zertifikat_B1_Wortliste.pdf"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "auf jemanden Rücksicht nehmen",
+            "sich um das Wohlbefinden anderer bemühen"
+          ],
+          "tags": [
+            "exp",
+            "v5u"
+          ],
+          "register": "Auf die Bedürfnisse und Gefühle der anderen achten, manchmal mit spürbarem Aufwand. Nicht bloß Besorgnis um eine Gefahr (心配).",
+          "example": {
+            "text": "疲れている同僚に気を遣って、早めに会議を終えた。",
+            "translation": "Aus Rücksicht auf den müden Kollegen beendeten wir die Besprechung früher.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "rücksicht auf jemanden nehmen",
+            "rücksicht auf andere nehmen"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1259660",
+      "term": "見捨てる",
+      "reading": "みすてる",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://www.jstage.jst.go.jp/article/jjne/16/1/16_160105/_pdf/-char/ja#page=1"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "jemanden im Stich lassen",
+            "jemanden in einer schwierigen Lage aufgeben"
+          ],
+          "tags": [
+            "v1",
+            "vt"
+          ],
+          "register": "Jemandem bewusst die Unterstützung entziehen, insbesondere wenn er Hilfe benötigt. Stärker als einfach nicht helfen. Lass mich nicht im Stich: 見捨てないで。",
+          "example": {
+            "text": "失敗したからといって、仲間を見捨てるつもりはない。",
+            "translation": "Nur weil etwas schiefging, lasse ich meine Freunde nicht im Stich.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "lass mich nicht im stich",
+            "jemanden hängen lassen"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1212670",
+      "term": "慣れる",
+      "reading": "なれる",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://marugoto.jpf.go.jp/assets/docs/download/intermediate1/MarugotoIntermediate1VocabularyList_DE.pdf",
+        "https://www.irodori.jpf.go.jp/assets/data/elementary02/pdf/Z_L17.pdf#page=11",
+        "https://www.goethe.de/pro/relaunch/prf/es/Goethe-Zertifikat_B1_Wortliste.pdf"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "sich an etwas gewöhnen"
+          ],
+          "tags": [
+            "v1",
+            "vi"
+          ],
+          "register": "Mit に: allmählich mit Umständen oder Abläufen vertraut werden. Nicht jemanden erziehen oder zähmen als aktiven Vorgang.",
+          "example": {
+            "text": "新しい職場の雰囲気に少しずつ慣れてきた。",
+            "translation": "Ich gewöhne mich langsam an die Atmosphäre am neuen Arbeitsplatz.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "ich gewöhne mich daran",
+            "ich habe mich daran gewöhnt"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1289550",
+      "term": "困らせる",
+      "reading": "こまらせる",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "jemanden in Verlegenheit bringen",
+            "jemanden in eine schwierige Lage bringen"
+          ],
+          "tags": [
+            "v1"
+          ],
+          "register": "Jemanden durch Fragen oder Verhalten in eine unangenehme Lage versetzen; nicht unbedingt öffentlich demütigen.",
+          "example": {
+            "text": "答えにくい質問で友人を困らせたくない。",
+            "translation": "Ich möchte meinen Freund mit einer schwer zu beantwortenden Frage nicht in Verlegenheit bringen.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "jemanden in bedrängnis bringen"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1178450",
+      "term": "遠慮",
+      "reading": "えんりょ",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "sich aus Höflichkeit zurückhalten",
+            "aus Rücksicht auf andere verzichten"
+          ],
+          "tags": [
+            "n",
+            "vs"
+          ],
+          "register": "遠慮する: sich nicht aufdrängen oder eine Einladung höflich ablehnen. Eine Aufforderung wie 遠慮しないで kann dieses Zurückhalten aufheben.",
+          "example": {
+            "text": "遠慮して最後の一切れを取らなかった。",
+            "translation": "Aus Höflichkeit nahm ich das letzte Stück nicht.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "sich nicht aufdrängen wollen",
+            "sich aus höflichkeit enthalten"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1196970",
+      "term": "我慢",
+      "reading": "がまん",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://marugoto.jpf.go.jp/assets/docs/download/intermediate2/MarugotoIntermediate2VocabularyList_DE.pdf",
+        "https://www.goethe.de/pro/relaunch/prf/es/Goethe-Zertifikat_B1_Wortliste.pdf"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "etwas aushalten müssen",
+            "sich etwas verkneifen",
+            "sich beherrschen"
+          ],
+          "tags": [
+            "n",
+            "vs"
+          ],
+          "register": "我慢する: einen unangenehmen Zustand ertragen oder einem Impuls nicht nachgeben; nicht gleichbedeutend mit freundlicher Rücksichtnahme.",
+          "example": {
+            "text": "眠かったが、あと十分だけ我慢した。",
+            "translation": "Ich war müde, hielt aber noch zehn Minuten durch.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "ich kann es nicht mehr aushalten",
+            "ich muss mich beherrschen"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1548570",
+      "term": "落ち込む",
+      "reading": "おちこむ",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://www.kandagaigo.ac.jp/memorial/history/archive/post/files/pdf/16_01.pdf#page=10"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "sich niedergeschlagen fühlen",
+            "nach einem Misserfolg den Kopf hängen lassen"
+          ],
+          "tags": [
+            "v5m",
+            "vi"
+          ],
+          "register": "Emotionale Niedergeschlagenheit, nicht automatisch eine klinische Depression. Daneben getrennte räumliche und wirtschaftliche Bedeutungen.",
+          "example": {
+            "text": "試験に落ちて少し落ち込んでいる。",
+            "translation": "Ich bin etwas niedergeschlagen, weil ich die Prüfung nicht bestanden habe.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "ich bin niedergeschlagen",
+            "ich fühle mich niedergeschlagen"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1221570",
+      "term": "気が合う",
+      "reading": "きがあう",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://www.jstage.jst.go.jp/article/jmbs/2/1/2_KJ00005469271/_pdf/-char/ja#page=2"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "gut mit jemandem auskommen",
+            "mit jemandem auf einer Wellenlänge sein"
+          ],
+          "tags": [
+            "exp",
+            "v5u"
+          ],
+          "register": "Mit 人と: Charakter, Vorlieben oder Umgang passen zusammen; nicht dasselbe wie Vertrauen als bewusste Entscheidung.",
+          "example": {
+            "text": "新しく来た同僚とは不思議と気が合う。",
+            "translation": "Mit dem neuen Kollegen bin ich erstaunlich auf einer Wellenlänge.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "wir sind auf einer wellenlänge",
+            "wir kommen gut miteinander aus"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1221840",
+      "term": "気を許す",
+      "reading": "きをゆるす",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://ir.lib.hiroshima-u.ac.jp/38918/files/18487#page=4",
+        "https://ir.lib.shimane-u.ac.jp/3156/files/10140#page=43"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "jemandem gegenüber die Vorsicht ablegen",
+            "bei jemandem nicht mehr auf der Hut sein"
+          ],
+          "tags": [
+            "exp",
+            "v5s"
+          ],
+          "register": "Jemanden nahe an sich heranlassen oder die Vorsicht ablegen. In gefährlichen Situationen kann es unvorsichtiges Nachlassen der Wachsamkeit meinen.",
+          "example": {
+            "text": "彼女には初めて会った日から気を許せた。",
+            "translation": "Bei ihr konnte ich schon beim ersten Treffen meine Vorsicht ablegen.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "bei jemandem die deckung fallen lassen"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:2139800",
+      "term": "頼りにする",
+      "reading": "たよりにする",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "sich auf jemanden verlassen",
+            "auf die Unterstützung von jemandem bauen"
+          ],
+          "tags": [
+            "exp",
+            "vs-i",
+            "vt"
+          ],
+          "register": "Eine Person als verlässliche Hilfe ansehen. Betont die Beziehung oder Unterstützung, nicht nur eine erwartete Zahlung.",
+          "example": {
+            "text": "困ったときは君を頼りにしている。",
+            "translation": "Wenn es schwierig wird, verlasse ich mich auf dich.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "ich verlasse mich auf dich",
+            "auf dich kann ich mich verlassen"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:2019390",
+      "term": "当てにする",
+      "reading": "あてにする",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "mit etwas rechnen",
+            "auf etwas zählen"
+          ],
+          "tags": [
+            "exp",
+            "vs-i"
+          ],
+          "register": "Eine Person, Zusage oder Ressource als erwartete Voraussetzung einplanen; nicht automatisch persönliches Vertrauen.",
+          "example": {
+            "text": "来月のボーナスを当てにして高い物を買うのはやめよう。",
+            "translation": "Kaufen wir nichts Teures in der Erwartung, dass nächsten Monat der Bonus kommt.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "ich rechne damit",
+            "ich zähle darauf"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1426000",
+      "term": "仲直り",
+      "reading": "なかなおり",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://tsunagarujp.mext.go.jp/vocabulary/level03/c18?lang_id=EN",
+        "https://www.moj.go.jp/content/000122242.pdf#page=19"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "sich mit jemandem wieder vertragen",
+            "sich nach einem Streit versöhnen"
+          ],
+          "tags": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "register": "仲直りする nach einer Auseinandersetzung; die Beziehung wird wieder gut, nicht bloß eine formale Entschuldigung.",
+          "example": {
+            "text": "昨日けんかした友人と仲直りした。",
+            "translation": "Ich habe mich mit dem Freund versöhnt, mit dem ich gestern gestritten hatte.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "sich wieder versöhnen",
+            "wir haben uns wieder vertragen"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1221740",
+      "term": "気に入る",
+      "reading": "きにいる",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://marugoto.jpf.go.jp/assets/docs/download/intermediate1/MarugotoIntermediate1VocabularyList_DE.pdf"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "Gefallen an etwas finden",
+            "etwas besonders gern mögen"
+          ],
+          "tags": [
+            "exp",
+            "v5r"
+          ],
+          "register": "Ein positives Urteil über etwas oder jemanden; ～が気に入る. Nicht sich um etwas sorgen (気にする).",
+          "example": {
+            "text": "このカフェの静かな雰囲気が気に入った。",
+            "translation": "Ich habe Gefallen an der ruhigen Atmosphäre dieses Cafés gefunden.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "das gefällt mir gut",
+            "ich habe daran gefallen gefunden"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1221680",
+      "term": "気にする",
+      "reading": "きにする",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://marugoto.jpf.go.jp/assets/docs/download/intermediate2/MarugotoIntermediate2VocabularyList_DE.pdf"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "sich wegen etwas Gedanken machen",
+            "sich etwas zu sehr zu Herzen nehmen"
+          ],
+          "tags": [
+            "exp",
+            "vs-i"
+          ],
+          "register": "Häufig etwas als störend oder relevant empfinden; 気にしないで bedeutet oft, dass sich die andere Person keinen Kopf machen soll. Nicht 気に入る.",
+          "example": {
+            "text": "小さなミスをそんなに気にしなくていいよ。",
+            "translation": "Du musst dir wegen des kleinen Fehlers nicht so viele Gedanken machen.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "mach dir keinen kopf",
+            "sich darüber den kopf zerbrechen"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1470080",
+      "term": "納得",
+      "reading": "なっとく",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://www.moj.go.jp/content/000122242.pdf#page=19",
+        "https://marugoto.jpf.go.jp/assets/docs/download/intermediate2/MarugotoIntermediate2VocabularyList_DE.pdf"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "von einer Erklärung überzeugt sein",
+            "etwas innerlich nachvollziehen können"
+          ],
+          "tags": [
+            "n",
+            "vs"
+          ],
+          "register": "納得する: eine Erklärung oder Entscheidung erscheint verständlich oder akzeptabel; nicht bloß mechanisch zustimmen.",
+          "example": {
+            "text": "理由を聞いて、ようやく納得できた。",
+            "translation": "Nachdem ich den Grund gehört hatte, konnte ich die Entscheidung endlich nachvollziehen.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "das leuchtet mir ein",
+            "jetzt verstehe ich warum"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1212380",
+      "term": "感謝",
+      "reading": "かんしゃ",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://marugoto.jpf.go.jp/assets/docs/download/intermediate2/MarugotoIntermediate2VocabularyList_DE.pdf",
+        "https://www.goethe.de/pro/relaunch/prf/es/Goethe-Zertifikat_B1_Wortliste.pdf"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "jemandem für etwas dankbar sein",
+            "seine Dankbarkeit ausdrücken"
+          ],
+          "tags": [
+            "n",
+            "vs"
+          ],
+          "register": "感謝する: Dankbarkeit einer Person oder für eine Unterstützung empfinden oder zeigen. Mit 人に, ことに.",
+          "example": {
+            "text": "初めての仕事を支えてくれた先輩に感謝している。",
+            "translation": "Ich bin meinem erfahrenen Kollegen dankbar, dass er mich bei meiner ersten Aufgabe unterstützt hat.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "ich bin dir dankbar",
+            "ich danke dir dafür"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1408620",
+      "term": "打ち解ける",
+      "reading": "うちとける",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "https://www2.kuis.ac.jp/icci/publications/pj_results/guidebook2006.pdf#page=17"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "sich jemandem gegenüber öffnen",
+            "miteinander warm werden"
+          ],
+          "tags": [
+            "v1",
+            "vi"
+          ],
+          "register": "Bei einem Gespräch oder in einer Beziehung die anfängliche Zurückhaltung verlieren und vertrauter werden.",
+          "example": {
+            "text": "一緒に昼ご飯を食べているうちに、新しい同僚と打ち解けた。",
+            "translation": "Beim gemeinsamen Mittagessen wurde ich mit dem neuen Kollegen langsam warm.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "sich jemandem öffnen",
+            "wir sind miteinander warm geworden"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:2056640",
+      "term": "気が進まない",
+      "reading": "きがすすまない",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "nicht recht Lust haben, etwas zu tun",
+            "etwas nur widerwillig tun wollen"
+          ],
+          "tags": [
+            "exp",
+            "adj-i"
+          ],
+          "register": "Innerer Widerwille oder geringe Motivation, auch wenn man etwas trotzdem tun kann.",
+          "example": {
+            "text": "今日は大勢の集まりに行く気が進まない。",
+            "translation": "Heute habe ich nicht recht Lust, zu einer großen Runde hinzugehen.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "ich habe keine rechte lust",
+            "mir ist nicht danach"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:2854886",
+      "term": "気持ちを切り替える",
+      "reading": "きもちをきりかえる",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "innerlich umschalten",
+            "sich nach einer Enttäuschung wieder auf das Nächste konzentrieren"
+          ],
+          "tags": [
+            "exp",
+            "v1"
+          ],
+          "register": "Sich emotional neu ausrichten, einen belastenden Gedanken zurückstellen. Kein dauerhafter Therapie- oder Heilungsanspruch.",
+          "example": {
+            "text": "ミスを引きずらず、気持ちを切り替えて次の仕事に取りかかった。",
+            "translation": "Ich blieb nicht an dem Fehler hängen, sondern konzentrierte mich wieder auf die nächste Aufgabe.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "mental umschalten",
+            "sich emotional neu ausrichten"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:2209440",
+      "term": "諦めがつく",
+      "reading": "あきらめがつく",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "sich mit etwas abfinden können",
+            "innerlich akzeptieren können, dass etwas nicht mehr möglich ist"
+          ],
+          "tags": [
+            "exp",
+            "v5k"
+          ],
+          "register": "Der innere Prozess, einen unerfüllbaren Wunsch oder Verlust akzeptieren zu können; nicht derselbe Vorgang wie aktiv etwas aufzugeben.",
+          "example": {
+            "text": "何度も挑戦したから、もう諦めがついた。",
+            "translation": "Nach mehreren Versuchen kann ich mich jetzt damit abfinden, dass es nicht klappt.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "ich habe mich damit abgefunden",
+            "damit kann ich mich abfinden"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "jmdict:ja:1415110",
+      "term": "大目に見る",
+      "reading": "おおめにみる",
+      "references": [
+        "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project"
+      ],
+      "senses": [
+        {
+          "language": "de",
+          "glosses": [
+            "bei jemandem ein Auge zudrücken",
+            "jemandem einen kleinen Fehler nachsehen"
+          ],
+          "tags": [
+            "exp",
+            "v1"
+          ],
+          "register": "Einen kleineren Fehler absichtlich nicht streng ahnden; nicht blind über ernste Gefahren hinwegsehen.",
+          "example": {
+            "text": "初めてのミスだったので、今回は大目に見ることにした。",
+            "translation": "Weil es der erste Fehler war, beschloss ich, dieses Mal ein Auge zuzudrücken.",
+            "translationLanguage": "de"
+          },
+          "searchAliases": [
+            "ein auge zudrücken",
+            "jemandem einen fehler verzeihen"
+          ]
+        }
+      ]
     }
   ]
 }

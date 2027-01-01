@@ -58,3 +58,7 @@ When the local subtitle helper returns archive definitions, it reads each refere
 ## Reviewed German phrase candidate
 
 [Reviewed phrase and sense corrections](../docs/validation/reviewed-phrase-corrections-2027-01-01.md) attaches independently authored, source-attributed senses to nine existing canonical IDs and handles explicit query aliases separately from lexical glosses. The actual pinned-source small build and browser/native reference query gate pass, with atomic provenance-drift rejection. Full source/size and device release gates remain open; no published packages/version changes.
+
+## Everyday German-Japanese phrase expansion
+
+[Social phrase audit and regression](../docs/validation/social-phrases-2027-01-01.md) adds 28 contextual German senses on existing JMdict IDs, 82 complete construction/variant reference checks, and one separately pinned role-reversal correction for 気を悪くする. Full released DE pack exact gloss audit is reproducible (166,106 senses, 109 new phrase strings); actual source-fed 54-entry subset improved from 3 to 82 correct first results. Preserve prior pride/year-end corrections and distinction between query aliases and definitions. Full corpus and installed native UI validation remain mandatory before publishing.

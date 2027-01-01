@@ -1,0 +1,573 @@
+{
+  "queries": {
+    "anstoss an etwas nehmen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221820",
+      "targetLiteralMatch": false
+    },
+    "auf dich kann ich mich verlassen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2139800",
+      "targetLiteralMatch": false
+    },
+    "auf die unterstützung von jemandem bauen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2139800",
+      "targetLiteralMatch": false
+    },
+    "auf etwas zählen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2019390",
+      "targetLiteralMatch": false
+    },
+    "auf jemanden rücksicht nehmen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1591980",
+      "targetLiteralMatch": false
+    },
+    "aus rücksicht auf andere verzichten": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1178450",
+      "targetLiteralMatch": false
+    },
+    "bei jemandem die deckung fallen lassen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221840",
+      "targetLiteralMatch": false
+    },
+    "bei jemandem ein auge zudrücken": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1415110",
+      "targetLiteralMatch": false
+    },
+    "bei jemandem nicht mehr auf der hut sein": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221840",
+      "targetLiteralMatch": false
+    },
+    "damit kann ich mich abfinden": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2209440",
+      "targetLiteralMatch": false
+    },
+    "das gefällt mir gut": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221740",
+      "targetLiteralMatch": false
+    },
+    "das leuchtet mir ein": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1470080",
+      "targetLiteralMatch": false
+    },
+    "ein auge zudrücken": {
+      "matchingEntries": [
+        "jmdict:ja:1415110",
+        "jmdict:ja:1495140",
+        "jmdict:ja:1535180",
+        "jmdict:ja:1612560",
+        "jmdict:ja:1773460",
+        "jmdict:ja:1808170",
+        "jmdict:ja:2714930",
+        "jmdict:ja:2827352"
+      ],
+      "target": "jmdict:ja:1415110",
+      "targetLiteralMatch": true
+    },
+    "eine entscheidung im nachhinein bedauern": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1269510",
+      "targetLiteralMatch": false
+    },
+    "etwas aushalten müssen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1196970",
+      "targetLiteralMatch": false
+    },
+    "etwas bereuen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1269510",
+      "targetLiteralMatch": false
+    },
+    "etwas besonders gern mögen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221740",
+      "targetLiteralMatch": false
+    },
+    "etwas innerlich nachvollziehen können": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1470080",
+      "targetLiteralMatch": false
+    },
+    "etwas nachtragen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1290050",
+      "targetLiteralMatch": false
+    },
+    "etwas nur widerwillig tun wollen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2056640",
+      "targetLiteralMatch": false
+    },
+    "etwas übel nehmen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221820",
+      "targetLiteralMatch": false
+    },
+    "gefallen an etwas finden": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221740",
+      "targetLiteralMatch": false
+    },
+    "gut mit jemandem auskommen": {
+      "matchingEntries": [
+        "jmdict:ja:1425720"
+      ],
+      "target": "jmdict:ja:1221570",
+      "targetLiteralMatch": false
+    },
+    "ich bereue es": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1269510",
+      "targetLiteralMatch": false
+    },
+    "ich bin dir dankbar": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1212380",
+      "targetLiteralMatch": false
+    },
+    "ich bin niedergeschlagen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1548570",
+      "targetLiteralMatch": false
+    },
+    "ich danke dir dafür": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1212380",
+      "targetLiteralMatch": false
+    },
+    "ich freue mich auf dich": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1207260",
+      "targetLiteralMatch": false
+    },
+    "ich freue mich darauf": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1207260",
+      "targetLiteralMatch": false
+    },
+    "ich fühle mich niedergeschlagen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1548570",
+      "targetLiteralMatch": false
+    },
+    "ich gewöhne mich daran": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1212670",
+      "targetLiteralMatch": false
+    },
+    "ich habe daran gefallen gefunden": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221740",
+      "targetLiteralMatch": false
+    },
+    "ich habe es bereut": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1269510",
+      "targetLiteralMatch": false
+    },
+    "ich habe keine rechte lust": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2056640",
+      "targetLiteralMatch": false
+    },
+    "ich habe mich damit abgefunden": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2209440",
+      "targetLiteralMatch": false
+    },
+    "ich habe mich daran gewöhnt": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1212670",
+      "targetLiteralMatch": false
+    },
+    "ich kann es nicht mehr aushalten": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1196970",
+      "targetLiteralMatch": false
+    },
+    "ich mache mir sorgen um dich": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1360930",
+      "targetLiteralMatch": false
+    },
+    "ich muss mich beherrschen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1196970",
+      "targetLiteralMatch": false
+    },
+    "ich rechne damit": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2019390",
+      "targetLiteralMatch": false
+    },
+    "ich verlasse mich auf dich": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2139800",
+      "targetLiteralMatch": false
+    },
+    "ich vermisse dich": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1558760",
+      "targetLiteralMatch": false
+    },
+    "ich vermisse jemanden": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1558760",
+      "targetLiteralMatch": false
+    },
+    "ich zähle darauf": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2019390",
+      "targetLiteralMatch": false
+    },
+    "innerlich akzeptieren können, dass etwas nicht mehr möglich ist": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2209440",
+      "targetLiteralMatch": false
+    },
+    "innerlich umschalten": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2854886",
+      "targetLiteralMatch": false
+    },
+    "jemandem einen fehler verzeihen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1415110",
+      "targetLiteralMatch": false
+    },
+    "jemandem einen kleinen fehler nachsehen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1415110",
+      "targetLiteralMatch": false
+    },
+    "jemandem etwas lange übel nehmen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1290050",
+      "targetLiteralMatch": false
+    },
+    "jemandem etwas nachtragen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1290050",
+      "targetLiteralMatch": false
+    },
+    "jemandem etwas übel nehmen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221820",
+      "targetLiteralMatch": false
+    },
+    "jemandem für etwas dankbar sein": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1212380",
+      "targetLiteralMatch": false
+    },
+    "jemandem gegenüber die vorsicht ablegen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221840",
+      "targetLiteralMatch": false
+    },
+    "jemanden hängen lassen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1259660",
+      "targetLiteralMatch": false
+    },
+    "jemanden im stich lassen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1259660",
+      "targetLiteralMatch": false
+    },
+    "jemanden in bedrängnis bringen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1289550",
+      "targetLiteralMatch": false
+    },
+    "jemanden in eine schwierige lage bringen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1289550",
+      "targetLiteralMatch": false
+    },
+    "jemanden in einer schwierigen lage aufgeben": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1259660",
+      "targetLiteralMatch": false
+    },
+    "jemanden in verlegenheit bringen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1289550",
+      "targetLiteralMatch": false
+    },
+    "jemanden vermissen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1558760",
+      "targetLiteralMatch": false
+    },
+    "jetzt verstehe ich warum": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1470080",
+      "targetLiteralMatch": false
+    },
+    "lass mich nicht im stich": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1259660",
+      "targetLiteralMatch": false
+    },
+    "mach dir keine sorgen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1360930",
+      "targetLiteralMatch": false
+    },
+    "mach dir keinen kopf": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221680",
+      "targetLiteralMatch": false
+    },
+    "mental umschalten": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2854886",
+      "targetLiteralMatch": false
+    },
+    "mir ist nicht danach": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2056640",
+      "targetLiteralMatch": false
+    },
+    "mit etwas rechnen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2019390",
+      "targetLiteralMatch": false
+    },
+    "mit jemandem auf einer wellenlänge sein": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221570",
+      "targetLiteralMatch": false
+    },
+    "miteinander warm werden": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1408620",
+      "targetLiteralMatch": false
+    },
+    "nach einem misserfolg den kopf hängen lassen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1548570",
+      "targetLiteralMatch": false
+    },
+    "nicht recht lust haben, etwas zu tun": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2056640",
+      "targetLiteralMatch": false
+    },
+    "nimm es mir nicht übel": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221820",
+      "targetLiteralMatch": false
+    },
+    "rücksicht auf andere nehmen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1591980",
+      "targetLiteralMatch": false
+    },
+    "rücksicht auf jemanden nehmen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1591980",
+      "targetLiteralMatch": false
+    },
+    "sei nicht so nachtragend": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1290050",
+      "targetLiteralMatch": false
+    },
+    "seine dankbarkeit ausdrücken": {
+      "matchingEntries": [
+        "jmdict:ja:1323000",
+        "jmdict:ja:2409980"
+      ],
+      "target": "jmdict:ja:1212380",
+      "targetLiteralMatch": false
+    },
+    "sich an etwas gewöhnen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1212670",
+      "targetLiteralMatch": false
+    },
+    "sich auf etwas freuen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1207260",
+      "targetLiteralMatch": false
+    },
+    "sich auf jemanden verlassen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2139800",
+      "targetLiteralMatch": false
+    },
+    "sich aus höflichkeit enthalten": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1178450",
+      "targetLiteralMatch": false
+    },
+    "sich aus höflichkeit zurückhalten": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1178450",
+      "targetLiteralMatch": false
+    },
+    "sich beherrschen": {
+      "matchingEntries": [
+        "jmdict:ja:1317920",
+        "jmdict:ja:1318020",
+        "jmdict:ja:1919510"
+      ],
+      "target": "jmdict:ja:1196970",
+      "targetLiteralMatch": false
+    },
+    "sich darüber den kopf zerbrechen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221680",
+      "targetLiteralMatch": false
+    },
+    "sich darüber freuen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1218760",
+      "targetLiteralMatch": false
+    },
+    "sich emotional neu ausrichten": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2854886",
+      "targetLiteralMatch": false
+    },
+    "sich etwas verkneifen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1196970",
+      "targetLiteralMatch": false
+    },
+    "sich etwas zu sehr zu herzen nehmen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221680",
+      "targetLiteralMatch": false
+    },
+    "sich gekränkt fühlen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221820",
+      "targetLiteralMatch": false
+    },
+    "sich jemandem gegenüber öffnen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1408620",
+      "targetLiteralMatch": false
+    },
+    "sich jemandem öffnen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1408620",
+      "targetLiteralMatch": false
+    },
+    "sich mit etwas abfinden können": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2209440",
+      "targetLiteralMatch": false
+    },
+    "sich mit jemandem wieder vertragen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1426000",
+      "targetLiteralMatch": false
+    },
+    "sich nach einem streit versöhnen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1426000",
+      "targetLiteralMatch": false
+    },
+    "sich nach einer enttäuschung wieder auf das nächste konzentrieren": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:2854886",
+      "targetLiteralMatch": false
+    },
+    "sich nach jemandem sehnen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1558760",
+      "targetLiteralMatch": false
+    },
+    "sich nicht aufdrängen wollen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1178450",
+      "targetLiteralMatch": false
+    },
+    "sich niedergeschlagen fühlen": {
+      "matchingEntries": [
+        "jmdict:ja:1903590"
+      ],
+      "target": "jmdict:ja:1548570",
+      "targetLiteralMatch": false
+    },
+    "sich sorgen um etwas machen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1360930",
+      "targetLiteralMatch": false
+    },
+    "sich sorgen um jemanden machen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1360930",
+      "targetLiteralMatch": false
+    },
+    "sich um das wohlbefinden anderer bemühen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1591980",
+      "targetLiteralMatch": false
+    },
+    "sich wegen etwas gedanken machen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221680",
+      "targetLiteralMatch": false
+    },
+    "sich wieder versöhnen": {
+      "matchingEntries": [
+        "jmdict:ja:2153080"
+      ],
+      "target": "jmdict:ja:1426000",
+      "targetLiteralMatch": false
+    },
+    "sich über etwas freuen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1218760",
+      "targetLiteralMatch": false
+    },
+    "sie hat sich darüber gefreut": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1218760",
+      "targetLiteralMatch": false
+    },
+    "von einer erklärung überzeugt sein": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1470080",
+      "targetLiteralMatch": false
+    },
+    "wir haben uns wieder vertragen": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1426000",
+      "targetLiteralMatch": false
+    },
+    "wir kommen gut miteinander aus": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221570",
+      "targetLiteralMatch": false
+    },
+    "wir sind auf einer wellenlänge": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1221570",
+      "targetLiteralMatch": false
+    },
+    "wir sind miteinander warm geworden": {
+      "matchingEntries": [],
+      "target": "jmdict:ja:1408620",
+      "targetLiteralMatch": false
+    }
+  },
+  "senseCount": 166106,
+  "sourceSHA256": "8acb36019ea71fcbe9de102242cc8f73e7b64788d165dcb74aad4d2ace9ecf00"
+}

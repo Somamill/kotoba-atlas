@@ -161,5 +161,472 @@
     "sources": [
       "https://en.wiktionary.org/wiki/%E6%8E%A8%E3%81%97%E6%B4%BB"
     ]
+  },
+  {
+    "term": "良いお年を",
+    "reading": "よいおとしを",
+    "rules": "",
+    "tags": "exp",
+    "de": "Gruß zum Jahresende vor dem Jahreswechsel.",
+    "en": "A farewell wish said before the New Year begins.",
+    "register_de": "Feste Grußformel. Auf den Zeitpunkt achten.",
+    "register_en": "Fixed greeting. The timing matters.",
+    "example": {
+      "ja": "今年もありがとう。良いお年を。",
+      "de": "Danke für dieses Jahr. Guten Rutsch!",
+      "en": "Thanks for this year. Have a happy New Year!"
+    },
+    "sources": [
+      "https://en.wiktionary.org/wiki/%E8%89%AF%E3%81%84%E3%81%8A%E5%B9%B4%E3%82%92",
+      "https://de.wiktionary.org/wiki/guten_Rutsch"
+    ],
+    "equivalents": {
+      "de": [
+        "Guten Rutsch",
+        "Guter Rutsch",
+        "Guten Rutsch ins neue Jahr"
+      ],
+      "en": [
+        "Have a happy New Year",
+        "Happy New Year"
+      ]
+    }
+  },
+  {
+    "term": "明けましておめでとうございます",
+    "reading": "あけましておめでとうございます",
+    "rules": "",
+    "tags": "exp",
+    "de": "Höflicher Neujahrsgruß nach dem Jahreswechsel.",
+    "en": "A polite greeting once the New Year has begun.",
+    "register_de": "Feste Grußformel. Auf den Zeitpunkt achten.",
+    "register_en": "Fixed greeting. The timing matters.",
+    "example": {
+      "ja": "明けましておめでとうございます。今年もよろしくお願いします。",
+      "de": "Frohes neues Jahr! Auf ein gutes gemeinsames Jahr.",
+      "en": "Happy New Year! I look forward to another year together."
+    },
+    "sources": [
+      "https://en.wiktionary.org/wiki/%E6%98%8E%E3%81%91%E3%81%BE%E3%81%97%E3%81%A6%E3%81%8A%E3%82%81%E3%81%A7%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99"
+    ],
+    "equivalents": {
+      "de": [
+        "Frohes neues Jahr"
+      ],
+      "en": [
+        "Happy New Year"
+      ]
+    }
+  },
+  {
+    "term": "エルツ山地",
+    "reading": "エルツさんち",
+    "rules": "",
+    "tags": "n-pr",
+    "de": "Erzgebirge, ein Mittelgebirge an der deutsch-tschechischen Grenze.",
+    "en": "Ore Mountains, a mountain range along the German–Czech border.",
+    "register_de": "Geografischer Eigenname.",
+    "register_en": "Geographical proper name.",
+    "example": {
+      "ja": "エルツ山地はドイツとチェコにまたがる。",
+      "de": "Das Erzgebirge erstreckt sich über Deutschland und Tschechien.",
+      "en": "The Ore Mountains span Germany and Czechia."
+    },
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AB%E3%83%84%E5%B1%B1%E5%9C%B0",
+      "https://www.britannica.com/place/Ore-Mountains"
+    ],
+    "equivalents": {
+      "de": [
+        "Erzgebirge"
+      ],
+      "en": [
+        "Ore Mountains"
+      ]
+    }
+  },
+  {
+    "term": "猿も木から落ちる",
+    "reading": "さるもきからおちる",
+    "rules": "",
+    "tags": "proverb",
+    "de": "Auch erfahrenen Menschen unterlaufen Fehler. Wörtlich: Auch Affen fallen von Bäumen.",
+    "en": "Even experts make mistakes. Literally, even monkeys fall from trees.",
+    "register_de": "Sprichwort, im übertragenen Sinn.",
+    "register_en": "Proverb used figuratively.",
+    "example": {
+      "ja": "失敗は誰にでもある。猿も木から落ちるよ。",
+      "de": "Fehler passieren jedem. Auch Meister machen Fehler.",
+      "en": "Everyone slips up. Even experts make mistakes."
+    },
+    "sources": [
+      "https://en.wiktionary.org/wiki/%E7%8C%BF%E3%82%82%E6%9C%A8%E3%81%8B%E3%82%89%E8%90%BD%E3%81%A1%E3%82%8B"
+    ],
+    "equivalents": {
+      "de": [
+        "Auch Meister machen Fehler"
+      ],
+      "en": [
+        "Even experts make mistakes"
+      ]
+    }
+  },
+  {
+    "term": "急がば回れ",
+    "reading": "いそがばまわれ",
+    "rules": "",
+    "tags": "proverb",
+    "de": "Wenn es eilt, ist der sichere Weg oft schneller als die riskante Abkürzung.",
+    "en": "When in a hurry, taking the safer route can be quicker than risking a shortcut.",
+    "register_de": "Sprichwort, im übertragenen Sinn.",
+    "register_en": "Proverb used figuratively.",
+    "example": {
+      "ja": "近道は危ない。急がば回れだ。",
+      "de": "Die Abkürzung ist gefährlich. Eile mit Weile.",
+      "en": "The shortcut is dangerous. More haste, less speed."
+    },
+    "sources": [
+      "https://en.wiktionary.org/wiki/%E6%80%A5%E3%81%8C%E3%81%B0%E5%9B%9E%E3%82%8C"
+    ],
+    "equivalents": {
+      "de": [
+        "Eile mit Weile"
+      ],
+      "en": [
+        "More haste, less speed"
+      ]
+    }
+  },
+  {
+    "term": "ボーデン湖",
+    "reading": "ボーデンこ",
+    "rules": "",
+    "tags": "n-pr",
+    "de": "Bodensee. See zwischen Deutschland, Österreich und der Schweiz.",
+    "en": "Lake Constance, on the borders of Germany, Austria and Switzerland.",
+    "register_de": "Geografischer Eigenname.",
+    "register_en": "Geographic proper name.",
+    "example": {
+      "ja": "ボーデン湖の近くに泊まります。",
+      "de": "Wir übernachten in der Nähe des Bodensees.",
+      "en": "We are staying near Lake Constance."
+    },
+    "sources": [
+      "https://www.bodensee.eu/en",
+      "https://ja.wikipedia.org/wiki/ボーデン湖"
+    ],
+    "equivalents": {
+      "de": [
+        "Bodensee"
+      ],
+      "en": [
+        "Lake Constance"
+      ]
+    },
+    "kind": "name"
+  },
+  {
+    "term": "シュヴァルツヴァルト",
+    "reading": "シュヴァルツヴァルト",
+    "rules": "",
+    "tags": "n-pr",
+    "de": "Schwarzwald, Mittelgebirge im Südwesten Deutschlands.",
+    "en": "Black Forest, a mountain region in southwestern Germany.",
+    "register_de": "Geografischer Eigenname.",
+    "register_en": "Geographic proper name.",
+    "example": {
+      "ja": "シュヴァルツヴァルトを旅行します。",
+      "de": "Wir reisen durch den Schwarzwald.",
+      "en": "We are travelling through the Black Forest."
+    },
+    "sources": [
+      "https://www.schwarzwald-tourismus.info/",
+      "https://ja.wikipedia.org/wiki/シュヴァルツヴァルト"
+    ],
+    "equivalents": {
+      "de": [
+        "Schwarzwald"
+      ],
+      "en": [
+        "Black Forest"
+      ]
+    },
+    "kind": "name"
+  },
+  {
+    "term": "ロマンティック街道",
+    "reading": "ロマンティックかいどう",
+    "rules": "",
+    "tags": "n-pr",
+    "de": "Romantische Straße, eine Ferienroute in Süddeutschland.",
+    "en": "Romantic Road, a tourist route in southern Germany.",
+    "register_de": "Geografischer Eigenname.",
+    "register_en": "Geographic proper name.",
+    "example": {
+      "ja": "ロマンティック街道を車で巡ります。",
+      "de": "Wir erkunden die Romantische Straße mit dem Auto.",
+      "en": "We are touring the Romantic Road by car."
+    },
+    "sources": [
+      "https://romantischestrasse.de/en/",
+      "https://ja.wikipedia.org/wiki/ロマンティック街道"
+    ],
+    "equivalents": {
+      "de": [
+        "Romantische Straße"
+      ],
+      "en": [
+        "Romantic Road"
+      ]
+    },
+    "kind": "name",
+    "variants": [
+      {
+        "text": "ロマンチック街道",
+        "reading": "ロマンチックかいどう"
+      }
+    ]
+  },
+  {
+    "term": "すみません",
+    "reading": "すみません",
+    "rules": "",
+    "tags": "exp",
+    "de": "Höfliche Entschuldigung, etwa vor einer Bitte um Wiederholung.",
+    "en": "A polite apology, often before asking someone to repeat something.",
+    "register_de": "Alltagsgebrauch. Kontext und Höflichkeit beachten.",
+    "register_en": "Everyday use. The setting and degree of politeness matter.",
+    "example": {
+      "ja": "すみません、今の説明はよくわかりませんでした。",
+      "de": "Entschuldigung, das habe ich nicht verstanden.",
+      "en": "Sorry, I didn’t understand that."
+    },
+    "sources": [
+      "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L02.pdf"
+    ],
+    "equivalents": {
+      "de": [
+        "Entschuldigung, das habe ich nicht verstanden"
+      ],
+      "en": [
+        "Sorry, I didn’t understand that"
+      ]
+    }
+  },
+  {
+    "term": "道に迷う",
+    "reading": "みちにまよう",
+    "rules": "",
+    "tags": "exp",
+    "de": "Sich verlaufen oder den Weg nicht finden.",
+    "en": "To get lost or lose one’s way.",
+    "register_de": "Alltagsgebrauch. Kontext und Höflichkeit beachten.",
+    "register_en": "Everyday use. The setting and degree of politeness matter.",
+    "example": {
+      "ja": "道に迷って、少し遅れます。",
+      "de": "Ich habe mich verlaufen und komme etwas später.",
+      "en": "I got lost and I’ll be a little late."
+    },
+    "sources": [
+      "https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Y_L07.pdf"
+    ],
+    "equivalents": {
+      "de": [
+        "sich verlaufen",
+        "Ich habe mich verlaufen und komme etwas später"
+      ],
+      "en": [
+        "get lost",
+        "I got lost and I’ll be a little late"
+      ]
+    }
+  },
+  {
+    "term": "行き方",
+    "reading": "いきかた",
+    "rules": "",
+    "tags": "n",
+    "de": "Weg zu einem Ziel. Bei einer Frage oft mit 教えてください.",
+    "en": "How to get somewhere. In requests, often followed by 教えてください.",
+    "register_de": "Alltagsgebrauch. Kontext und Höflichkeit beachten.",
+    "register_en": "Everyday use. The setting and degree of politeness matter.",
+    "example": {
+      "ja": "郵便局への行き方を教えていただけますか。",
+      "de": "Könnten Sie mir den Weg zur Post erklären?",
+      "en": "Could you tell me how to get to the post office?"
+    },
+    "sources": [
+      "https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Y_L06.pdf"
+    ],
+    "equivalents": {
+      "de": [
+        "Wegbeschreibung",
+        "Könnten Sie mir den Weg zur Post erklären"
+      ],
+      "en": [
+        "directions",
+        "Could you tell me how to get to the post office"
+      ]
+    }
+  },
+  {
+    "term": "アレルギー",
+    "reading": "アレルギー",
+    "rules": "",
+    "tags": "n",
+    "de": "Allergie. Mit があります kann man angeben, dass man allergisch ist.",
+    "en": "Allergy. Use があります to say that you have one.",
+    "register_de": "Alltagsgebrauch. Kontext und Höflichkeit beachten.",
+    "register_en": "Everyday use. The setting and degree of politeness matter.",
+    "example": {
+      "ja": "アレルギーがあります。原材料を確認してもいいですか。",
+      "de": "Ich habe eine Allergie. Darf ich die Zutaten prüfen?",
+      "en": "I have an allergy. May I check the ingredients?"
+    },
+    "sources": [
+      "https://www.irodori.jpf.go.jp/assets/data/elementary02/pdf/Z_L03.pdf"
+    ],
+    "equivalents": {
+      "de": [
+        "Ich habe eine Allergie"
+      ],
+      "en": [
+        "I have an allergy"
+      ]
+    }
+  },
+  {
+    "term": "醤油",
+    "reading": "しょうゆ",
+    "rules": "",
+    "tags": "n",
+    "de": "Sojasoße. Mit 抜きでお願いします bittet man darum, sie wegzulassen.",
+    "en": "Soy sauce. Use 抜きでお願いします to ask for it to be left out.",
+    "register_de": "Alltagsgebrauch. Kontext und Höflichkeit beachten.",
+    "register_en": "Everyday use. The setting and degree of politeness matter.",
+    "example": {
+      "ja": "この料理は醤油抜きでお願いします。",
+      "de": "Dieses Gericht bitte ohne Sojasoße.",
+      "en": "Please make this dish without soy sauce."
+    },
+    "sources": [
+      "https://www.irodori.jpf.go.jp/assets/data/elementary02/pdf/Z_L04.pdf"
+    ],
+    "equivalents": {
+      "de": [
+        "Bitte ohne Sojasoße",
+        "Bitte ohne Sojasauce"
+      ],
+      "en": [
+        "No soy sauce, please"
+      ]
+    }
+  },
+  {
+    "term": "読む",
+    "reading": "よむ",
+    "rules": "",
+    "tags": "exp",
+    "de": "Lesen. In einer Frage nach einem Schriftzeichen geht es oft um dessen Lesung.",
+    "en": "To read. A question about reading a written character often asks for its pronunciation.",
+    "register_de": "Alltagsgebrauch. Kontext und Höflichkeit beachten.",
+    "register_en": "Everyday use. The setting and degree of politeness matter.",
+    "example": {
+      "ja": "この字をどう読むか教えてもらえませんか。",
+      "de": "Können Sie mir sagen, wie man dieses Zeichen liest?",
+      "en": "Could you tell me how to read this character?"
+    },
+    "sources": [
+      "https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Y_L09.pdf"
+    ],
+    "equivalents": {
+      "de": [
+        "Wie liest man dieses Zeichen",
+        "Können Sie mir sagen, wie man das liest"
+      ],
+      "en": [
+        "How do you read this character"
+      ]
+    }
+  },
+  {
+    "term": "予約",
+    "reading": "よやく",
+    "rules": "",
+    "tags": "n",
+    "de": "Reservierung oder Buchung. 予約する bedeutet reservieren.",
+    "en": "A reservation or booking. 予約する means to make a reservation.",
+    "register_de": "Alltagsgebrauch. Kontext und Höflichkeit beachten.",
+    "register_en": "Everyday use. The setting and degree of politeness matter.",
+    "example": {
+      "ja": "週末なので、早めに予約したほうがいいです。",
+      "de": "Da Wochenende ist, sollten Sie lieber früh reservieren.",
+      "en": "Since it’s the weekend, you should book early."
+    },
+    "sources": [
+      "https://www.irodori.jpf.go.jp/assets/data/elementary02/pdf/Z_L05.pdf"
+    ],
+    "equivalents": {
+      "de": [
+        "Sie sollten lieber früh reservieren",
+        "früh reservieren"
+      ],
+      "en": [
+        "You should book early"
+      ]
+    }
+  },
+  {
+    "term": "休み",
+    "reading": "やすみ",
+    "rules": "",
+    "tags": "n",
+    "de": "Freie Zeit oder ein freier Tag. 休みを取る bedeutet, sich freizunehmen.",
+    "en": "Time off or a day off. 休みを取る means to take time off.",
+    "register_de": "Alltagsgebrauch. Kontext und Höflichkeit beachten.",
+    "register_en": "Everyday use. The setting and degree of politeness matter.",
+    "example": {
+      "ja": "来週、休みを取ってもいいですか。",
+      "de": "Darf ich mir nächste Woche freinehmen?",
+      "en": "May I take time off next week?"
+    },
+    "sources": [
+      "https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Y_L14.pdf"
+    ],
+    "equivalents": {
+      "de": [
+        "Darf ich mir freinehmen"
+      ],
+      "en": [
+        "May I take time off"
+      ]
+    }
+  },
+  {
+    "term": "よろしくお願いします",
+    "reading": "よろしくおねがいします",
+    "rules": "",
+    "tags": "exp",
+    "de": "Gruß nach einer Vorstellung oder höfliche Bitte um gute Zusammenarbeit. Die passende Übersetzung hängt vom Anlass ab.",
+    "en": "A conventional expression following an introduction or asking for cooperation. The wording depends on context.",
+    "register_de": "Alltagsgebrauch. Kontext und Höflichkeit beachten.",
+    "register_en": "Everyday use. The setting and degree of politeness matter.",
+    "example": {
+      "ja": "今日からこちらで働きます。よろしくお願いします。",
+      "de": "Ich arbeite ab heute hier. Ich freue mich auf die Zusammenarbeit.",
+      "en": "I’m starting work here today. I look forward to working with you."
+    },
+    "sources": [
+      "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L03.pdf"
+    ],
+    "equivalents": {
+      "de": [
+        "Ich freue mich auf die Zusammenarbeit",
+        "Freut mich, Sie kennenzulernen"
+      ],
+      "en": [
+        "I look forward to working with you"
+      ]
+    }
   }
 ]

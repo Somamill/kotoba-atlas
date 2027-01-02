@@ -74,8 +74,11 @@ def build(output):
             if package['role'] == 'source-records':
                 continue
             target = 'atlas-core.sqlite' if package['role'] == 'core' else 'atlas-'+package['language']+'.sqlite'
-            (output/target).write_bytes(gzip.decompress((root/'release'/package['file']).read_bytes()))
+            data = (root/'release'/package['file']).read_bytes()
+            (output/target).write_bytes(gzip.decompress(data))
+            (output/(target+'.gz')).write_bytes(data)
         (output/'atlas-manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n')
+        (output/'whole-expressions.json').write_bytes(Path('tests/fixtures/whole-expressions.json').read_bytes())
         write_sql_fixtures(output)
 
 

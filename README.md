@@ -36,9 +36,9 @@ Kotoba Atlas combines Japanese vocabulary, phrases, names, and kanji with pitch 
 | Edition | English | German with English fallback |
 | --- | --- | --- |
 | [**Stable · 1.0.3**](https://github.com/Somamill/kotoba-atlas/releases/tag/atlas-v1.0.3) | [Download ZIP](https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.0.3/Kotoba_Atlas_English_v1_0_3.zip) | [Download ZIP](https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.0.3/Kotoba_Atlas_German_v1_0_3.zip) |
-| [**Preview · 1.1.0 beta 2**](https://github.com/Somamill/kotoba-atlas/releases/tag/atlas-v1.1.0-beta.2) | [Download ZIP](https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_English_v1_1_0_beta_2.zip) | [Download ZIP](https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_German_v1_1_0_beta_2.zip) |
+| [**Preview · 1.1.0 beta 3**](https://github.com/Somamill/kotoba-atlas/releases/tag/atlas-v1.1.0-beta.3) | [Download ZIP](https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.3/Kotoba_Atlas_English_v1_1_0_beta_3.zip) | [Download ZIP](https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.3/Kotoba_Atlas_German_v1_1_0_beta_3.zip) |
 
-The preview corrects formatting and cross-reference text found in older downloads, including ノリのいい. Use the stable edition if your workflow depends on it. [Stable checksums](https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.0.3/SHA256SUMS) | [Preview notes and verification](docs/releases/atlas-v1.1.0-beta.2.md)
+The preview adds German travel and conversation lookups, including Erzgebirge → エルツ山地 and Guten Rutsch! → 良いお年を. Use the stable edition if your workflow depends on it. [Stable checksums](https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.0.3/SHA256SUMS) | [Preview notes and verification](docs/releases/atlas-v1.1.0-beta.3.md)
 
 ### Native language packs
 
@@ -47,7 +47,7 @@ Use a compatible schema-2 reader. Install only the languages you want. Chinese,
 Arabic, and Portuguese supply translation equivalents, with English fallback
 where applicable.
 
-[Pick a language and check its size](docs/language-packs.md) · [Native preview release](https://github.com/Somamill/kotoba-atlas/releases/tag/atlas-v1.1.0-beta.2)
+[Pick a language and check its size](docs/language-packs.md) · [Native preview release](https://github.com/Somamill/kotoba-atlas/releases/tag/atlas-v1.1.0-beta.3)
 
 ## Install
 
@@ -75,7 +75,7 @@ Examples from the German 1.0.3 dictionary, presented as a readable preview.
 
 ## Integrate or build
 
-The native preview provides one shared lexical core, an English fallback pack, and optional language packs. Use a schema-2 reader that supports the manifest’s declared capabilities. The ten definition families have different coverage, and some supply translation equivalents only. [Consumer manifest](https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/consumer-manifest.json) | [Consumer contract](docs/consumer-contract.md) | [Coverage by language](docs/releases/atlas-v1.1.0-beta.2.md#japanese-source-primary-coverage)
+The native preview provides one shared lexical core, an English fallback pack, and optional language packs. Use a schema-2 reader that supports the manifest’s declared capabilities. The ten definition families have different coverage, and some supply translation equivalents only. [Consumer manifest](https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.3/consumer-manifest.json) | [Consumer contract](docs/consumer-contract.md) | [Coverage by language](docs/releases/atlas-v1.1.0-beta.3.md#japanese-source-primary-coverage)
 
 To build the browser ZIPs locally, use Python 3.11+ and 7-Zip 26.06:
 

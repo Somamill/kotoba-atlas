@@ -8520,6 +8520,4704 @@
           ]
         }
       ]
+    },
+    {
+      "id": "1177410",
+      "kanji": [
+        {
+          "common": false,
+          "text": "猿も木から落ちる",
+          "tags": []
+        }
+      ],
+      "kana": [
+        {
+          "common": false,
+          "text": "さるもきからおちる",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "exp",
+            "v1"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [
+            "proverb"
+          ],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "even monkeys fall from trees"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "anyone can make a mistake"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "pride comes before a fall"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "even Homer sometimes nods"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "v1"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± het beste paard struikelt weleens"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± de beste breister laat weleens een steek vallen"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± aan een goed visser ontglipt ook weleens een aal"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "v1"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "incluso los monos caen de los árboles"
+            },
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "cualquiera puede cometer un error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1228590",
+      "kanji": [
+        {
+          "common": false,
+          "text": "急がば回れ",
+          "tags": []
+        },
+        {
+          "common": false,
+          "text": "急がば廻れ",
+          "tags": []
+        }
+      ],
+      "kana": [
+        {
+          "common": false,
+          "text": "いそがばまわれ",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [
+            "proverb"
+          ],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "more haste, less speed"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "slow and steady wins the race"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± haast u langzaam"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± hoe meer haast"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "hoe minder spoed"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± haastige spoed is zelden goed"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± haast en spoed is zelden goed"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± hardlopers zijn doodlopers"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "\"тише едешь - дальше будешь\""
+            },
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "\"если спешишь, поезжай в объезд\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1532270",
+      "kanji": [
+        {
+          "common": false,
+          "text": "明けましておめでとうございます",
+          "tags": []
+        },
+        {
+          "common": false,
+          "text": "明けましておめでとう御座います",
+          "tags": [
+            "rK"
+          ]
+        },
+        {
+          "common": false,
+          "text": "明けまして御目出度う御座います",
+          "tags": [
+            "rK"
+          ]
+        },
+        {
+          "common": false,
+          "text": "明けましてお目出度うございます",
+          "tags": [
+            "sK"
+          ]
+        }
+      ],
+      "kana": [
+        {
+          "common": true,
+          "text": "あけましておめでとうございます",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [
+            "pol",
+            "uk"
+          ],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "Happy New Year"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "gelukkig nieuwjaar!"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "goede"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "prettige jaarwisseling!"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "moge dit jaar u veel geluk brengen!"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "veel heil en zegen in het nieuwe jaar!"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "de beste wensen voor het nieuwe jaar!"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "een goed jaar!"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "sjana tova!"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Gutes neues Jahr!"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "Feliz Año Nuevo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2126050",
+      "kanji": [
+        {
+          "common": false,
+          "text": "良いお年を",
+          "tags": []
+        },
+        {
+          "common": false,
+          "text": "よいお年を",
+          "tags": []
+        }
+      ],
+      "kana": [
+        {
+          "common": false,
+          "text": "よいおとしを",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [
+            [
+              "良いお年をお迎えください"
+            ]
+          ],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [
+            "abbr"
+          ],
+          "info": [
+            "said before the New Year"
+          ],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "have a happy New Year"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1019740",
+      "kanji": [],
+      "kana": [
+        {
+          "common": true,
+          "text": "アレルギー",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "n",
+            "n-suf"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [
+            {
+              "lang": "ger",
+              "full": true,
+              "wasei": false,
+              "text": "Allergie"
+            }
+          ],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "allergy"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "n-suf"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "aversion (to)"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "strong distaste (for)"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "n-suf"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "allergie"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "n-suf"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "{fig.} antipathie"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "{fig.} afkeer"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "n-suf"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "fre",
+              "gender": null,
+              "type": null,
+              "text": "allergie"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "n-suf"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Allergie"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "n-suf"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "allergia"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "n-suf"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "((англ.) allergy) (мед.) аллергия"
+            },
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "{～の} аллергический"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "n-suf"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "slv",
+              "gender": null,
+              "type": null,
+              "text": "alergija"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "n-suf"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "alergia (ger: Allergie)"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "n-suf"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "swe",
+              "gender": null,
+              "type": null,
+              "text": "allergi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1227500",
+      "kanji": [
+        {
+          "common": true,
+          "text": "休み",
+          "tags": []
+        }
+      ],
+      "kana": [
+        {
+          "common": true,
+          "text": "やすみ",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "rest"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "recess"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "respite"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "vacation"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "holiday"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "absence"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "suspension"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "dormancy (of a silkworm prior to moulting)"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "rust"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "pauze"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "onderbreking"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "verpozing"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "verzetje"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "stop {bv. een stop maken}"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "halt {houden}"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "rustpauze"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "rustpoos"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "rustperiode"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "schaft"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "schoft"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "{i.h.b.} schofttijd"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "{m.b.t. akker} rustbraak"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "break"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "respijt"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "vakantie"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "schoolvakantie"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "reces"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "vrijaf"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "vrij"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "vakantiedag"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "vrije dag"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "dag vrij"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "rustdag"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "vrije tijd"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "rusttijd"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "verlof"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "verloftijd"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "afwezigheid"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "absentie"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "nachtrust"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "bedrust"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "slaap"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "slaap van zijderupsen"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "voorafgaande aan hun vervelling"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "eufemisme voor \"ziekte\""
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "gebezigd door Ise-priesteressen"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "fre",
+              "gender": null,
+              "type": null,
+              "text": "congé"
+            },
+            {
+              "lang": "fre",
+              "gender": null,
+              "type": null,
+              "text": "repos"
+            },
+            {
+              "lang": "fre",
+              "gender": null,
+              "type": null,
+              "text": "vacances"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Pause"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Ruhe"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Urlaub"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Ferien"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Arbeitsfrei"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Schulfrei"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Abwesenheit"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Fehlen"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Aussetzen"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Unterbrechen"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Ausruhen"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Zu-Bett-Sein"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "pihenés"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "alkóv"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "bemélyedés"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "fülke"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "kitérő"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "szünidő"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "vájat"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "visszahúzódás"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "haladék"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "határidő meghosszabbítás"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "időhaladék"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "szünet nyugalom"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "elhalasztás"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "félbeszakítás"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "felfüggesztés"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "megszakítás"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "отдых; перерыв (в работе, занятиях); каникулы"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "slv",
+              "gender": null,
+              "type": null,
+              "text": "počitnice"
+            },
+            {
+              "lang": "slv",
+              "gender": null,
+              "type": null,
+              "text": "odmor"
+            },
+            {
+              "lang": "slv",
+              "gender": null,
+              "type": null,
+              "text": "počitek"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "descanso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1295060",
+      "kanji": [
+        {
+          "common": true,
+          "text": "済みません",
+          "tags": []
+        }
+      ],
+      "kana": [
+        {
+          "common": true,
+          "text": "すみません",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        },
+        {
+          "common": false,
+          "text": "スミマセン",
+          "tags": [
+            "sk"
+          ],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "exp",
+            "int"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [
+            "uk",
+            "pol"
+          ],
+          "info": [
+            "used to apologize or get someone's attention"
+          ],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "excuse me"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "pardon me"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "I'm sorry"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "I beg your pardon"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "int"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [
+            "uk",
+            "pol"
+          ],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "thank you"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "you shouldn't have"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "it's too much"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "int"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "pardon"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "sorry"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "het spijt me"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "neem (het) me niet kwalijk"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "vergeef mij"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "excuseer"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "{veroud.} verschoning"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "{in een winkel} hallo"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "int"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "bedankt"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "dank u"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "erg vriendelijk"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "attent"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "wat aardig"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "int"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "alstublieft"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "alsjeblieft"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "graag"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "int"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "fre",
+              "gender": null,
+              "type": null,
+              "text": "désolé"
+            },
+            {
+              "lang": "fre",
+              "gender": null,
+              "type": null,
+              "text": "excusez-moi"
+            },
+            {
+              "lang": "fre",
+              "gender": null,
+              "type": null,
+              "text": "pardon"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "int"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Entschuldigung!"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Verzeihung!"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Entschuldigen Sie bitte!"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "int"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Es tut mir leid!"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "int"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Danke!"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Vielen Dank!"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "int"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "hitvány"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "sajnálom, vmi közbejött"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "int"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "извините"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "int"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "perdón"
+            },
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "disculpe"
+            },
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "gracias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1456360",
+      "kanji": [
+        {
+          "common": true,
+          "text": "読む",
+          "tags": []
+        },
+        {
+          "common": false,
+          "text": "讀む",
+          "tags": [
+            "sK"
+          ]
+        },
+        {
+          "common": false,
+          "text": "訓む",
+          "tags": [
+            "sK"
+          ]
+        }
+      ],
+      "kana": [
+        {
+          "common": true,
+          "text": "よむ",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to read"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to recite (e.g. a sutra)"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to chant"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to predict"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to guess"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to forecast"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to read (someone's thoughts)"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to see (e.g. into someone's heart)"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to divine"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to pronounce"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to read (e.g. a kanji)"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to decipher"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to read (a meter, graph, music, etc.)"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to tell (the time)"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [
+            [
+              "サバを読む"
+            ]
+          ],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [
+            "now mostly used in idioms"
+          ],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to count"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to estimate"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [
+            "also written as 訓む"
+          ],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to read (a kanji) with its native Japanese reading"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "voorlezen"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "oplezen"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "opzeggen"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "uitspreken"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "verzen maken"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "dichten"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "{een gedicht} samenstellen"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "componeren"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "lezen"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "(één voor één) tellen"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "de Japanse uitspraak van een karakter geven"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "inschatten"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "duiden"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "doorgronden"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "peilen"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "doorzien"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "doorhebben"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "fre",
+              "gender": null,
+              "type": null,
+              "text": "lire"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "aussprechen"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "lesen (die Aussprache eines Zeichens)"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "lesen"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "genau durchlesen"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "untersuchen"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "rezitieren"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "entziffern"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "voraussehen"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "schätzen"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "zählen"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "elolvas"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "leolvas"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "olvas"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "vhogyan hat"
+            },
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "vmilyen benyomást kelt"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "1) читать"
+            },
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "2) ((тж.) 誦む) читать [вслух] (нараспев  сутры, стихи и т. п.)"
+            },
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "3) ((тж.) 詠む) слагать (стихи)"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "slv",
+              "gender": null,
+              "type": null,
+              "text": "brati (tiho, naglas)"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "leer"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "v5m",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "swe",
+              "gender": null,
+              "type": null,
+              "text": "läsa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1543750",
+      "kanji": [
+        {
+          "common": true,
+          "text": "予約",
+          "tags": []
+        }
+      ],
+      "kana": [
+        {
+          "common": true,
+          "text": "よやく",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "reservation"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "appointment"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "booking"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "advance order"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "contract"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "subscription"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "pledge"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "programming (e.g. a device)"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "setting (e.g. a timer)"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "reserveren"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "bespreken"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "boeken"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "(vooraf) bestellen"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "zich abonneren"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "intekenen"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "subscriberen"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "een afspraak maken"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "vooraf programmeren"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "reservering"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "bespreking"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "boeking"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "bestelling vooraf"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "abonnement"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "intekening"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "subscriptie"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "afspraak"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "{m.b.t. opname-instelling van een videorecorder enz.} programmering vooraf"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "fre",
+              "gender": null,
+              "type": null,
+              "text": "contrat"
+            },
+            {
+              "lang": "fre",
+              "gender": null,
+              "type": null,
+              "text": "engagement"
+            },
+            {
+              "lang": "fre",
+              "gender": null,
+              "type": null,
+              "text": "inscription"
+            },
+            {
+              "lang": "fre",
+              "gender": null,
+              "type": null,
+              "text": "réservation"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "vorbestellen"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "vorher bestellen"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "reservieren"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "abonnieren"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "subskribieren"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "anmelden"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Vorbestellung"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Reservierung"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Subskription"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Abonnement"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Anmeldung"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "hun",
+              "gender": null,
+              "type": null,
+              "text": "eljegyzés"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "предварительный заказ; подписка; предварительное соглашение"
+            },
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "{～する} делать предварительный заказ, заказывать заранее; подписываться; заключать предварительное соглашение"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "slv",
+              "gender": null,
+              "type": null,
+              "text": "rezervacija"
+            },
+            {
+              "lang": "slv",
+              "gender": null,
+              "type": null,
+              "text": "pogodba"
+            },
+            {
+              "lang": "slv",
+              "gender": null,
+              "type": null,
+              "text": "naročilo"
+            },
+            {
+              "lang": "slv",
+              "gender": null,
+              "type": null,
+              "text": "abonma"
+            },
+            {
+              "lang": "slv",
+              "gender": null,
+              "type": null,
+              "text": "sezonska karta"
+            },
+            {
+              "lang": "slv",
+              "gender": null,
+              "type": null,
+              "text": "rezervirati"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "reservar"
+            },
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "hacer una reserva"
+            },
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "reserva"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "swe",
+              "gender": null,
+              "type": null,
+              "text": "reservera"
+            },
+            {
+              "lang": "swe",
+              "gender": null,
+              "type": null,
+              "text": "bokning"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1578830",
+      "kanji": [
+        {
+          "common": false,
+          "text": "行き方",
+          "tags": []
+        },
+        {
+          "common": false,
+          "text": "行方",
+          "tags": [
+            "io"
+          ]
+        }
+      ],
+      "kana": [
+        {
+          "common": false,
+          "text": "いきかた",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        },
+        {
+          "common": false,
+          "text": "ゆきかた",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "way (of going)"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "route"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "way (of doing)"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "method"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Weg, um an einen Ort zu kommen"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Verkehrsmittel, um einen Ort zu kommen"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Methode"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Vorgehensweise"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Ansatz"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Methode"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "(см.) ゆきかた"
+            },
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "1) образ действий"
+            },
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "2) путь, маршрут"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1595020",
+      "kanji": [
+        {
+          "common": true,
+          "text": "醤油",
+          "tags": []
+        },
+        {
+          "common": false,
+          "text": "醬油",
+          "tags": [
+            "rK"
+          ]
+        },
+        {
+          "common": false,
+          "text": "正油",
+          "tags": [
+            "ateji",
+            "rK"
+          ]
+        },
+        {
+          "common": false,
+          "text": "しょう油",
+          "tags": [
+            "sK"
+          ]
+        }
+      ],
+      "kana": [
+        {
+          "common": true,
+          "text": "しょうゆ",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        },
+        {
+          "common": false,
+          "text": "しょうゆう",
+          "tags": [
+            "sk"
+          ],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "soy sauce"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "soya sauce"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "shoyu"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "shoyu"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "Japanse soja"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "sojasaus"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "Japanse ketjap"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "fre",
+              "gender": null,
+              "type": null,
+              "text": "sauce soja"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Sojasoße"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Sojasauce"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "соевый соус"
+            },
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "соя (соус, приправа)"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "slv",
+              "gender": null,
+              "type": null,
+              "text": "sojina omaka"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "shoyu (un tipo de salsa de soja Japonesa)"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "n"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "swe",
+              "gender": null,
+              "type": null,
+              "text": "soja"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2132030",
+      "kanji": [
+        {
+          "common": false,
+          "text": "道に迷う",
+          "tags": []
+        },
+        {
+          "common": false,
+          "text": "道にまよう",
+          "tags": []
+        }
+      ],
+      "kana": [
+        {
+          "common": false,
+          "text": "みちにまよう",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "exp",
+            "v5u"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to lose one's way"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "to get lost"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "v5u"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "sich verlaufen"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "sich verirren"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "in die Irre gehen"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "den rechten Weg verlieren"
+            },
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "den falschen Weg einschlagen"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "v5u"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "perderse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2133750",
+      "kanji": [
+        {
+          "common": true,
+          "text": "よろしくお願いします",
+          "tags": []
+        },
+        {
+          "common": false,
+          "text": "宜しくお願いします",
+          "tags": []
+        }
+      ],
+      "kana": [
+        {
+          "common": true,
+          "text": "よろしくおねがいします",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [
+            "pol"
+          ],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "please remember me"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "please help me"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "please treat me well"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "I look forward to working with you"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [
+            "pol"
+          ],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "please do"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "please take care of"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

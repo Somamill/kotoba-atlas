@@ -58,6 +58,101 @@
           ]
         }
       ]
+    },
+    {
+      "id": "5018158",
+      "kanji": [
+        {
+          "text": "エルツ山地",
+          "tags": []
+        }
+      ],
+      "kana": [
+        {
+          "text": "エルツさんち",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "translation": [
+        {
+          "type": [
+            "place"
+          ],
+          "related": [],
+          "translation": [
+            {
+              "lang": "eng",
+              "text": "Erzgebirge (mountain region)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5040045",
+      "kanji": [],
+      "kana": [
+        {
+          "text": "シュヴァルツヴァルト",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "translation": [
+        {
+          "type": [
+            "person"
+          ],
+          "related": [],
+          "translation": [
+            {
+              "lang": "eng",
+              "text": "Black Forest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5077569",
+      "kanji": [
+        {
+          "text": "ボーデン湖",
+          "tags": []
+        }
+      ],
+      "kana": [
+        {
+          "text": "ボーデンこ",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "translation": [
+        {
+          "type": [
+            "place"
+          ],
+          "related": [],
+          "translation": [
+            {
+              "lang": "eng",
+              "text": "Boden See"
+            },
+            {
+              "lang": "eng",
+              "text": "Bodensee (lake)"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

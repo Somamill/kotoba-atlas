@@ -19,6 +19,26 @@ from browser_contract import export as export_browser
 
 
 class ContractTests(unittest.TestCase):
+    def test_offline_reverse_phrases_and_geographic_names(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            build_fixtures(root)
+            index = AtlasIndex(root/'atlas-core.sqlite', {lang: root/f'atlas-{lang}.sqlite' for lang in ('de', 'en')})
+            try:
+                for query, term, identity in json.loads((Path(__file__).parent/'fixtures/whole-expressions.json').read_text()):
+                    with self.subTest(query=query):
+                        first = index.search(query, 'de')[0]
+                        if identity:
+                            self.assertEqual(first['entryId'], identity)
+                        else:
+                            self.assertEqual(first['matchedForm']['text'], term)
+                greetings = index.search('Happy New Year!', 'en')
+                self.assertTrue({'jmdict:ja:2126050', 'jmdict:ja:1532270'} <=
+                                {entry['entryId'] for entry in greetings})
+                self.assertFalse(index.search('zufällige Wortkette Erzgebirge', 'de'))
+            finally:
+                index.close()
+
     def test_real_issue_5_survives_final_package_and_reverse_lookup(self):
         fixture = json.loads((Path(__file__).parent/'fixtures/jmdict-2238120.json').read_text())
         with tempfile.TemporaryDirectory() as directory:

@@ -74,3 +74,8 @@ See [COMPETITOR_FIELD_NOTES.md](COMPETITOR_FIELD_NOTES.md) for competitor tutori
 ## Android and adaptive-platform execution
 
 Read [ANDROID_PRODUCT_ROADMAP.md](ANDROID_PRODUCT_ROADMAP.md) for the verified current target/build inventory, Android-native task IDs/dependencies, explicit phone/tablet/BOOX/Chromebook evidence gates, and local test/AAB requirements. Do not imply native parity or distribution from host or portable tests. No source, signing, store, billing or live ad changes in this roadmap.
+
+
+## Local implementation receipt — 2027-01-02
+
+- [#36: Reject empty release gate and invalidate stale passing receipts](https://github.com/Somamill/kotoba-atlas/pull/36) — draft commit `913cc36133c8baa9bcc25d8793c7a246cbf0b2a9`, base `bbb6af5e1cf8d515466e808dee378c1add83a4a7`. Base reproduced 3/3 failing: missing or wrong dependency leaves previous pass, empty suite gets passed=true. Fixed focused 3/3 including zero-tests rejection, mocked dependency/tokenizer/reusable nested suite and real filesystem atomic replace failure cleanup. Full producer suite unavailable (fastjsonschema, ijson, Sudachi dependencies absent); no data/release publication. Source: `scripts/release_gate.py`, tests: `tests/test_release_gate_receipt.py`. Next pending task: ATLAS-01 source provenance/correction baseline and ATLAS-05 actual full package recheck with installed pinned dependencies. Existing lexical/ranking candidates remain separate. This is partial readiness evidence, not a completed roadmap ID, merged source or release.

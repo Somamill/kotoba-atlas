@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "dictionaryRevision": "1.1.0-beta.2",
+  "dictionaryRevision": "1.1.0-beta.3",
   "channel": "beta",
   "queryLanguages": [
     "en",
@@ -27,7 +27,7 @@
   },
   "entryCountsBySourceLanguage": {
     "en": 156584,
-    "ja": 1056822
+    "ja": 1056823
   },
   "packages": [
     {
@@ -36,13 +36,13 @@
       "language": null,
       "format": "atlas-sqlite-v2+gzip",
       "schemaVersion": 2,
-      "dictionaryRevision": "1.1.0-beta.2",
-      "file": "Kotoba_Atlas_1_1_0_beta_2_Core.sqlite.gz",
-      "sha256": "ee08bcd59e773783e562e9162e7ff21446337f8bb44f9f91cba0b29bbf6848c4",
-      "uncompressedSha256": "0afe8fc089ccb8b6b326345d7e15effaafd79b40574fea515a229b72218a55cf",
-      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_1_1_0_beta_2_Core.sqlite.gz",
-      "compressedBytes": 473708496,
-      "uncompressedBytes": 1884286976,
+      "dictionaryRevision": "1.1.0-beta.3",
+      "file": "Kotoba_Atlas_1_1_0_beta_3_Core.sqlite.gz",
+      "sha256": "b07dce84d6ae5f77371f2b4f82f10dd99537653569209473bcaa9924a746eeda",
+      "uncompressedSha256": "3d75340eb4840c665fa08b9dab378ef20b45b9ae983009fcfa9d5703dcdbce68",
+      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.3/Kotoba_Atlas_1_1_0_beta_3_Core.sqlite.gz",
+      "compressedBytes": 447027364,
+      "uncompressedBytes": 1789243392,
       "compatibility": {
         "requiredSchema": 2,
         "requiredCapabilities": [
@@ -76,13 +76,13 @@
       "language": null,
       "format": "atlas-sqlite-v2+gzip",
       "schemaVersion": 2,
-      "dictionaryRevision": "1.1.0-beta.2",
-      "file": "Kotoba_Atlas_1_1_0_beta_2_Source_Records.sqlite.gz",
-      "sha256": "812bd099954ae074a34c71786cb786fc5a4338205e75c33dda43658918a4b531",
-      "uncompressedSha256": "106c8557e6b51ec80bd861c962e243cdcefa46fd483dba41f388ef365033df11",
-      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_1_1_0_beta_2_Source_Records.sqlite.gz",
-      "compressedBytes": 483670139,
-      "uncompressedBytes": 2731339776,
+      "dictionaryRevision": "1.1.0-beta.3",
+      "file": "Kotoba_Atlas_1_1_0_beta_3_Source_Records.sqlite.gz",
+      "sha256": "a2a1e6b0301073f184269078eeac995885f89646cb103d84788b8047d27347e6",
+      "uncompressedSha256": "a4c9d120d83706309ae08b20dc3df292e6c2cc2a91d14d737f6a0904f494a3ce",
+      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.3/Kotoba_Atlas_1_1_0_beta_3_Source_Records.sqlite.gz",
+      "compressedBytes": 483669324,
+      "uncompressedBytes": 2731364352,
       "compatibility": {
         "requiredSchema": 2,
         "requiredCapabilities": [
@@ -91,7 +91,8 @@
           "form-restrictions"
         ]
       },
-      "optionalForLookup": true
+      "optionalForLookup": true,
+      "coreSha256": "3d75340eb4840c665fa08b9dab378ef20b45b9ae983009fcfa9d5703dcdbce68"
     },
     {
       "id": "language:en",
@@ -99,13 +100,13 @@
       "language": "en",
       "format": "atlas-sqlite-v2+gzip",
       "schemaVersion": 2,
-      "dictionaryRevision": "1.1.0-beta.2",
-      "file": "Kotoba_Atlas_1_1_0_beta_2_en.sqlite.gz",
-      "sha256": "841a2669923759cca0ed7c8559a219454f2b952a4581b618ad4f441e4184a699",
-      "uncompressedSha256": "0ffbca0d81a97136d5d240e86b7cde1ae0f8ba1e8b38cf680f145a9fe1dce8de",
-      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_1_1_0_beta_2_en.sqlite.gz",
-      "compressedBytes": 248998754,
-      "uncompressedBytes": 1244676096,
+      "dictionaryRevision": "1.1.0-beta.3",
+      "file": "Kotoba_Atlas_1_1_0_beta_3_en.sqlite.gz",
+      "sha256": "8f46bee8663eb6b49a859ced1f02629e26c991e6c70738314539d286f7970072",
+      "uncompressedSha256": "2f49649ce3b919a9e3968ed37557d6e6ebc7adb84e5447795860f55bec9fe245",
+      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.3/Kotoba_Atlas_1_1_0_beta_3_en.sqlite.gz",
+      "compressedBytes": 248995592,
+      "uncompressedBytes": 1244708864,
       "compatibility": {
         "requiredSchema": 2,
         "requiredCapabilities": [
@@ -114,14 +115,15 @@
           "form-restrictions"
         ]
       },
-      "senses": 1363608,
-      "entries": 1213406,
+      "senses": 1363625,
+      "entries": 1213407,
       "senseKinds": {
         "factual-identification": 1,
-        "editorial-usage": 9,
+        "editorial-usage": 26,
         "definition": 619163,
         "proper-name-translation": 744435
       },
+      "coreSha256": "3d75340eb4840c665fa08b9dab378ef20b45b9ae983009fcfa9d5703dcdbce68",
       "sourceIds": [
         "atlas-factual-annotations",
         "atlas-usage",
@@ -138,13 +140,13 @@
       "language": "zh",
       "format": "atlas-sqlite-v2+gzip",
       "schemaVersion": 2,
-      "dictionaryRevision": "1.1.0-beta.2",
-      "file": "Kotoba_Atlas_1_1_0_beta_2_zh.sqlite.gz",
-      "sha256": "11eff07099538ce2c4a77f95d2a1d73349d4e02c5fb2970db70cf9f43a469cef",
-      "uncompressedSha256": "f84ff1d599f5adde0561c8b3095ad3c86d806e6a18be468e9f93f9f490d75609",
-      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_1_1_0_beta_2_zh.sqlite.gz",
-      "compressedBytes": 24157576,
-      "uncompressedBytes": 130404352,
+      "dictionaryRevision": "1.1.0-beta.3",
+      "file": "Kotoba_Atlas_1_1_0_beta_3_zh.sqlite.gz",
+      "sha256": "e00ccd61e736a388b23cf386e0be6d69044be3ce4110d74efac612444ba7af29",
+      "uncompressedSha256": "9a21ef7e88d29401c2edae1812b1bcb5788b77bd18cef75d020b03b6929774fd",
+      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.3/Kotoba_Atlas_1_1_0_beta_3_zh.sqlite.gz",
+      "compressedBytes": 24160931,
+      "uncompressedBytes": 130416640,
       "compatibility": {
         "requiredSchema": 2,
         "requiredCapabilities": [
@@ -158,6 +160,7 @@
       "senseKinds": {
         "translation-equivalent": 151479
       },
+      "coreSha256": "3d75340eb4840c665fa08b9dab378ef20b45b9ae983009fcfa9d5703dcdbce68",
       "sourceIds": [
         "omw-cmn"
       ]
@@ -168,13 +171,13 @@
       "language": "es",
       "format": "atlas-sqlite-v2+gzip",
       "schemaVersion": 2,
-      "dictionaryRevision": "1.1.0-beta.2",
-      "file": "Kotoba_Atlas_1_1_0_beta_2_es.sqlite.gz",
-      "sha256": "5239a903522eab2d394a4daebbd4b1556f203b51b499422eae11d2b0d5bb65a4",
-      "uncompressedSha256": "19b4463fec69b6eb206ccf58bcd311e47578306e9e0e033cb0934ea636d3f3e8",
-      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_1_1_0_beta_2_es.sqlite.gz",
-      "compressedBytes": 52480804,
-      "uncompressedBytes": 289107968,
+      "dictionaryRevision": "1.1.0-beta.3",
+      "file": "Kotoba_Atlas_1_1_0_beta_3_es.sqlite.gz",
+      "sha256": "985a8d75e91edb37e60030848b337a88ea8e944bff2a45dbf6312941d10d1099",
+      "uncompressedSha256": "b167572fd8dd8a7e1c13e94071afe32f69d23927e157b348ba111200da39bc1a",
+      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.3/Kotoba_Atlas_1_1_0_beta_3_es.sqlite.gz",
+      "compressedBytes": 52484128,
+      "uncompressedBytes": 289120256,
       "compatibility": {
         "requiredSchema": 2,
         "requiredCapabilities": [
@@ -189,6 +192,7 @@
         "definition": 96042,
         "translation-equivalent": 227877
       },
+      "coreSha256": "3d75340eb4840c665fa08b9dab378ef20b45b9ae983009fcfa9d5703dcdbce68",
       "sourceIds": [
         "jmdict-simplified",
         "omw-es"
@@ -200,13 +204,13 @@
       "language": "ar",
       "format": "atlas-sqlite-v2+gzip",
       "schemaVersion": 2,
-      "dictionaryRevision": "1.1.0-beta.2",
-      "file": "Kotoba_Atlas_1_1_0_beta_2_ar.sqlite.gz",
-      "sha256": "001c7132226e3e83cbb010c8b36e9fb48becef5609b223ef81367f903e565410",
-      "uncompressedSha256": "c81267452f27fe14fb2570fd08d855360f60cfe52e7d3352f8ac85891df2f920",
-      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_1_1_0_beta_2_ar.sqlite.gz",
-      "compressedBytes": 12339007,
-      "uncompressedBytes": 68599808,
+      "dictionaryRevision": "1.1.0-beta.3",
+      "file": "Kotoba_Atlas_1_1_0_beta_3_ar.sqlite.gz",
+      "sha256": "c86e0001b43f27da2f49bb5b682308dae5041be23bba82934733565c38ac3409",
+      "uncompressedSha256": "222efcecb37ed0e8e93dbc75e85f3a0de3eec327381d71f7ea91b5a97e34e738",
+      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.3/Kotoba_Atlas_1_1_0_beta_3_ar.sqlite.gz",
+      "compressedBytes": 12342334,
+      "uncompressedBytes": 68612096,
       "compatibility": {
         "requiredSchema": 2,
         "requiredCapabilities": [
@@ -220,6 +224,7 @@
       "senseKinds": {
         "translation-equivalent": 68965
       },
+      "coreSha256": "3d75340eb4840c665fa08b9dab378ef20b45b9ae983009fcfa9d5703dcdbce68",
       "sourceIds": [
         "omw-arb"
       ]
@@ -230,13 +235,13 @@
       "language": "id",
       "format": "atlas-sqlite-v2+gzip",
       "schemaVersion": 2,
-      "dictionaryRevision": "1.1.0-beta.2",
-      "file": "Kotoba_Atlas_1_1_0_beta_2_id.sqlite.gz",
-      "sha256": "22df732b01725b7080be20c9eefb6546e3c4e479c428aa66d06b065ea6da534d",
-      "uncompressedSha256": "61f6ab25bf59f2781ab894f012e50ba0cc8c842cca75aaaaf6ae450aa0de90cc",
-      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_1_1_0_beta_2_id.sqlite.gz",
-      "compressedBytes": 34346037,
-      "uncompressedBytes": 190976000,
+      "dictionaryRevision": "1.1.0-beta.3",
+      "file": "Kotoba_Atlas_1_1_0_beta_3_id.sqlite.gz",
+      "sha256": "f17aebdfc56e5efbbcf2780c48d460bd1839088bf82a38df2518860be12c85d2",
+      "uncompressedSha256": "01340fc24fe0f32d24c6ebfa5ff4bfcf4428f806a165f018ae6ccd4685eb1e3b",
+      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.3/Kotoba_Atlas_1_1_0_beta_3_id.sqlite.gz",
+      "compressedBytes": 34349432,
+      "uncompressedBytes": 190988288,
       "compatibility": {
         "requiredSchema": 2,
         "requiredCapabilities": [
@@ -251,6 +256,7 @@
         "translation-equivalent": 175561,
         "definition": 35822
       },
+      "coreSha256": "3d75340eb4840c665fa08b9dab378ef20b45b9ae983009fcfa9d5703dcdbce68",
       "sourceIds": [
         "omw-id"
       ]
@@ -261,13 +267,13 @@
       "language": "pt",
       "format": "atlas-sqlite-v2+gzip",
       "schemaVersion": 2,
-      "dictionaryRevision": "1.1.0-beta.2",
-      "file": "Kotoba_Atlas_1_1_0_beta_2_pt.sqlite.gz",
-      "sha256": "8d6d0e08c88555406ce1df6bd4a9e6bb139b0626dc11c8ddabedd3cf57f19d4d",
-      "uncompressedSha256": "ebb391a9d1d31acfe37be73d25674f48b9ac4e4ad7c262308ce30fb0cdc54a60",
-      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_1_1_0_beta_2_pt.sqlite.gz",
-      "compressedBytes": 30461466,
-      "uncompressedBytes": 169590784,
+      "dictionaryRevision": "1.1.0-beta.3",
+      "file": "Kotoba_Atlas_1_1_0_beta_3_pt.sqlite.gz",
+      "sha256": "cf4185cb42e7ca10db9a27a55006120a0f1a98852d3a150c0ff28a545b1ce973",
+      "uncompressedSha256": "4cb9b8be2c292758c1e387bfd0450a5ce190d6c929af6267fc1ace6d327f538a",
+      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.3/Kotoba_Atlas_1_1_0_beta_3_pt.sqlite.gz",
+      "compressedBytes": 30464860,
+      "uncompressedBytes": 169603072,
       "compatibility": {
         "requiredSchema": 2,
         "requiredCapabilities": [
@@ -281,6 +287,7 @@
       "senseKinds": {
         "translation-equivalent": 200405
       },
+      "coreSha256": "3d75340eb4840c665fa08b9dab378ef20b45b9ae983009fcfa9d5703dcdbce68",
       "sourceIds": [
         "omw-pt"
       ]
@@ -291,13 +298,13 @@
       "language": "fr",
       "format": "atlas-sqlite-v2+gzip",
       "schemaVersion": 2,
-      "dictionaryRevision": "1.1.0-beta.2",
-      "file": "Kotoba_Atlas_1_1_0_beta_2_fr.sqlite.gz",
-      "sha256": "0c63b3f7b7062b19b0be6c975a1e11b14f37d5a0b713f4c04959f7ee7c9fb4d0",
-      "uncompressedSha256": "e442a7fd0a5bb870c15fedcfe26a5d410844259cb46a80b46351c4e1140c6733",
-      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_1_1_0_beta_2_fr.sqlite.gz",
-      "compressedBytes": 40161675,
-      "uncompressedBytes": 228216832,
+      "dictionaryRevision": "1.1.0-beta.3",
+      "file": "Kotoba_Atlas_1_1_0_beta_3_fr.sqlite.gz",
+      "sha256": "b83fc1707e5c49089e465218eda712794b34d3869883443cf00307484e00b7bf",
+      "uncompressedSha256": "0de091ebc74b0d79fb5fa743f278897969d29bbc2687396dbe025cce37dd42f1",
+      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.3/Kotoba_Atlas_1_1_0_beta_3_fr.sqlite.gz",
+      "compressedBytes": 40164974,
+      "uncompressedBytes": 228229120,
       "compatibility": {
         "requiredSchema": 2,
         "requiredCapabilities": [
@@ -312,6 +319,7 @@
         "definition": 16487,
         "translation-equivalent": 247146
       },
+      "coreSha256": "3d75340eb4840c665fa08b9dab378ef20b45b9ae983009fcfa9d5703dcdbce68",
       "sourceIds": [
         "jmdict-simplified",
         "omw-fr"
@@ -323,13 +331,13 @@
       "language": "ja",
       "format": "atlas-sqlite-v2+gzip",
       "schemaVersion": 2,
-      "dictionaryRevision": "1.1.0-beta.2",
-      "file": "Kotoba_Atlas_1_1_0_beta_2_ja.sqlite.gz",
-      "sha256": "5aca52a56b16559e0ee05b4c8ab55cf0bd58ccd6894eef042d4a60f2a8a1445f",
-      "uncompressedSha256": "9749fe030da5c00203c990c5e6844e7a4e299fdca94731b97f83f11259c2aac9",
-      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_1_1_0_beta_2_ja.sqlite.gz",
-      "compressedBytes": 82004780,
-      "uncompressedBytes": 356376576,
+      "dictionaryRevision": "1.1.0-beta.3",
+      "file": "Kotoba_Atlas_1_1_0_beta_3_ja.sqlite.gz",
+      "sha256": "89285e3c2d1d1c3681ba233c8623ab3ae590c0d3cbe146b958ddcce015d3306e",
+      "uncompressedSha256": "32c7ff53980030641ccb2d07913c2a7a46b39f80ef212b452f7cbf0e13289563",
+      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.3/Kotoba_Atlas_1_1_0_beta_3_ja.sqlite.gz",
+      "compressedBytes": 82008255,
+      "uncompressedBytes": 356388864,
       "compatibility": {
         "requiredSchema": 2,
         "requiredCapabilities": [
@@ -344,6 +352,7 @@
         "factual-identification": 1,
         "definition": 365047
       },
+      "coreSha256": "3d75340eb4840c665fa08b9dab378ef20b45b9ae983009fcfa9d5703dcdbce68",
       "sourceIds": [
         "atlas-factual-annotations",
         "omw-ja"
@@ -355,13 +364,13 @@
       "language": "ru",
       "format": "atlas-sqlite-v2+gzip",
       "schemaVersion": 2,
-      "dictionaryRevision": "1.1.0-beta.2",
-      "file": "Kotoba_Atlas_1_1_0_beta_2_ru.sqlite.gz",
-      "sha256": "b5cf783ecc7d8575c4380205b17abde7f0d015fa85dc319170f04859529a5754",
-      "uncompressedSha256": "6b83ec92143df94d43783c79ae980e8182bffcb9e3d93a7e30e32779eb7475a3",
-      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_1_1_0_beta_2_ru.sqlite.gz",
-      "compressedBytes": 13685473,
-      "uncompressedBytes": 84217856,
+      "dictionaryRevision": "1.1.0-beta.3",
+      "file": "Kotoba_Atlas_1_1_0_beta_3_ru.sqlite.gz",
+      "sha256": "2cd2e254e92fe1614d01d43fd66cfe6dc6e40ca1a1a5b35e5b1a5d7b16b52ab4",
+      "uncompressedSha256": "fda7d23e471c80f70a797bc288753df7a33f04374c858fb4d4972a380e4117c0",
+      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.3/Kotoba_Atlas_1_1_0_beta_3_ru.sqlite.gz",
+      "compressedBytes": 13688001,
+      "uncompressedBytes": 84230144,
       "compatibility": {
         "requiredSchema": 2,
         "requiredCapabilities": [
@@ -375,6 +384,7 @@
       "senseKinds": {
         "definition": 69457
       },
+      "coreSha256": "3d75340eb4840c665fa08b9dab378ef20b45b9ae983009fcfa9d5703dcdbce68",
       "sourceIds": [
         "jmdict-simplified"
       ]
@@ -385,13 +395,13 @@
       "language": "de",
       "format": "atlas-sqlite-v2+gzip",
       "schemaVersion": 2,
-      "dictionaryRevision": "1.1.0-beta.2",
-      "file": "Kotoba_Atlas_1_1_0_beta_2_de.sqlite.gz",
-      "sha256": "24bc27149e614c90452eee17cc66b5435401520355a34b0463390bb60c05e06e",
-      "uncompressedSha256": "8acb36019ea71fcbe9de102242cc8f73e7b64788d165dcb74aad4d2ace9ecf00",
-      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.2/Kotoba_Atlas_1_1_0_beta_2_de.sqlite.gz",
-      "compressedBytes": 28078654,
-      "uncompressedBytes": 186228736,
+      "dictionaryRevision": "1.1.0-beta.3",
+      "file": "Kotoba_Atlas_1_1_0_beta_3_de.sqlite.gz",
+      "sha256": "ec47da3b92e6ad5e1692d82e16ed05de86c3b54df5124c8a45b012f32f1837fa",
+      "uncompressedSha256": "5b1b008d24ca0ec00e88af1f2ffa4ebfe4a09b859cf8ef752f5d92dc501ece8b",
+      "url": "https://github.com/Somamill/kotoba-atlas/releases/download/atlas-v1.1.0-beta.3/Kotoba_Atlas_1_1_0_beta_3_de.sqlite.gz",
+      "compressedBytes": 28089150,
+      "uncompressedBytes": 186253312,
       "compatibility": {
         "requiredSchema": 2,
         "requiredCapabilities": [
@@ -400,12 +410,13 @@
           "form-restrictions"
         ]
       },
-      "senses": 166106,
-      "entries": 129159,
+      "senses": 166123,
+      "entries": 129167,
       "senseKinds": {
-        "editorial-usage": 9,
+        "editorial-usage": 26,
         "definition": 166097
       },
+      "coreSha256": "3d75340eb4840c665fa08b9dab378ef20b45b9ae983009fcfa9d5703dcdbce68",
       "sourceIds": [
         "atlas-usage",
         "jmdict-simplified"
@@ -415,11 +426,11 @@
   "capabilities": [
     {
       "language": "en",
-      "primaryLanguageEntries": 1213406,
-      "primaryLanguageSenses": 1363608,
+      "primaryLanguageEntries": 1213407,
+      "primaryLanguageSenses": 1363625,
       "senseKinds": {
         "factual-identification": 1,
-        "editorial-usage": 9,
+        "editorial-usage": 26,
         "definition": 619163,
         "proper-name-translation": 744435
       },
@@ -435,12 +446,12 @@
         },
         {
           "sourceLanguage": "ja",
-          "primaryLanguageEntries": 1056822,
-          "primaryLanguageSenses": 1156630,
-          "exampleReferences": 186546,
+          "primaryLanguageEntries": 1056823,
+          "primaryLanguageSenses": 1156647,
+          "exampleReferences": 186563,
           "senseKinds": {
             "definition": 412185,
-            "editorial-usage": 9,
+            "editorial-usage": 26,
             "factual-identification": 1,
             "proper-name-translation": 744435
           }
@@ -719,21 +730,21 @@
     },
     {
       "language": "de",
-      "primaryLanguageEntries": 129159,
-      "primaryLanguageSenses": 166106,
+      "primaryLanguageEntries": 129167,
+      "primaryLanguageSenses": 166123,
       "senseKinds": {
-        "editorial-usage": 9,
+        "editorial-usage": 26,
         "definition": 166097
       },
       "bySourceLanguage": [
         {
           "sourceLanguage": "ja",
-          "primaryLanguageEntries": 129159,
-          "primaryLanguageSenses": 166106,
-          "exampleReferences": 9,
+          "primaryLanguageEntries": 129167,
+          "primaryLanguageSenses": 166123,
+          "exampleReferences": 26,
           "senseKinds": {
             "definition": 166097,
-            "editorial-usage": 9
+            "editorial-usage": 26
           }
         }
       ],

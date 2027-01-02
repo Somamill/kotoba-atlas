@@ -140,7 +140,13 @@ class AtlasIndex:
             entry['matchedForm'] = form
             entry['kind'] = identity[1]
             entry['queryLanguages'] = language_candidates(query)
-            entry['matchPenalty'] = min(penalty, 15) if any(words and reverse_tokens(gloss) == words for sense in entry['senses'] for gloss in sense['glosses']+sense.get('equivalents', [])) else penalty
+            exact = bool(words) and any(reverse_tokens(gloss) == words
+                for sense in entry['senses'] for gloss in sense['glosses']+sense.get('equivalents', []))
+            german_place = (exact and identity == ('ja', 'name') and entry['definitionLanguage'] == 'de'
+                and any(sense['kind'] == 'editorial-usage' and 'n-pr' in sense.get('tags', [])
+                    and any(reverse_tokens(equivalent) == words for equivalent in sense.get('equivalents', []))
+                    for sense in entry['senses']))
+            entry['matchPenalty'] = -1 if german_place else min(penalty, 15) if exact else penalty
             result.append(entry)
         result.sort(key=lambda item: (item['sourceLanguage'] != 'ja', item['matchPenalty']//10, item['kind'] == 'name', item['fallback'], item['matchPenalty'], item['entryId']))
         return result[:limit]

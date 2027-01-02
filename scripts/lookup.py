@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Explainable Japanese phrase lookup against a released Atlas ZIP, entirely local."""
 import argparse
+from contextlib import contextmanager
 from functools import lru_cache
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import sqlite3
@@ -11,7 +13,7 @@ import tempfile
 import unicodedata
 import zipfile
 
-ANALYZER_VERSION = 3
+ANALYZER_VERSION = 4
 CONTENT_POS = {'名詞', '動詞', '形容詞', '形状詞', '副詞', '感動詞'}
 # Bounded colloquial reversals; candidates must carry the source verb class.
 CONTRACTIONS = (
@@ -28,6 +30,31 @@ REFERENCE_PREFIXES = ('[Pitch •', '[Frequency •', '[Kanji •')
 def digest(path):
     with Path(path).open('rb') as stream:
         return hashlib.file_digest(stream, 'sha256').hexdigest()
+
+
+def _identity(stat):
+    return (stat.st_dev, stat.st_ino, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns)
+
+
+@contextmanager
+def verified_archive(path, expected_sha256=None):
+    """Hash and read the same file descriptor; reject concurrent archive changes."""
+    path = Path(path)
+    with path.open('rb') as stream:
+        before = _identity(os.fstat(stream.fileno()))
+        archive_sha256 = hashlib.file_digest(stream, 'sha256').hexdigest()
+        if expected_sha256 is not None and archive_sha256 != expected_sha256:
+            raise ValueError('Archive does not match this index; rebuild the index.')
+        stream.seek(0)
+        with zipfile.ZipFile(stream) as source:
+            yield source, archive_sha256
+        try:
+            unchanged = (before == _identity(os.fstat(stream.fileno())) ==
+                         _identity(path.stat()))
+        except FileNotFoundError:
+            unchanged = False
+        if not unchanged:
+            raise ValueError('Archive changed while reading; retry with an unchanged archive.')
 
 
 def kana(text):
@@ -48,7 +75,7 @@ def build_index(archive, destination):
         db.execute('CREATE TABLE entries(term TEXT, reading TEXT, rules TEXT, tags TEXT, kind TEXT, score INTEGER, bank TEXT, position INTEGER)')
         db.execute('CREATE TABLE metadata(key TEXT PRIMARY KEY, value TEXT)')
         count = 0
-        with zipfile.ZipFile(archive) as source:
+        with verified_archive(archive) as (source, archive_sha256):
             for name in source.namelist():
                 if not re.fullmatch(r'term_bank_\d+\.json', name):
                     continue
@@ -63,7 +90,7 @@ def build_index(archive, destination):
                 count += len(batch)
         db.execute('CREATE INDEX terms ON entries(term)')
         db.execute('CREATE INDEX readings ON entries(reading)')
-        db.execute('INSERT INTO metadata VALUES(?,?)', ('archive_sha256', digest(archive)))
+        db.execute('INSERT INTO metadata VALUES(?,?)', ('archive_sha256', archive_sha256))
         db.execute('INSERT INTO metadata VALUES(?,?)', ('analyzer_version', str(ANALYZER_VERSION)))
         db.commit()
     except BaseException:
@@ -81,6 +108,7 @@ class AtlasLookup:
         self.db.row_factory = sqlite3.Row
         self.metadata = dict(self.db.execute('SELECT key,value FROM metadata').fetchall())
         if self.metadata.get('analyzer_version') != str(ANALYZER_VERSION):
+            self.db.close()
             raise ValueError('Lookup index version changed; rebuild the local index.')
         from sudachipy import dictionary, tokenizer
         self.tokenizer = dictionary.Dictionary().create()
@@ -229,9 +257,7 @@ def main():
         try:
             result = lookup.analyze(args.text)
             if args.archive:
-                if digest(args.archive) != lookup.metadata['archive_sha256']:
-                    raise ValueError('Archive does not match this index; rebuild the index.')
-                with zipfile.ZipFile(args.archive) as source:
+                with verified_archive(args.archive, lookup.metadata['archive_sha256']) as (source, _):
                     attach_definitions(source, result['matches'])
             print(json.dumps(result, ensure_ascii=False, indent=2))
         finally:
@@ -240,3 +266,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

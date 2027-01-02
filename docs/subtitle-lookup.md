@@ -123,6 +123,12 @@ python3.13 -m venv .cache/analysis-venv
 
 Use the English ZIP and a separate index to reproduce the English report.
 The index is rebuilt atomically; failed builds preserve an existing index.
+Analyzer version 4 binds the SHA-256 and term-bank row reads to the same open archive.
+If another process replaces, removes, or edits the archive during a build or definition lookup,
+the operation fails before publishing an index or returning definitions. Rebuild version 3 local
+indexes to rule out older mismatched bindings; released ZIPs and schema-2 packs are unchanged.
+The synthetic archive-binding regressions run without the optional tokenizer:
+`python3 -m unittest discover -s tests -p test_lookup_archive_binding.py`.
 The released ZIP and installed browser dictionaries are never modified.
 
 The local analyzer scores candidate spans from the end of the cue and reconstructs the selected matches once. Its path storage grows linearly with the token count, including for cues near the 2,000-character limit.

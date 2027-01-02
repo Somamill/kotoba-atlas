@@ -82,11 +82,20 @@ class Builder:
                 raise ValueError('Missing source licence: '+source['id'])
             self.db.execute('INSERT OR IGNORE INTO sources VALUES(?,?)', (source['id'], encoded(source)))
         for source in record['sourceRecords']:
-            self.db.execute('INSERT OR IGNORE INTO source_records VALUES(?,?,?)',
-                            (source['id'], source['source'], encoded(source)))
+            payload = (source['source'], encoded(source))
+            inserted = self.db.execute('INSERT INTO source_records VALUES(?,?,?) ON CONFLICT(id) DO NOTHING',
+                                       (source['id'], *payload))
+            if inserted.rowcount == 0:
+                previous = self.db.execute('SELECT source_id,payload FROM source_records WHERE id=?',
+                                           (source['id'],)).fetchone()
+                if previous != payload:
+                    raise ValueError('Conflicting source record identity: '+source['id'])
             self.db.execute('INSERT OR IGNORE INTO entry_source_records VALUES(?,?)', (entry_id, source['id']))
         for sense in record['senses']:
-            if sense['language'] not in LANGUAGES or not sense['glosses'] or not sense['sourceRecords']:
+            references = sense['sourceRecords']
+            if (sense['language'] not in LANGUAGES or not sense['glosses']
+                    or not isinstance(references, list) or not references
+                    or not all(isinstance(ref, str) and ref for ref in references)):
                 raise ValueError('Invalid sense')
             self.db.execute('INSERT OR IGNORE INTO senses VALUES(?,?,?,?)',
                             (sense['id'], entry_id, sense['language'], encoded(sense)))
@@ -239,10 +248,47 @@ def language_coverage(source):
     return {language: list(origins.values()) for language, origins in result.items()}
 
 
+def validate_provenance(source):
+    """Reject dangling or cross-entry source references before writing packages.
+
+    A source record may be explicitly linked to several canonical entries (for
+    example WordNet lemmas). Global record existence alone is not sufficient
+    evidence that a particular sense originated in that record.
+    """
+    missing_source = source.execute("""
+        SELECT r.id FROM source_records r LEFT JOIN sources s ON s.id=r.source_id
+        WHERE s.id IS NULL LIMIT 1
+    """).fetchone()
+    if missing_source:
+        raise ValueError('Source record has no source metadata: '+missing_source[0])
+    dangling_link = source.execute("""
+        SELECT l.entry_id,l.record_id FROM entry_source_records l
+        LEFT JOIN entries e ON e.id=l.entry_id LEFT JOIN source_records r ON r.id=l.record_id
+        WHERE e.id IS NULL OR r.id IS NULL LIMIT 1
+    """).fetchone()
+    if dangling_link:
+        raise ValueError('Dangling entry/source record link: '+repr(dangling_link))
+    invalid_sense = source.execute("""
+        SELECT s.id,ref.value FROM senses s
+        LEFT JOIN json_each(s.payload,'$.sourceRecords') ref
+        LEFT JOIN entry_source_records l ON l.entry_id=s.entry_id AND l.record_id=ref.value
+        WHERE json_type(s.payload,'$.sourceRecords') IS NOT 'array'
+              OR ref.type IS NOT 'text' OR ref.value='' OR l.record_id IS NULL
+        LIMIT 1
+    """).fetchone()
+    if invalid_sense:
+        raise ValueError('Sense source record is not linked to its canonical entry: '+repr(invalid_sense))
+
+
 def export(build_path, output, revision):
+    source = sqlite3.connect(Path(build_path).resolve().as_uri()+'?mode=ro', uri=True)
+    try:
+        source.execute('PRAGMA cache_size=-262144')
+        validate_provenance(source)
+    except BaseException:
+        source.close()
+        raise
     output = Path(output); output.mkdir(parents=True, exist_ok=True)
-    source = sqlite3.connect(build_path)
-    source.execute('PRAGMA cache_size=-262144')
     stem = 'Kotoba_Atlas_'+revision.replace('.', '_').replace('-', '_')
     core = output/(stem+'_Core.sqlite')
     if core.exists():

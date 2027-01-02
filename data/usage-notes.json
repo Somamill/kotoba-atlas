@@ -161,5 +161,140 @@
     "sources": [
       "https://en.wiktionary.org/wiki/%E6%8E%A8%E3%81%97%E6%B4%BB"
     ]
+  },
+  {
+    "term": "良いお年を",
+    "reading": "よいおとしを",
+    "rules": "",
+    "tags": "exp",
+    "de": "Gruß zum Jahresende vor dem Jahreswechsel.",
+    "en": "A farewell wish said before the New Year begins.",
+    "register_de": "Feste Grußformel. Auf den Zeitpunkt achten.",
+    "register_en": "Fixed greeting. The timing matters.",
+    "example": {
+      "ja": "今年もありがとう。良いお年を。",
+      "de": "Danke für dieses Jahr. Guten Rutsch!",
+      "en": "Thanks for this year. Have a happy New Year!"
+    },
+    "sources": [
+      "https://en.wiktionary.org/wiki/%E8%89%AF%E3%81%84%E3%81%8A%E5%B9%B4%E3%82%92",
+      "https://de.wiktionary.org/wiki/guten_Rutsch"
+    ],
+    "equivalents": {
+      "de": [
+        "Guten Rutsch",
+        "Guter Rutsch",
+        "Guten Rutsch ins neue Jahr"
+      ],
+      "en": [
+        "Have a happy New Year",
+        "Happy New Year"
+      ]
+    }
+  },
+  {
+    "term": "明けましておめでとうございます",
+    "reading": "あけましておめでとうございます",
+    "rules": "",
+    "tags": "exp",
+    "de": "Höflicher Neujahrsgruß nach dem Jahreswechsel.",
+    "en": "A polite greeting once the New Year has begun.",
+    "register_de": "Feste Grußformel. Auf den Zeitpunkt achten.",
+    "register_en": "Fixed greeting. The timing matters.",
+    "example": {
+      "ja": "明けましておめでとうございます。今年もよろしくお願いします。",
+      "de": "Frohes neues Jahr! Auf ein gutes gemeinsames Jahr.",
+      "en": "Happy New Year! I look forward to another year together."
+    },
+    "sources": [
+      "https://en.wiktionary.org/wiki/%E6%98%8E%E3%81%91%E3%81%BE%E3%81%97%E3%81%A6%E3%81%8A%E3%82%81%E3%81%A7%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99"
+    ],
+    "equivalents": {
+      "de": [
+        "Frohes neues Jahr"
+      ],
+      "en": [
+        "Happy New Year"
+      ]
+    }
+  },
+  {
+    "term": "エルツ山地",
+    "reading": "エルツさんち",
+    "rules": "",
+    "tags": "n-pr",
+    "de": "Erzgebirge, ein Mittelgebirge an der deutsch-tschechischen Grenze.",
+    "en": "Ore Mountains, a mountain range along the German–Czech border.",
+    "register_de": "Geografischer Eigenname.",
+    "register_en": "Geographical proper name.",
+    "example": {
+      "ja": "エルツ山地はドイツとチェコにまたがる。",
+      "de": "Das Erzgebirge erstreckt sich über Deutschland und Tschechien.",
+      "en": "The Ore Mountains span Germany and Czechia."
+    },
+    "sources": [
+      "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AB%E3%83%84%E5%B1%B1%E5%9C%B0",
+      "https://www.britannica.com/place/Ore-Mountains"
+    ],
+    "equivalents": {
+      "de": [
+        "Erzgebirge"
+      ],
+      "en": [
+        "Ore Mountains"
+      ]
+    }
+  },
+  {
+    "term": "猿も木から落ちる",
+    "reading": "さるもきからおちる",
+    "rules": "",
+    "tags": "proverb",
+    "de": "Auch erfahrenen Menschen unterlaufen Fehler. Wörtlich: Auch Affen fallen von Bäumen.",
+    "en": "Even experts make mistakes. Literally, even monkeys fall from trees.",
+    "register_de": "Sprichwort, im übertragenen Sinn.",
+    "register_en": "Proverb used figuratively.",
+    "example": {
+      "ja": "失敗は誰にでもある。猿も木から落ちるよ。",
+      "de": "Fehler passieren jedem. Auch Meister machen Fehler.",
+      "en": "Everyone slips up. Even experts make mistakes."
+    },
+    "sources": [
+      "https://en.wiktionary.org/wiki/%E7%8C%BF%E3%82%82%E6%9C%A8%E3%81%8B%E3%82%89%E8%90%BD%E3%81%A1%E3%82%8B"
+    ],
+    "equivalents": {
+      "de": [
+        "Auch Meister machen Fehler"
+      ],
+      "en": [
+        "Even experts make mistakes"
+      ]
+    }
+  },
+  {
+    "term": "急がば回れ",
+    "reading": "いそがばまわれ",
+    "rules": "",
+    "tags": "proverb",
+    "de": "Wenn es eilt, ist der sichere Weg oft schneller als die riskante Abkürzung.",
+    "en": "When in a hurry, taking the safer route can be quicker than risking a shortcut.",
+    "register_de": "Sprichwort, im übertragenen Sinn.",
+    "register_en": "Proverb used figuratively.",
+    "example": {
+      "ja": "近道は危ない。急がば回れだ。",
+      "de": "Die Abkürzung ist gefährlich. Eile mit Weile.",
+      "en": "The shortcut is dangerous. More haste, less speed."
+    },
+    "sources": [
+      "https://en.wiktionary.org/wiki/%E6%80%A5%E3%81%8C%E3%81%B0%E5%9B%9E%E3%82%8C"
+    ],
+    "equivalents": {
+      "de": [
+        "Eile mit Weile"
+      ],
+      "en": [
+        "More haste, less speed"
+      ]
+    }
   }
 ]

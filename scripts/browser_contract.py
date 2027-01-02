@@ -89,7 +89,7 @@ def terms(db, language):
         glosses = []
         for sense in senses:
             label = '[English fallback]\n' if language != 'en' and sense['language'] == 'en' else ''
-            glosses.append(label+'; '.join(sense['glosses']))
+            glosses.append(label+'; '.join(sense['glosses']+sense.get('equivalents', [])))
             for example in sense.get('examples', []):
                 if isinstance(example, dict) and example.get('sentences'):
                     texts = [s['text'] for s in example['sentences'] if s.get('lang') in {'jpn', {'en':'eng','de':'ger'}.get(language, language)}]

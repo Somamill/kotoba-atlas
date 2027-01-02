@@ -8520,6 +8520,549 @@
           ]
         }
       ]
+    },
+    {
+      "id": "1177410",
+      "kanji": [
+        {
+          "common": false,
+          "text": "猿も木から落ちる",
+          "tags": []
+        }
+      ],
+      "kana": [
+        {
+          "common": false,
+          "text": "さるもきからおちる",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "exp",
+            "v1"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [
+            "proverb"
+          ],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "even monkeys fall from trees"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "anyone can make a mistake"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "pride comes before a fall"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "even Homer sometimes nods"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "v1"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± het beste paard struikelt weleens"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± de beste breister laat weleens een steek vallen"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± aan een goed visser ontglipt ook weleens een aal"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp",
+            "v1"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "incluso los monos caen de los árboles"
+            },
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "cualquiera puede cometer un error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1228590",
+      "kanji": [
+        {
+          "common": false,
+          "text": "急がば回れ",
+          "tags": []
+        },
+        {
+          "common": false,
+          "text": "急がば廻れ",
+          "tags": []
+        }
+      ],
+      "kana": [
+        {
+          "common": false,
+          "text": "いそがばまわれ",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [
+            "proverb"
+          ],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "more haste, less speed"
+            },
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "slow and steady wins the race"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± haast u langzaam"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± hoe meer haast"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "hoe minder spoed"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± haastige spoed is zelden goed"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± haast en spoed is zelden goed"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "± hardlopers zijn doodlopers"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "\"тише едешь - дальше будешь\""
+            },
+            {
+              "lang": "rus",
+              "gender": null,
+              "type": null,
+              "text": "\"если спешишь, поезжай в объезд\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1532270",
+      "kanji": [
+        {
+          "common": false,
+          "text": "明けましておめでとうございます",
+          "tags": []
+        },
+        {
+          "common": false,
+          "text": "明けましておめでとう御座います",
+          "tags": [
+            "rK"
+          ]
+        },
+        {
+          "common": false,
+          "text": "明けまして御目出度う御座います",
+          "tags": [
+            "rK"
+          ]
+        },
+        {
+          "common": false,
+          "text": "明けましてお目出度うございます",
+          "tags": [
+            "sK"
+          ]
+        }
+      ],
+      "kana": [
+        {
+          "common": true,
+          "text": "あけましておめでとうございます",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [
+            "pol",
+            "uk"
+          ],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "Happy New Year"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "gelukkig nieuwjaar!"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "goede"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "prettige jaarwisseling!"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "moge dit jaar u veel geluk brengen!"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "veel heil en zegen in het nieuwe jaar!"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "de beste wensen voor het nieuwe jaar!"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "een goed jaar!"
+            },
+            {
+              "lang": "dut",
+              "gender": null,
+              "type": null,
+              "text": "sjana tova!"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "ger",
+              "gender": null,
+              "type": null,
+              "text": "Gutes neues Jahr!"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [],
+          "info": [],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "spa",
+              "gender": null,
+              "type": null,
+              "text": "Feliz Año Nuevo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2126050",
+      "kanji": [
+        {
+          "common": false,
+          "text": "良いお年を",
+          "tags": []
+        },
+        {
+          "common": false,
+          "text": "よいお年を",
+          "tags": []
+        }
+      ],
+      "kana": [
+        {
+          "common": false,
+          "text": "よいおとしを",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "sense": [
+        {
+          "partOfSpeech": [
+            "exp"
+          ],
+          "appliesToKanji": [
+            "*"
+          ],
+          "appliesToKana": [
+            "*"
+          ],
+          "related": [
+            [
+              "良いお年をお迎えください"
+            ]
+          ],
+          "antonym": [],
+          "field": [],
+          "dialect": [],
+          "misc": [
+            "abbr"
+          ],
+          "info": [
+            "said before the New Year"
+          ],
+          "languageSource": [],
+          "gloss": [
+            {
+              "lang": "eng",
+              "gender": null,
+              "type": null,
+              "text": "have a happy New Year"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

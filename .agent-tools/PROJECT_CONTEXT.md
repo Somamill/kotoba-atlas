@@ -50,3 +50,9 @@ When the local subtitle helper returns archive definitions, it reads each refere
 ## Contemporary Japanese lexical audit — pending implementation (31 December 2026)
 
 [Issue #24](https://github.com/Somamill/kotoba-atlas/issues/24) is the authoritative open checklist for 21 corrective cases from the [pinned measured audit / draft PR #23](https://github.com/Somamill/kotoba-atlas/blob/5627713f8522f1e08abc864359f0b7a7d3048d6c/docs/validation/contemporary-japanese-audit-2026-12-31.md). It records 55 query forms checked against published stable and beta English/German browser ZIPs and beta native EN/DE/JA packs. 28 lexical, 25 absent exact forms, 2 name-only. Prioritize wrong German ばり/バリ intensifier mapping and lost modern German 界隈/滅 senses, then remaining items based on issue evidence. Future agents should reproduce and validate corrected source and built artifacts, link test results, and check items off individually. No dictionary payload changes, Actions, or release are implied.
+
+### German reverse phrases and geographic names
+
+The schema 2 core indexes reviewed equivalents from Atlas usage notes. The reference reader considers contiguous phrases before all-word hits and preserves the match's spelling and reading restrictions. The initial acceptance set covers Erzgebirge, the two New Year greetings, and two proverbs. The greetings and proverbs retain their pinned JMdict identities, and Erzgebirge extends the existing JMnedict place-name record. The test fixture is shared with dict. and does not replace the full dictionary packages. Broader idiom and contemporary vocabulary coverage remains tracked in [issue #24](https://github.com/Somamill/kotoba-atlas/issues/24).
+
+The next candidate shortlist covers German place names and practical travel, food, and clarification queries. See [the phrase research shortlist](../docs/validation/german-phrase-shortlist.md) for baseline results, sources and acceptance cases.

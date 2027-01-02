@@ -183,6 +183,7 @@ def add_usage(builder, path):
                 'language': language, 'kind': 'editorial-usage', 'glosses': [item[language]],
                 'tags': item['tags'].split(), 'restrictions': {}, 'sourceRecords': [record_id],
                 'register': item['register_'+language],
+                **({'equivalents': item['equivalents'][language]} if item.get('equivalents', {}).get(language) else {}),
                 'examples': [{'text': item['example']['ja'], 'translation': item['example'][language],
                               'translationLanguage': language}], 'references': item['sources']})
         for sense in senses:

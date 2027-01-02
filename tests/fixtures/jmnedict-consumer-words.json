@@ -58,6 +58,38 @@
           ]
         }
       ]
+    },
+    {
+      "id": "5018158",
+      "kanji": [
+        {
+          "text": "エルツ山地",
+          "tags": []
+        }
+      ],
+      "kana": [
+        {
+          "text": "エルツさんち",
+          "tags": [],
+          "appliesToKanji": [
+            "*"
+          ]
+        }
+      ],
+      "translation": [
+        {
+          "type": [
+            "place"
+          ],
+          "related": [],
+          "translation": [
+            {
+              "lang": "eng",
+              "text": "Erzgebirge (mountain region)"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

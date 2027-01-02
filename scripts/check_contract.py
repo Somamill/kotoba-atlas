@@ -103,6 +103,15 @@ def check_indexes(root, temporary, require_core_binding=False):
             if len(matches) != 1:
                 raise ValueError('Required lookup missing/duplicated: '+query)
             lookups.append({'query': query, 'entryId': identity, 'definitionLanguage': matches[0]['definitionLanguage']})
+        cases = Path(__file__).resolve().parents[1] / 'tests/fixtures/whole-expressions.json'
+        for query, term, identity in json.loads(cases.read_text()):
+            results = index.search(query, 'de')
+            if not results:
+                raise ValueError('Required whole-expression lookup missing: '+query)
+            first = results[0]
+            if (identity and first['entryId'] != identity) or (not identity and first['matchedForm']['text'] != term):
+                raise ValueError('Unexpected first whole-expression result: '+query)
+            lookups.append({'query': query, 'entryId': first['entryId'], 'definitionLanguage': first['definitionLanguage']})
         clean = next(e for e in index.search('ノリのいい','de') if e['entryId']=='jmdict:ja:2238120')
         if clean['senses'][0]['glosses'] != ['easy to get into (e.g. of music, etc.)', 'easily getting into (a certain mood, etc.)'] or not clean['fallback']:
             raise ValueError('Issue #5 package regression')

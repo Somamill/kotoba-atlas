@@ -119,7 +119,7 @@ def alias_rows():
 def usage_rows():
     for entry in json.loads((ROOT / 'data/usage-notes.json').read_text()):
         for language in ['de', 'en']:
-            gloss = [entry[language], entry['register_' + language],
+            gloss = [entry[language], *entry.get('equivalents', {}).get(language, []), entry['register_' + language],
                      'Example: ' + entry['example']['ja'],
                      entry['example'][language],
                      'Sources: ' + ' '.join(entry['sources'])]

@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Validate every bank against pinned upstream Yomitan schemas and check regressions."""
 import argparse
-import hashlib
 import json
 import os
 from pathlib import Path
@@ -9,6 +8,8 @@ import urllib.request
 import zipfile
 
 import fastjsonschema
+
+from checksums import file_sha256
 
 REF = 'ce1b1bffa0e8819716317f3717932a7fe91e8d52'
 ROOT = Path(__file__).resolve().parents[1]
@@ -101,7 +102,7 @@ def main():
         assert any(rule in row['rules'].split() for row in examples[term]), 'Lost alternate-spelling verb rule: ' + term
     assert any('EN' in s for row in examples['羅睺'] for s in row['sources']), 'Missing English definition'
     report = {'archive': args.archive.name, 'entries': entries, 'banks': banks,
-              'sha256': hashlib.sha256(args.archive.read_bytes()).hexdigest(),
+              'sha256': file_sha256(args.archive),
               'upstream_schema_ref': REF, 'schema_validation': 'all included index, word, metadata, kanji and tag banks passed',
               'examples': examples, 'browser_import_tested': False,
               'edition': edition, 'profile': profile, 'edition_policy_validation': edition_archive,

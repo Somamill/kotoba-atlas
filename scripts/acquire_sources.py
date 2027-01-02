@@ -1,15 +1,11 @@
 """Acquire pinned data/notices only; fail closed if upstream content changes."""
 import argparse
-import hashlib
 import json
 from pathlib import Path
 import shutil
 import urllib.request
 
-
-def sha(path):
-    with path.open('rb') as stream:
-        return hashlib.file_digest(stream, 'sha256').hexdigest()
+from checksums import file_sha256 as sha
 
 
 def acquire(destination, url, expected, candidates):

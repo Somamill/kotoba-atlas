@@ -14,7 +14,7 @@ README.md; docs/compatibility.md; current release evidence in docs/releases/; di
 
 ## Tools and checks
 
-Use existing Python build/validation tests and data-specific probes. Native app capture/GPU tools are not required for a data-only task. Add UI design context only if an actual UI is changed. For task-specific tool choice, verify current availability/configuration using the shared tool map. Record the actual checks and rendered evidence in the task PR; this context file alone is not test evidence.
+Use existing Python build/validation tests and data-specific probes. Native app capture/GPU tools are not required for a data-only task. Source acquisition and ZIP production, preview and validation reports stream SHA-256 through `scripts/checksums.py` so checksum memory does not grow with archive size. Add UI design context only if an actual UI is changed. For task-specific tool choice, verify current availability/configuration using the shared tool map. Record the actual checks and rendered evidence in the task PR; this context file alone is not test evidence.
 
 ## Localization readiness
 

@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Build a labeled, text-only Yomichan v3 collection; source licences stay separate."""
 import argparse
-import hashlib
 import html
 from html.parser import HTMLParser
 import itertools
@@ -12,6 +11,8 @@ import sqlite3
 import tarfile
 import urllib.request
 import zipfile
+
+from checksums import file_sha256
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -222,7 +223,7 @@ def main():
                 partial = path.with_suffix(path.suffix + '.part')
                 urllib.request.urlretrieve(spec['download_url'], partial)
                 partial.rename(path)
-        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        digest = file_sha256(path)
         if spec.get('sha256') and digest != spec['sha256']:
             raise ValueError('Source checksum mismatch: ' + path.name)
         before = db.execute('SELECT count(*) FROM definitions').fetchone()[0]
@@ -347,7 +348,7 @@ def main():
         assert archive.testzip() is None
     pending.replace(output)
     report = {'mode': mode, 'lookup_entries': total, 'banks': banks, 'bytes': output.stat().st_size,
-              'sha256': hashlib.sha256(output.read_bytes()).hexdigest(), 'sources': stats,
+              'sha256': file_sha256(output), 'sources': stats,
               'input_counts': counts, 'example_hits': sample_hits,
               'browser_import_tested': False, 'native_metadata': False}
     (args.output / f'{mode}-report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2))

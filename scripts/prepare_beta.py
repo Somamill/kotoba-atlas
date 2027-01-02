@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Retag unchanged full dictionary banks for a beta; keep Chrome transport guard."""
 import argparse
-import hashlib
 import json
 from pathlib import Path
 import shutil
 import subprocess
 import tempfile
 import zipfile
+from checksums import file_sha256
 from editions import edition_stem, check_transfer_budget
 
 def package(source, output, version):
@@ -38,7 +38,7 @@ def package(source, output, version):
                 if n!='index.json':assert old.read(n)==new.read(n),n
             assert new.testzip() is None
         shutil.copy2(candidate,target)
-    digest=hashlib.sha256(target.read_bytes()).hexdigest()
+    digest=file_sha256(target)
     (output/index_name).write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n')
     report={'archive':target.name,'version':version,'all_non_index_members_byte_identical':True,
             'compressed_bytes':target.stat().st_size,'base64_bytes':encoded,'sha256':digest}

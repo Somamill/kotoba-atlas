@@ -1,5 +1,4 @@
 """Package one self-contained, bounded-bank dictionary for each definition language."""
-import hashlib
 import itertools
 import json
 import os
@@ -10,6 +9,8 @@ import tempfile
 from pathlib import Path
 import re
 import zipfile
+
+from checksums import file_sha256
 
 ROOT = Path(__file__).resolve().parents[1]
 BANK_BYTES = 2 * 1024 * 1024
@@ -333,7 +334,7 @@ def package_editions(db, output, sources, notices, cache):
                   'archive': dest.name, 'lookup_entries': total, 'compressed_bytes': dest.stat().st_size,
                   'expanded_bytes': expanded, 'banks': banks, 'largest_bank_bytes': maximum_bank,
                   'largest_data_bank_bytes': largest_data_bank,
-                  'sha256': hashlib.sha256(dest.read_bytes()).hexdigest(), 'features': features,
+                  'sha256': file_sha256(dest), 'features': features,
                   'regression_hits': hits, 'browser_import_tested': False,
                   'format': 'Yomichan v3: plain term banks plus native kanji and term metadata banks',
                   'native_metadata_records': native_meta, 'native_kanji_records': native_kanji,

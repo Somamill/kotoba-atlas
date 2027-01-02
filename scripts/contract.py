@@ -188,8 +188,12 @@ def add_usage(builder, path):
                               'translationLanguage': language}], 'references': item['sources']})
         for sense in senses:
             sense['id'] = entry_id+':usage:'+sense['language']+':'+digest({k:v for k,v in sense.items() if k not in {'id','sourceRecords'}})
-        builder.add({'id': entry_id, 'sourceLanguage': 'ja', 'headwords': [
-            {'text': item['term'], 'reading': item['reading'], 'kind': 'headword'}],
+        forms = [{'text': item['term'], 'reading': item['reading'], 'kind': 'headword'}]
+        forms.extend({'text': variant['text'], 'reading': variant['reading'], 'kind': 'alias',
+                      'sourceRecord': record_id, 'canonicalSpelling': item['term']}
+                     for variant in item.get('variants', []))
+        builder.add({'id': entry_id, 'sourceLanguage': 'ja', 'kind': item.get('kind', 'lexical'),
+            'headwords': forms,
             'sources': [source], 'sourceRecords': [{'id': record_id, 'source': source['id'], 'record': item}],
             'inflections': item['rules'].split(), 'senses': senses})
 

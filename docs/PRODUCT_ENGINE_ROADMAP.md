@@ -69,3 +69,8 @@ See [COMPETITOR_FIELD_NOTES.md](COMPETITOR_FIELD_NOTES.md) for competitor tutori
 **User:** Report missing modern phrase and reproduce exact pack/source issue without distributing private text. **Evidence:** `scripts/compare_coverage.py`, `scripts/report_language_packs.py`, existing `docs/coverage.md`, #30 and issue #24. **Build:** deterministic reviewed correction queue; text-free default report with version/reason/ID/query category, explicit opt-in sample. Per-pack true coverage/fallback ratios and prior delta. **Gate:** 25 synthetic reports including wrong locale register, offline missing pack and duplicate ID; identical lock deterministic report and source-specific license inventory; `python -m unittest discover -s tests`. Depends ATLAS-01/04; no auto public reports, no unreviewed content.
 
 **Completion record per task:** ID | implementation PR/head | baseline test | actual command/device/OS | pass/fail counts + metrics | migration/rollback evidence | outstanding native/rights/release gates | next action. Record at the end of that task, preserve history, never imply research was a native test.
+
+
+## Android and adaptive-platform execution
+
+Read [ANDROID_PRODUCT_ROADMAP.md](ANDROID_PRODUCT_ROADMAP.md) for the verified current target/build inventory, Android-native task IDs/dependencies, explicit phone/tablet/BOOX/Chromebook evidence gates, and local test/AAB requirements. Do not imply native parity or distribution from host or portable tests. No source, signing, store, billing or live ad changes in this roadmap.

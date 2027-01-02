@@ -50,3 +50,8 @@ When the local subtitle helper returns archive definitions, it reads each refere
 ## Contemporary Japanese lexical audit — pending implementation (31 December 2026)
 
 [Issue #24](https://github.com/Somamill/kotoba-atlas/issues/24) is the authoritative open checklist for 21 corrective cases from the [pinned measured audit / draft PR #23](https://github.com/Somamill/kotoba-atlas/blob/5627713f8522f1e08abc864359f0b7a7d3048d6c/docs/validation/contemporary-japanese-audit-2026-12-31.md). It records 55 query forms checked against published stable and beta English/German browser ZIPs and beta native EN/DE/JA packs. 28 lexical, 25 absent exact forms, 2 name-only. Prioritize wrong German ばり/バリ intensifier mapping and lost modern German 界隈/滅 senses, then remaining items based on issue evidence. Future agents should reproduce and validate corrected source and built artifacts, link test results, and check items off individually. No dictionary payload changes, Actions, or release are implied.
+
+
+### 2027-01-02 — focused local reliability candidate
+
+Base reproduced 3/3 failing: missing or wrong dependency leaves previous pass, empty suite gets passed=true. Fixed focused 3/3 including zero-tests rejection, mocked dependency/tokenizer/reusable nested suite and real filesystem atomic replace failure cleanup. Full producer suite unavailable (fastjsonschema, ijson, Sudachi dependencies absent); no data/release publication.
